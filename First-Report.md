@@ -22,7 +22,7 @@ By the forecasts by the year of 2035, 14.6 percent of the population in Israel w
 In 2015, 87% of the citizens over the age of 85 were living in their houses (in contrary of assisting living) and out of them about 23% are living alone. 
 
 # Basic System Functionalities
-## Single home management - 
+## Single home management
 * Allows adjusting the home system to the elder’s schedule. It can be initialized based on static input about the elder’s hours of activity, taken medication, level of mobility (wheelchair, cane, not assisted)   
   
 * The system will learn dynamically the elder’s patterns of of behavior in order to identify dangerous irregularities that might imply that external assistance is needed. e.g.
@@ -33,7 +33,7 @@ In 2015, 87% of the citizens over the age of 85 were living in their houses (in 
 
 * Process data from different sensors in the elder’s home 
 
-## Community management -
+## Community management
 * Allows a system admin to receive information about dangerous deviation from the norm in the elderly community,  making it possible to have live and quick reaction in time of need.   
 
 * Have a division of the elderly by risk levels, allowing an adjustable level of supervision on different parts of community   
