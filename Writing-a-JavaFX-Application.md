@@ -1,8 +1,8 @@
 # JavaFX
 
-JavaFX is the swing replacement as the standard java GUI library. It replaces its predecor, whcih was written 20 years ago, and brings many new features. In this wiki we will learn how to create a basic GUI application using the JavaFX library, how to add new controls and containers, and how to react to user actions. This is, by no means, a comprehensive guide, but rather a small tutorial to introduce the library. For a more in-depth guide, see the official _[Getting Started](http://docs.oracle.com/javafx/2/get_started/jfxpub-get_started.htm)_ tutorial by Oracle.
+JavaFX is the swing replacement as the standard java GUI library. It replaces its predecessor, whcih was written 20 years ago, and brings many new features. The purpose of this page is to introduce the library, its features and give the reader a complete overview. This is, by no means, a comprehensive guide, but rather a small tutorial to introduce the library. For a more in-depth guide, see the official _[Getting Started](http://docs.oracle.com/javafx/2/get_started/jfxpub-get_started.htm)_ tutorial by _Oracle_.
 
-For a non proffesional, but enough to understand the library, you can use this [youtube tutorial](https://www.youtube.com/watch?v=FLkOX4Eez6o&list=PL6gx4Cwl9DGBzfXLWLSYVy8EbTdpGbUIG) - the first 30 videos show the different containers and controls, while the last videos show how to work with FXML and the Scene Builder.
+For a non proffesional tutorial, but good enough to understand the library, you can use this [youtube tutorial](https://www.youtube.com/watch?v=FLkOX4Eez6o&list=PL6gx4Cwl9DGBzfXLWLSYVy8EbTdpGbUIG) - the first 30 videos show the different containers and controls, while the last videos show how to work with FXML and the [Scene Builder](http://www.oracle.com/technetwork/java/javase/downloads/javafxscenebuilder-info-2157684.html).
 
 # Installation
 
@@ -14,7 +14,7 @@ As of JDK 8, the JavaFX library is included in the official JDK. However, when i
 
 There are two main ways to build a JavaFX application:
 
-* Using pure java code - this method is similar to developing Swing application, in the sense that all design of the application is written in the code.
+* Using pure java code - this method is similar to developing Swing applications, in the sense that the application's design and logic are written in the code.
 * Using FXML (an XML variation) to write the design, and java code to write the logic - this method decouples the design from the logic. Because of the nature of GUIs (which are usually represented as a tree node), the XML format is suitable for designing the GUI. Event handling (such as pressing buttons, selecting items in combo-boxes, etc...) is done by code and represents the logic of the application. We will be using this method in this wiki.
 
 There are several advantages to using the second approach:
