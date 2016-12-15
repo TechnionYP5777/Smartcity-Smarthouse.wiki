@@ -30,7 +30,7 @@ As its name suggests, the database will hold all the gathered information, mainl
 
 # Applications
 
-Applications are parts of the system that receive the gathered data, and decide what to do; they implement the logic. As a simple example, an application can ask for information regarding the heart rate of an elder person (if such a sensor has been deployed) and decide whether or not to alert him or her if the heart rate has exceeded a certain limit.
+Applications are parts of the system that receive the gathered data, and decide what to do; they implement the logic. e.g. - an application can ask for information regarding the heart rate of an elder person (if such a sensor has been deployed) and decide whether or not to alert him or her if the heart rate has exceeded a certain limit.
 
 Applications have two options if they want to receive data:
 
