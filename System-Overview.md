@@ -28,11 +28,11 @@ The core acts as an intermediary between the different parts:
 
 As its name suggests, the database will hold all the gathered information, mainly data collected from the sensors. When new information is available, the sensor sends it to the core, which updates the database accordingly. This data is then used by modules/applications to make decisions.
 
-# Modules/Applications
+# Applications
 
-These names will be used interchangeably throughout the project, but they both refer to the same entities - modules are parts of the system that receive the gathered data, and decide what to do; they implement the logic. As a simple example, a module can ask for information regarding the heart rate of an elder person (if such a sensor has been deployed) and decide whether or not to alert him or her if the heart rate has exceeded a certain limit.
+Applications are parts of the system that receive the gathered data, and decide what to do; they implement the logic. As a simple example, an application can ask for information regarding the heart rate of an elder person (if such a sensor has been deployed) and decide whether or not to alert him or her if the heart rate has exceeded a certain limit.
 
-Modules have two options if they want to receive data:
+Applications have two options if they want to receive data:
 
-* A module can send a request to the system core, to fetch the needed data.
-* A module is able to add a listener (provided by an interface in the system) for some data. When the requested data arrives, it is automatically sent to the module.
+* An application can send a request to the system core, to fetch the needed data.
+* An application is able to add a listener (provided by an interface in the system) for some data. When the requested data arrives, it is automatically sent to the application.
