@@ -1,4 +1,4 @@
-![](https://s13.postimg.org/5ht27wpbr/Yearly_Project_System_Overview_1.png)
+![](https://s28.postimg.org/6qvjecbf1/sys_Overview.png)
 
 The different parts of the system will be explained in depth later, but a quick overview of them follows:
 
