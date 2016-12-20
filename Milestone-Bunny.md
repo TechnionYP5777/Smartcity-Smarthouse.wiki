@@ -20,3 +20,5 @@ In order to achieve full integration and successful  overall data flow, communic
 
 # Nice to Have
 As always we also set some Nice-to-have features that we aspire to complete. Among them are adding another type of sensor (Vitals sensor), including a simulator and an application.
+
+![](http://wallpapercave.com/wp/EbN5ni6.jpg)
