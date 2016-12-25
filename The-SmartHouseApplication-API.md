@@ -3,4 +3,4 @@ This wiki page is a guide for the application developers.
 
 # The delivered product
 The developers must deliver a .jar file of the application.
-The .jar must contain a class that extends `SmartHouseApplication.
+The .jar must contain a class that extends `SmartHouseApplication`.
