@@ -40,6 +40,8 @@ Subscription of a function to a sensor is done by its ID, and the class that rep
 
 Where T is the sensor's class.
 
+On every change, the system will call `functionToRun` with the sensor's last data entry.
+
 #### On time
 `public <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun, final LocalTime timeToCall)`
 
