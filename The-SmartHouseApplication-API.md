@@ -24,14 +24,20 @@ The developer should define a class for each sensor that he uses.
 
 The class's fields are defined by the sensor's manufacturers.
 
-### Subscribing to Sensors
+### Initializing the connection with the sensors
 The developer should implement the `onLoad` function from `SmartHouseApplication`.
 
 In this function he should subscribe to all of the sensors that he will use throughout his application.
 
 #### Receiving the sensors IDs
+????
 
 ### Subscribing to a sensor
+Subscription of a function to a sensor is done by its ID, and the class that represents the sensor ()
+
+The following function will subscribe
+
+`public <T> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun)`
 
 ### Reading data from sensors
 There are several ways to get data from a sensor:
