@@ -33,12 +33,11 @@ In this function he should subscribe to all of the sensors that he will use thro
 ????
 
 ### Subscribing to a sensor
-Subscription of a function to a sensor is done by its ID, and the class that represents the sensor ([The sensor's Data Class](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#defining-the-sensors-data-objects))
-
-The following function will subscribe
+Subscription of a function to a sensor is done by its ID, and the class that represent the sensor ([The sensor's Data Class](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#defining-the-sensors-data-class))
 
 `public <T> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun)`
 
+Where T is the sensor's class.
 ### Reading data from sensors
 There are several ways to get data from a sensor:
 - `
