@@ -1,3 +1,7 @@
+
+This page is still in development
+***
+
 The `SmartHouseApplication` class is the API for 3rd party application developers.
 
 This wiki page is a guide for the application developers.
@@ -13,10 +17,29 @@ Read more about writing a JavaFX Application here: [Writing a JavaFX Application
 
 # The API functions
 ## Sensors
-### Referring to a sensor
-### Checking if sensors exist
+Each sensor type is given a commercial name ...
+
 ### Defining the sensors data objects
+The developer should define a class for each sensor that he uses. 
+
+The class's fields are defined by the sensor's manufacturers.
+
+### Subscribing to Sensors
+The developer should implement the `onLoad` function from `SmartHouseApplication`.
+
+In this function he should subscribe to all of the sensors that he will use throughout his application.
+
+#### Receiving the sensors IDs
+
+### Subscribing to a sensor
+
 ### Reading data from sensors
-### Using listeners
+There are several ways to get data from a sensor:
+- `
+
+#### Data change listeners
+#### Pulling
+
+
 ## Alerts
 ### Send alerts to contact members
