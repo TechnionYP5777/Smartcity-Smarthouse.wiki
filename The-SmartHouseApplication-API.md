@@ -20,9 +20,9 @@ Read more about writing a JavaFX Application here: [Writing a JavaFX Application
 Each sensor type is given a commercial name ...
 
 ### Defining the sensor's data class
-The developer should define a class for each sensor that he uses. 
-
-The class's fields are defined by the sensor's manufacturers.
+- The developer should define a class for each sensor that he uses. 
+- The class's fields are defined by the sensor's manufacturers.
+- Each of these classes should extend `SensorData`
 
 ### Initializing the connection with the sensors
 The developer should implement the `onLoad` function from `SmartHouseApplication`.
@@ -35,16 +35,19 @@ In this function he should subscribe to all of the sensors that he will use thro
 ### Subscribing to a sensor
 Subscription of a function to a sensor is done by its ID, and the class that represent the sensor ([The sensor's Data Class](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#defining-the-sensors-data-class))
 
-`public <T> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun)`
+#### On change
+`public <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun)`
 
 Where T is the sensor's class.
-### Reading data from sensors
-There are several ways to get data from a sensor:
-- `
 
-#### Data change listeners
-#### Pulling
+#### On time
+`public <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun, final LocalTime timeToCall)`
 
+### Reading data from sensors without listeners
+There are several ways to receive data from a sensor:
+- `public <T extends SensorData> List<T> receiveLastEntries(final String sensorId, final Class<T> sensorClass, final int numOfEntries)`
+- `public <T extends SensorData> receiveveLastEntry(final String sensorId, final Class<T> sensorClass)`
+- ???
 
 ## Alerts
 ### Send alerts to contact members
