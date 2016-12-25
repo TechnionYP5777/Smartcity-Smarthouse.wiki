@@ -19,7 +19,7 @@ Read more about writing a JavaFX Application here: [Writing a JavaFX Application
 ## Sensors
 Each sensor type is given a commercial name ...
 
-### Defining the sensors data objects
+### Defining the sensor's data class
 The developer should define a class for each sensor that he uses. 
 
 The class's fields are defined by the sensor's manufacturers.
@@ -33,7 +33,7 @@ In this function he should subscribe to all of the sensors that he will use thro
 ????
 
 ### Subscribing to a sensor
-Subscription of a function to a sensor is done by its ID, and the class that represents the sensor ()
+Subscription of a function to a sensor is done by its ID, and the class that represents the sensor ([The sensor's Data Class](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#defining-the-sensors-data-objects))
 
 The following function will subscribe
 
