@@ -16,23 +16,10 @@ If the message has been accepted and the sensor has joined successfully, the sys
 
 After registration, the sensor will be able to send **update** messages to the system core, informing of new data that has been collected.
 
-# Applications & System
-
-Since the system and applications will be deployed on the same machine, running as different programs, we have decided to use **pipes**. Pipes allow communication between different programs on the same machine using the file system.
-As with the sensors, applications need to send a **register** message to join the system. After joining the system, application will be able to send messages, asking to listen to sensors, or to poll data from the database.
-
-## Register Messages
-
-Similarly to the sensors, a register message sent to the system core will allow an application to join the system. If the message has been received and accepted by the core, a **success** message will be returned. After registration, applications will be allowed to ask the system for data collected from the sensors.
-
-## Listen Messages
-
-A listen message will allow an application to receive notifications each time a new data is available from a sensor they want to listen to. In future versions, listen messages will also allow the application to specify when notifications should be sent (i.e. when the room temperature exceeds a certain limit).
-
-## Poll Messages
-
-Poll messages allow applications to ask for specific data from the database. Using these messages, applications will be able to ask for a specific entry in the database, or for a range of entries as will be specified by the application.
-
 # Messages Structure
 
 As could be inferred from the explanation above, communication is done by sending messages from one endpoint to another. To keep communications organized and to allow more elegant and uniform handling, we have decided to use the **JSON** data interchanging format for all kinds of messages.
+
+# Applications & System
+
+Applications will be loaded dynamically to the system's run-time. The communication between the application and the system will be done via [the SmartHouseApplication API](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API).
