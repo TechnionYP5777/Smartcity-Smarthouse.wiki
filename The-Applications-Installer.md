@@ -5,4 +5,4 @@ The applications installer allows the system to load these JAR files to its run-
 
 The applications installer is written in the class `AppInstallHelper`. This class uses Java's ClassLoader in order to dynamically load the applications.
 
-## Java's ClassLoader
+For further reading on Java's ClassLoader, please go to: [The basics of Java class loaders](http://www.javaworld.com/article/2077260/learn-java/learn-java-the-basics-of-java-class-loaders.html)
