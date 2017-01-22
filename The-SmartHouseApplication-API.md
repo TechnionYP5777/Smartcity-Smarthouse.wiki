@@ -12,7 +12,9 @@ The .jar must contain a class that extends `SmartHouseApplication`.
 Read more about writing a JavaFX Application here: [Writing a JavaFX Application](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/Writing-a-JavaFX-Application)
 
 # The API functions
-## Abstract functions - The developer must implement these functions
+## Abstract functions
+The developer **must** implement these functions
+
 ### onLoad
 `public abstract void onLoad() throws OnLoadException`
 ### getApplicationName
@@ -20,7 +22,9 @@ Read more about writing a JavaFX Application here: [Writing a JavaFX Application
 ### getRootNode
 `public abstract Node getRootNode()`
 
-## Service functions - The developer can use these functions to get services from the system
+## Service functions
+The developer can use these functions to get services from the system
+
 ### inquireAbout
 `public List<String> inquireAbout(final String sensorCommercialName)`
 
@@ -45,8 +49,6 @@ Read more about writing a JavaFX Application here: [Writing a JavaFX Application
 
 # Sensors
 Each sensor type is given a commercial name. The system can connect to several sensors with the same commercial name. The developer can differentiate between them by their IDs.
-
-
 
 ### Defining the sensor's data class
 - The developer should define a class for each sensor that he uses. 
@@ -97,7 +99,6 @@ On every change, the system will call `functionToRun` with the sensor's last dat
 There are several ways to receive data from a sensor:
 - `public <T extends SensorData> List<T> receiveLastEntries(final String sensorId, final Class<T> sensorClass, final int numOfEntries)`
 - `public <T extends SensorData> receiveveLastEntry(final String sensorId, final Class<T> sensorClass)`
-- ???
 
 ## Alerts
 ### Send alerts to contact members
