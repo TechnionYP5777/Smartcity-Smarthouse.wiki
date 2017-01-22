@@ -1,7 +1,3 @@
-
-This page is still in development
-***
-
 The `SmartHouseApplication` class is the API for 3rd party application developers.
 
 This wiki page is a guide for the application developers.
@@ -16,13 +12,56 @@ The .jar must contain a class that extends `SmartHouseApplication`.
 Read more about writing a JavaFX Application here: [Writing a JavaFX Application](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/Writing-a-JavaFX-Application)
 
 # The API functions
-## Sensors
-Each sensor type is given a commercial name ...
+## Abstract functions - The developer must implement these functions
+### onLoad
+`public abstract void onLoad() throws OnLoadException`
+### getApplicationName
+`public abstract String getApplicationName()`
+### getRootNode
+`public abstract Node getRootNode()`
+
+## Service functions - The developer can use these functions to get services from the system
+### inquireAbout
+`public List<String> inquireAbout(final String sensorCommercialName)`
+
+### subscribeToSensor
+`public final <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun) throws SensorNotFoundException`
+
+### subscribeToSensor
+`public final <T extends SensorData> void subscribeToSensor(final String sensorId, final LocalTime t, final Class<T> sensorClass, final Consumer<T> functionToRun, final Boolean repeat)`
+
+### receiveLastEntries
+`public final <T extends SensorData> List<T> receiveLastEntries(final String sensorId, final Class<T> sensorClass, final int numOfEntries) throws SensorNotFoundException`
+
+### receiveLastEntry
+`public final <T extends SensorData> T receiveLastEntry(final String sensorId, final Class<T> sensorClass) throws SensorNotFoundException`
+
+## Exceptions
+### OnLoadException 
+`public class OnLoadException extends Exception`
+
+### SensorNotFoundException
+`public class SensorNotFoundException extends Exception`
+
+# Sensors
+Each sensor type is given a commercial name. The system can connect to several sensors with the same commercial name. The developer can differentiate between them by their IDs.
+
+
 
 ### Defining the sensor's data class
 - The developer should define a class for each sensor that he uses. 
 - The class's fields are defined by the sensor's manufacturers.
 - Each of these classes should extend `SensorData`
+For example:
+```
+class SosSensor extends SensorData {
+    private boolean pressed;
+
+    boolean isPressed() {
+        return pressed;
+    }
+}
+```
 
 ### Initializing the connection with the sensors
 The developer should implement the `onLoad` function from `SmartHouseApplication`.
@@ -30,7 +69,16 @@ The developer should implement the `onLoad` function from `SmartHouseApplication
 In this function he should subscribe to all of the sensors that he will use throughout his application.
 
 #### Receiving the sensors IDs
-????
+Use the function:
+`public List<String> inquireAbout(final String sensorCommercialName)`
+to get all of the IDs of sensors with the given commercial names.
+
+For example:
+```
+final List<String> ids = super.inquireAbout("iSOS");
+        if (ids.isEmpty())
+            throw new OnLoadException(ErrorCode.SENSOR_COM_NAME_NOT_FOUND);
+```
 
 ### Subscribing to a sensor
 Subscription of a function to a sensor is done with its ID, and the class that represent the sensor ([The sensor's Data Class](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#defining-the-sensors-data-class))
