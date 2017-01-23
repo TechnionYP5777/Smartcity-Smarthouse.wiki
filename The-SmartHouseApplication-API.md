@@ -11,6 +11,8 @@ The .jar must contain a class that extends `SmartHouseApplication`.
 
 Read more about writing a JavaFX Application here: [Writing a JavaFX Application](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/Writing-a-JavaFX-Application)
 
+***
+
 # The API functions
 ## Abstract functions
 The developer **must** implement these functions
@@ -46,6 +48,9 @@ The developer can use these functions to get services from the system
 
 ### SensorNotFoundException
 `public class SensorNotFoundException extends Exception`
+
+
+***
 
 # Sensors
 Each sensor type is given a commercial name. The system can connect to several sensors with the same commercial name. The developer can differentiate between them by their IDs.
