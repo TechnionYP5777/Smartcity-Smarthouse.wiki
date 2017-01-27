@@ -204,4 +204,4 @@ There are several ways to receive data from a sensor:
 
 ## Alerts
 ### Send alerts to contact members
-Look at [`sendAlert`]()
+Look at [`sendAlert`](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#sendalert)
