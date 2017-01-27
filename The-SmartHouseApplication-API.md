@@ -97,30 +97,61 @@ For example:
 ```
 
 ## Service functions
-The developer can use these functions to get services from the system
+The developer should use these functions to get services from the system
 
 ### inquireAbout
-`public List<String> inquireAbout(final String sensorCommercialName)`
+`public List<String> inquireAbout(final String sensorCommercialName);`
+
+Ask for the list of sensorIds registered by a specific commercial name.
+The function returns a list of IDs of those sensors in the system. They can be used in any `sensorId` field in any method.
+
+For example:
+```
+    final List<String> ids = super.inquireAbout("iSOS");
+        if (ids.isEmpty())
+            throw new OnLoadException(ErrorCode.SENSOR_COM_NAME_NOT_FOUND);
+```
 
 ### subscribeToSensor
-`public final <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun) throws SensorNotFoundException`
+`public final <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun) throws SensorNotFoundException;`
 
-### subscribeToSensor
-`public final <T extends SensorData> void subscribeToSensor(final String sensorId, final LocalTime t, final Class<T> sensorClass, final Consumer<T> functionToRun, final Boolean repeat)`
+Subscription of a function to a sensor is done with its ID, and the class that represent the sensor ([The sensor's Data Class](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#defining-the-sensors-data-class))
+
+Allows registration to a sensor. On update, the data will be given to the consumer for farther processing.
+`functionToRun` is a consumer that will receive an object that extends `SensorData`, initialized with the newest data from the sensor. This consumer will be called when the sensor updates the database.
+
+### subscribeToSensor - with time polling
+`public final <T extends SensorData> void subscribeToSensor(final String sensorId, final LocalTime t, final Class<T> sensorClass, final Consumer<T> functionToRun, final Boolean repeat);`
+
+Allows registration to a sensor. On time `t`, the consumer will be called. If `repeat` is set to true, the polling will continue more than once.
 
 ### receiveLastEntries
-`public final <T extends SensorData> List<T> receiveLastEntries(final String sensorId, final Class<T> sensorClass, final int numOfEntries) throws SensorNotFoundException`
+`public final <T extends SensorData> List<T> receiveLastEntries(final String sensorId, final Class<T> sensorClass, final int numOfEntries) throws SensorNotFoundException;`
+
+Request for the latest k entries of data received by a sensor.
 
 ### receiveLastEntry
-`public final <T extends SensorData> T receiveLastEntry(final String sensorId, final Class<T> sensorClass) throws SensorNotFoundException`
+`public final <T extends SensorData> T receiveLastEntry(final String sensorId, final Class<T> sensorClass) throws SensorNotFoundException;`
+
+Request the latest data received by the sensor in the system.
 
 ## Exceptions
 ### OnLoadException 
 `public class OnLoadException extends Exception`
 
+Throw these exceptions from the `OnLoad` function if needed.
+
+Initialize with one of the following `OnLoadException.ErrorCode`:
+```
+SENSOR_COM_NAME_NOT_FOUND,
+SENSOR_NOT_FOUND_IN_LOCATION,
+SENSOR_ID_NOT_FOUND;
+```
+
 ### SensorNotFoundException
 `public class SensorNotFoundException extends Exception`
 
+Thrown by system services that require a sensor ID, if the ID was not found in the database.
 
 ***
 
@@ -148,19 +179,10 @@ The developer should implement the `onLoad` function from `SmartHouseApplication
 In this function he should subscribe to all of the sensors that he will use throughout his application.
 
 #### Receiving the sensors IDs
-Use the function:
-`public List<String> inquireAbout(final String sensorCommercialName)`
-to get all of the IDs of sensors with the given commercial names.
-
-For example:
-```
-final List<String> ids = super.inquireAbout("iSOS");
-        if (ids.isEmpty())
-            throw new OnLoadException(ErrorCode.SENSOR_COM_NAME_NOT_FOUND);
-```
+Use: [`inquireAbout`]()
 
 ### Subscribing to a sensor
-Subscription of a function to a sensor is done with its ID, and the class that represent the sensor ([The sensor's Data Class](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#defining-the-sensors-data-class))
+
 
 #### On change
 `public <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun)`
