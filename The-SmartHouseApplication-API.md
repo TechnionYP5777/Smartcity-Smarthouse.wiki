@@ -18,9 +18,48 @@ Read more about writing a JavaFX Application here: [Writing a JavaFX Application
 The developer **must** implement these functions
 
 ### onLoad
-`public abstract void onLoad() throws OnLoadException`
+`public abstract void onLoad() throws OnLoadException;`
+
+This function will run once when the application loads. loading is done only after the installation.
+
+In here the developer should check if the system is connected to the correct sensors, in the correct locations, and subscribe to them. The developer should throw an `OnLoadException` if one of the sensors is not setup correctly.
+
+For example:
+```
+    @Override public void onLoad() throws OnLoadException {
+        
+        // find the IDs of the 'iSOS' sensors: 
+        final List<String> ids = super.inquireAbout("iSOS");
+        
+        // if no IDs were found, throw an exception:
+        if (ids.isEmpty())
+            throw new OnLoadException(ErrorCode.SENSOR_COM_NAME_NOT_FOUND);
+
+        // IDs exist, take one of them:
+        final String sensorId = ids.get(0);
+        
+        // try to subscribe to the selected sensor:        
+        try {
+            subscribeToSensor(sensorId, SosSensor.class, sosSensor -> {
+                
+                // if the sos button was pressed, send an alert email:
+                if (sosSensor.isPressed())
+                    sendAlert("ATTENTION SOS: Client is requesting help.", EmergencyLevel.EMAIL_EMERGENCY_CONTACT);
+                
+            });
+            
+        } catch (final SensorNotFoundException ¢) {
+            // if the sensor was not found, throw an exception:
+            throw new OnLoadException(ErrorCode.SENSOR_ID_NOT_FOUND, ¢.getMessage());
+        }
+    }
+```
+
 ### getApplicationName
 `public abstract String getApplicationName()`
+
+This function should return the name of the application as a String.
+
 ### getRootNode
 `public abstract Node getRootNode()`
 
