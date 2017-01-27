@@ -179,7 +179,7 @@ The developer should implement the `onLoad` function from `SmartHouseApplication
 In this function he should subscribe to all of the sensors that he will use throughout his application.
 
 #### Receiving the sensors IDs
-Use: [`inquireAbout`]()
+Use: [`inquireAbout`](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#inquireabout)
 
 ### Subscribing to a sensor
 
