@@ -135,6 +135,15 @@ Request for the latest k entries of data received by a sensor.
 
 Request the latest data received by the sensor in the system.
 
+### sendAlert
+`public final void sendAlert(final String message, final EmergencyLevel eLevel);`
+
+Report an abnormality in the expected schedule. The system will contact the needed personal, according to the urgency level.
+
+`message` - Specify the abnormality, will be presented to the contacted personal.
+
+`eLevel` - The level of personnel needed in the situation.
+
 ## Exceptions
 ### OnLoadException 
 `public class OnLoadException extends Exception`
@@ -183,16 +192,16 @@ Look at [`inquireAbout`](https://github.com/TechnionYP5777/SmartCity-Elderly-Sup
 
 ### Subscribing to a sensor
 #### On change
-look at [`subscribeToSensor`](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#subscribeToSensor)
-`public <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun)`
+Look at [`subscribeToSensor`](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#subscribetosensor)
 
 #### On time
-`public <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun, final LocalTime timeToCall)`
+Look at [`subscribeToSensor` - with time polling](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#subscribetosensor---with-time-polling)
 
 ### Reading data from sensors without listeners
 There are several ways to receive data from a sensor:
-- `public <T extends SensorData> List<T> receiveLastEntries(final String sensorId, final Class<T> sensorClass, final int numOfEntries)`
-- `public <T extends SensorData> receiveveLastEntry(final String sensorId, final Class<T> sensorClass)`
+- [`receiveLastEntries`](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#receivelastentries)
+- [`receiveveLastEntry`](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#receivelastentry)
 
 ## Alerts
 ### Send alerts to contact members
+Look at [`sendAlert`]()
