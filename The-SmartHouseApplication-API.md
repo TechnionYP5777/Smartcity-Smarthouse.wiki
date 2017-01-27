@@ -54,14 +54,47 @@ For example:
         }
     }
 ```
+note that `SosSensor` is a sensor's data class, that is defined by the developer, and will be explained later.
 
 ### getApplicationName
 `public abstract String getApplicationName()`
 
 This function should return the name of the application as a String.
 
+For example:
+```
+    @Override public String getApplicationName() {
+        return "SOS Application";
+    }
+```
+
 ### getRootNode
 `public abstract Node getRootNode()`
+
+This function returns a `javafx.scene.Node` that will be used as the appliaction's GUI.
+
+For example:
+```
+    @Override public Node getRootNode() {
+        try {
+            // create the javafx.fxml.FXMLLoader:
+            final FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("sos_app_ui.fxml"));
+            
+            // load UI:
+            final Parent $ = fxmlLoader.load();
+            
+            // save a reference to the controller:
+            sosController = fxmlLoader.getController();
+            
+            // return the UI Node
+            return $;
+            
+        } catch (final IOException ¢) {
+            ¢.printStackTrace();
+        }
+        return null;
+    }
+```
 
 ## Service functions
 The developer can use these functions to get services from the system
