@@ -179,17 +179,12 @@ The developer should implement the `onLoad` function from `SmartHouseApplication
 In this function he should subscribe to all of the sensors that he will use throughout his application.
 
 #### Receiving the sensors IDs
-Use: [`inquireAbout`](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#inquireabout)
+Look at [`inquireAbout`](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#inquireabout)
 
 ### Subscribing to a sensor
-
-
 #### On change
+look at [`subscribeToSensor`](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API#subscribeToSensor)
 `public <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun)`
-
-Where T is the sensor's class.
-
-On every change, the system will call `functionToRun` with the sensor's last data entry.
 
 #### On time
 `public <T extends SensorData> void subscribeToSensor(final String sensorId, final Class<T> sensorClass, final Consumer<T> functionToRun, final LocalTime timeToCall)`
