@@ -57,7 +57,7 @@ For example:
 note that `SosSensor` is a sensor's data class, that is defined by the developer, and will be explained later.
 
 ### getApplicationName
-`public abstract String getApplicationName()`
+`public abstract String getApplicationName();`
 
 This function should return the name of the application as a String.
 
@@ -69,7 +69,7 @@ For example:
 ```
 
 ### getRootNode
-`public abstract Node getRootNode()`
+`public abstract Node getRootNode();`
 
 This function returns a `javafx.scene.Node` that will be used as the appliaction's GUI.
 
