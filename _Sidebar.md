@@ -1,3 +1,4 @@
 * Weekly Meetings
     * [week 1]()
-* A
+* Stand-up Meetings
+    * [week 1]()
