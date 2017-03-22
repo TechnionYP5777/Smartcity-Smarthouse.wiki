@@ -1,3 +1,9 @@
+* System
+    * [System Overview](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/System-Overview)
+    * [The Applications Installer](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-Applications-Installer)
+    * [Communications](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/Communications)
+* API
+    * [The SmartHouseApplication API](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API)
 * Weekly Meetings
     * [week 1]()
 * Stand-up Meetings
