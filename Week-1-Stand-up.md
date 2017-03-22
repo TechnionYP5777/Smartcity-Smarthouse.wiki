@@ -8,9 +8,9 @@ During the meeting we introduced our project (including a demo), reviewed some p
 * GUI testing (further researched is needed)
 * Persistent system
 
-**Rejected ideas:**
+**Postponed ideas:**
 * Community management
-* Marketplace (to both sensors and applications) - nice to have
+* Marketplace (to both sensors and applications)
  
 **Labels:**
 * Priority labels (ordered):
