@@ -32,7 +32,10 @@ During the meeting we introduced our project (including a demo), reviewed some p
 * We still need to discuss a logging system to handle exceptions
 * Generally speaking, writing wiki pages won't count as "working hours"
 * If a task is expected to take about an hour, don't open an issue for it
-* After Passover we must have a list of specific goals and issues (that should be opened immediately) 
+* After Passover we must open issues. 
+
+**Action items for next week:**
+* Write a list of more specific goals.
 
 
 
