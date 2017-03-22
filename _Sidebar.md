@@ -4,7 +4,8 @@
     * [Communications](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/Communications)
 * API
     * [The SmartHouseApplication API](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API)
-* Weekly Meetings
-    * [week 1]()
-* Stand-up Meetings
-    * [week 1]()
+* Meetings
+    * Weekly Meetings
+        * [week 1]()
+    * Stand-up Meetings
+        * [week 1]()
