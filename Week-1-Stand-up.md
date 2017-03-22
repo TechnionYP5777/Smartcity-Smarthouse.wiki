@@ -10,7 +10,7 @@ During the meeting we introduced our project (including a demo), reviewed some p
 
 **Rejected ideas:**
 * Community management
-* Marketplace (to both sensors and applications)
+* Marketplace (to both sensors and applications) - nice to have
  
 **Labels:**
 * Priority labels (ordered):
