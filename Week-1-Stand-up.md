@@ -36,6 +36,11 @@ During the meeting we introduced our project (including a demo), reviewed some p
 
 **Action items for next week:**
 * Write a list of more specific goals.
+* Code coverage: look into how we can skip unwanted parts (e.g., GUI) and avoid low percentage
+* Write new wiki page about the project / update an existing page.
+    * Later additions should be minor
+    * While writing, keep in mind that the reader is the customer
+    * The page will start in a general description, continue to a detailed explanation of all the features we support, then user manual (including installations and usage instructions) and conclude with "future work" - all the ideas we suggested today.
 
 
 
