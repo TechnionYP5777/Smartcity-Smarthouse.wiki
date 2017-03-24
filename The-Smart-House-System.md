@@ -10,7 +10,8 @@ an autonomous system which will incorporate a number of monitoring tools which r
 
 keeps track of the well being and day to day activity of an elderly person. The purpose of this project is to develop the core of the system, alongside several tools that will be able to achieve this goal.
 
-
+# Table of Contents
+- [General Description]()
 
 
 
@@ -61,12 +62,6 @@ For testing purposes, several sensors and applications were created.
 
 ## Vital Signs Sensor
 ![vitals](https://cloud.githubusercontent.com/assets/15971916/24311463/5242a88e-10e5-11e7-80b0-6431aaef8e8c.PNG)
-
-= Document Title
-:toc:
-:toc-placement!:
-
-toc::[]
 
 # User Manual
 ## Run the Application
