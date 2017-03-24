@@ -1,15 +1,15 @@
 * System
-    * [System Overview](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/System-Overview)
-    * [The Applications Installer](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-Applications-Installer)
-    * [Communications](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/Communications)
+    * [System Overview](System-Overview)
+    * [The Applications Installer](The-Applications-Installer)
+    * [Communications](Communications)
 * API
-    * [The SmartHouseApplication API](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-SmartHouseApplication-API)
+    * [The SmartHouseApplication API](The-SmartHouseApplication-API)
 * Meetings
     * Weekly Meetings
-        * [week 1](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/Week-1)
+        * [week 1](Week-1)
     * Stand-up Meetings
-        * [week 1](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/Week-1-Stand-up-(Yarden))
+        * [week 1](Week-1-Stand-up-(Yarden))
 * Milestones
     * [Alpaca]()
-    * [Bunny](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/Milestone-Bunny)
+    * [Bunny](Milestone-Bunny)
     * [Chipmunk]()
