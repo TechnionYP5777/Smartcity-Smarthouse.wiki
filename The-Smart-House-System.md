@@ -47,9 +47,14 @@ Applications have two options if they want to receive data:
 # Additional Products
 For testing purposes, several sensors and applications were created.
 ## SOS Button
+![sos](https://cloud.githubusercontent.com/assets/15971916/24309382/b3f719e2-10dc-11e7-837d-43ba77ae65fb.PNG)
 
 ## Stove Sensor
+![stove](https://cloud.githubusercontent.com/assets/15971916/24311449/426f8e4a-10e5-11e7-94f0-d357ebff726a.PNG)
+
 ## Vital Signs Sensor
+![vitals](https://cloud.githubusercontent.com/assets/15971916/24311463/5242a88e-10e5-11e7-80b0-6431aaef8e8c.PNG)
+
 
 # User Manual
 ## Run the Application
@@ -60,7 +65,9 @@ The application can be launched from the command line with the following command
 - `mvn exec:java@sensor_sim_vitals` - launches the Vitals sensor
 
 ## Add Sensors
+
 ## Add Applications
+
 ## Set the User's Information
 
 # Future Work
