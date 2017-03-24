@@ -20,13 +20,13 @@
 - [Future Work](#future-work)
 
 # General Description
-The **Smart House System** is an autonomous system which 
+The **Smart House System** is an autonomous system which receive data from house sensors and runs applications that operate based on this data.
 
-The system acts as a mediator between the 
+The system acts as a mediator between the sensors and the applications. The sensors send data to the system, and the system notifies the applications that a new data has been received. 
 
-an autonomous system which will incorporate a number of monitoring tools which receive data from house sensors
+Applications and sensors that are developed by 3rd party developers, must implement the platform's API.
 
-keeps track of the well being and day to day activity of an elderly person. The purpose of this project is to develop the core of the system, alongside several tools that will be able to achieve this goal.
+The system keeps track of the well being and day to day activity of the user. In an emergency, the applications can send alerts to various emergency contacts.
 
 # System Components
 ![](https://s28.postimg.org/6qvjecbf1/sys_Overview.png)
