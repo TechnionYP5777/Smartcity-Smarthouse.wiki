@@ -3,16 +3,14 @@ The **Smart House System** is an autonomous system which
 
 The system acts as a mediator between the 
 
-
 an autonomous system which will incorporate a number of monitoring tools which receive data from house sensors
-
-
 
 keeps track of the well being and day to day activity of an elderly person. The purpose of this project is to develop the core of the system, alongside several tools that will be able to achieve this goal.
 
 # Table of Contents
-- [General Description]()
-
+- [General Description](#general-description)
+- [System Components](#system-components)
+   - [System Core]()
 
 
 
@@ -20,11 +18,6 @@ keeps track of the well being and day to day activity of an elderly person. The 
 # System Components
 ![](https://s28.postimg.org/6qvjecbf1/sys_Overview.png)
 
-
-* Sensors - The sensors are physical components, able to receive information from the outside world.
-
-* Database - The place where all the gathered information is saved.
-* Modules/Applications - Receive information from one or more sensors, process it and make decisions.
 ## System Core
 This is the core of the whole system. It manages the communication with all other parts, passing information from one part to another. It has several main responsibilities:
 * Receiving information from sensors.
@@ -36,13 +29,10 @@ The core acts as an intermediary between the different parts:
 * It supplies an interface for modules to ask for information, or to add their listeners for data coming from the sensors.
 
 ## Database
-As its name suggests, the database will hold all the gathered information, mainly data collected from the sensors. When new information is available, the sensor sends it to the core, which updates the database accordingly. This data is then used by modules/applications to make decisions.
+The database will hold all the gathered information, mainly data collected from the sensors. When new information is available, the sensor sends it to the core, which updates the database accordingly. This data is then used by modules/applications to make decisions.
 
 ## Sensors
 Sensors are physical components, usually coupled with a low level software application (firmware), that are able to receive information from the outside world, process it into a readable format (e.g. JSON) and pass it to other parts of the system. In our system, the data will be sent to the system core and stored in the database for future access.
-
-
-
 
 ## Applications
 Applications are parts of the system that receive the gathered data, and decide what to do; they implement the logic. e.g. - an application can ask for information regarding the heart rate of an elder person (if such a sensor has been deployed) and decide whether or not to alert him or her if the heart rate has exceeded a certain limit.
