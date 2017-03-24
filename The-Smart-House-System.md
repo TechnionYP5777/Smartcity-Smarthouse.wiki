@@ -1,12 +1,3 @@
-# General Description
-The **Smart House System** is an autonomous system which 
-
-The system acts as a mediator between the 
-
-an autonomous system which will incorporate a number of monitoring tools which receive data from house sensors
-
-keeps track of the well being and day to day activity of an elderly person. The purpose of this project is to develop the core of the system, alongside several tools that will be able to achieve this goal.
-
 # Table of Contents
 - [General Description](#general-description)
 - [System Components](#system-components)
@@ -28,6 +19,14 @@ keeps track of the well being and day to day activity of an elderly person. The 
     - [Create Your Own Sensor and Application](#create-your-own-sensor-and-application)
 - [Future Work](#future-work)
 
+# General Description
+The **Smart House System** is an autonomous system which 
+
+The system acts as a mediator between the 
+
+an autonomous system which will incorporate a number of monitoring tools which receive data from house sensors
+
+keeps track of the well being and day to day activity of an elderly person. The purpose of this project is to develop the core of the system, alongside several tools that will be able to achieve this goal.
 
 # System Components
 ![](https://s28.postimg.org/6qvjecbf1/sys_Overview.png)
