@@ -19,7 +19,7 @@ keeps track of the well being and day to day activity of an elderly person. The 
 # System Components
 ![](https://s28.postimg.org/6qvjecbf1/sys_Overview.png)
 
-* System Core - The core of the project, receives information from sensors, stores it in databases and forwards it to modules/applications.
+
 * Sensors - The sensors are physical components, able to receive information from the outside world.
 
 * Database - The place where all the gathered information is saved.
@@ -39,7 +39,10 @@ As its name suggests, the database will hold all the gathered information, mainl
 
 ## Sensors
 Sensors are physical components, usually coupled with a low level software application (firmware), that are able to receive information from the outside world, process it into a readable format (e.g. JSON) and pass it to other parts of the system. In our system, the data will be sent to the system core and stored in the database for future access.
-[The Sensors Communication Protocol]()
+
+
+
+
 ## Applications
 Applications are parts of the system that receive the gathered data, and decide what to do; they implement the logic. e.g. - an application can ask for information regarding the heart rate of an elder person (if such a sensor has been deployed) and decide whether or not to alert him or her if the heart rate has exceeded a certain limit.
 
@@ -68,10 +71,10 @@ The application can be launched from the command line with the following command
 - `mvn exec:java@sensor_sim_stove` - launches the Stove sensor
 - `mvn exec:java@sensor_sim_vitals` - launches the Vitals sensor
 
-## Add Sensors
+## Add Sensors to the House
 ![sensors](https://cloud.githubusercontent.com/assets/15971916/24311623/07e838ac-10e6-11e7-809b-1d9f2d403a7b.PNG)
 
-## Add Applications
+## Add Applications to the House
 ![apps](https://cloud.githubusercontent.com/assets/15971916/24311548/b835be38-10e5-11e7-8cb3-71a12cfbb0c6.PNG)
 
 ![error](https://cloud.githubusercontent.com/assets/15971916/24311552/bb8e0630-10e5-11e7-8601-9bbc170b0b0f.PNG)
@@ -83,5 +86,9 @@ The application can be launched from the command line with the following command
 ### Emergency Contacts
 ![contacts](https://cloud.githubusercontent.com/assets/15971916/24311560/c6e86642-10e5-11e7-9f8d-9967f80b2196.PNG)
 
+## Create Your Own Sensor and Application
+The system is designed to handle 3rd party sensors and applications.
+- Sensors that wish to communicate with the system must follow this communication protocol: [The Sensors Communication Protocol]()
+- Applications that wish to be installed on the system must implement the following API: [The SmartHouseApplication API](wiki/The-SmartHouseApplication-API)
 
 # Future Work
