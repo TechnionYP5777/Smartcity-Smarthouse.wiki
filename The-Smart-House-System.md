@@ -75,15 +75,26 @@ The application can be launched from the command line with the following command
 ![sensors](https://cloud.githubusercontent.com/assets/15971916/24311623/07e838ac-10e6-11e7-809b-1d9f2d403a7b.PNG)
 
 ## Add Applications to the House
-![apps](https://cloud.githubusercontent.com/assets/15971916/24311548/b835be38-10e5-11e7-8cb3-71a12cfbb0c6.PNG)
+Open the `applications` tab to view the applications management window.
 
+The installed applications are listed on the left panel. Click on their names to open their application window. Note that the applications are always running in the background.
+
+To open the installer window, press the green plus button:
+![apps](https://cloud.githubusercontent.com/assets/15971916/24311548/b835be38-10e5-11e7-8cb3-71a12cfbb0c6.PNG)
+Click on `Browse` to browse for a jar file that contains the application, and then press `Install`.
+
+If the installation is successful, the application's name will be added to the list on the left panel. If not, an error message will popup, for example:
 ![error](https://cloud.githubusercontent.com/assets/15971916/24311552/bb8e0630-10e5-11e7-8601-9bbc170b0b0f.PNG)
 
 ## Set the User's Information
 ### User Personal Information
+Save the user's personal info
 ![userinfo](https://cloud.githubusercontent.com/assets/15971916/24311563/c958f856-10e5-11e7-8423-db134feb8254.PNG)
 
 ### Emergency Contacts
+Add information of emergency contacts, and choose their emergency level:
+- NOTIFY_ELDRLY
+- ...
 ![contacts](https://cloud.githubusercontent.com/assets/15971916/24311560/c6e86642-10e5-11e7-9f8d-9967f80b2196.PNG)
 
 ## Create Your Own Sensor and Application
