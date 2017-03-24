@@ -22,7 +22,11 @@ keeps track of the well being and day to day activity of an elderly person. The 
     - [Run the Application](#run-the-application)
     - [Add Sensors to the House](#add-sensors-to-the-house)
     - [Add Applications to the House](#add-applications-to-the-house)
-    - [Set the User's Information](#Set the User's Information)
+    - [Set the User's Information](#set-the-users-information)
+        - [User Personal Information](#user-personal-information)
+        - [Emergency Contacts](#emergency-contacts)
+    - [Create Your Own Sensor and Application](#create-your-own-sensor-and-application)
+- [Future Work](#future-work)
 
 
 # System Components
