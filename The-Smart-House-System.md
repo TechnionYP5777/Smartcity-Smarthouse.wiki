@@ -89,6 +89,6 @@ The application can be launched from the command line with the following command
 ## Create Your Own Sensor and Application
 The system is designed to handle 3rd party sensors and applications.
 - Sensors that wish to communicate with the system must follow this communication protocol: [The Sensors Communication Protocol]()
-- Applications that wish to be installed on the system must implement the following API: [The SmartHouseApplication API](wiki/The-SmartHouseApplication-API)
+- Applications that wish to be installed on the system must implement the following API: [The SmartHouseApplication API](The-SmartHouseApplication-API)
 
 # Future Work
