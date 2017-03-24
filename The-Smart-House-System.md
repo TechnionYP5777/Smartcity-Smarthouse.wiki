@@ -10,6 +10,12 @@ an autonomous system which will incorporate a number of monitoring tools which r
 
 keeps track of the well being and day to day activity of an elderly person. The purpose of this project is to develop the core of the system, alongside several tools that will be able to achieve this goal.
 
+
+
+
+
+
+
 # System Components
 ![](https://s28.postimg.org/6qvjecbf1/sys_Overview.png)
 
@@ -19,20 +25,18 @@ keeps track of the well being and day to day activity of an elderly person. The 
 * Database - The place where all the gathered information is saved.
 * Modules/Applications - Receive information from one or more sensors, process it and make decisions.
 ## System Core
-The system core, as its name suggests, is the core of the whole system. It manages the communication with all other parts, passing information from one part to another. It has several main responsibilities:
-
+This is the core of the whole system. It manages the communication with all other parts, passing information from one part to another. It has several main responsibilities:
 * Receiving information from sensors.
 * Storing gathered information in databases.
 * Retrieving information from databases and passing them to applications.
 
 The core acts as an intermediary between the different parts:
-
 * It receives information from all the sensors and stores them in the database. To receive the information, it provides a common interface that all sensors must comply to in order to be added to the system.
 * It supplies an interface for modules to ask for information, or to add their listeners for data coming from the sensors.
 
 ## Database
 As its name suggests, the database will hold all the gathered information, mainly data collected from the sensors. When new information is available, the sensor sends it to the core, which updates the database accordingly. This data is then used by modules/applications to make decisions.
-## User Information and Alert Setup
+
 ## Sensors
 Sensors are physical components, usually coupled with a low level software application (firmware), that are able to receive information from the outside world, process it into a readable format (e.g. JSON) and pass it to other parts of the system. In our system, the data will be sent to the system core and stored in the database for future access.
 [The Sensors Communication Protocol]()
@@ -65,9 +69,19 @@ The application can be launched from the command line with the following command
 - `mvn exec:java@sensor_sim_vitals` - launches the Vitals sensor
 
 ## Add Sensors
+![sensors](https://cloud.githubusercontent.com/assets/15971916/24311623/07e838ac-10e6-11e7-809b-1d9f2d403a7b.PNG)
 
 ## Add Applications
+![apps](https://cloud.githubusercontent.com/assets/15971916/24311548/b835be38-10e5-11e7-8cb3-71a12cfbb0c6.PNG)
+
+![error](https://cloud.githubusercontent.com/assets/15971916/24311552/bb8e0630-10e5-11e7-8601-9bbc170b0b0f.PNG)
 
 ## Set the User's Information
+### User Personal Information
+![userinfo](https://cloud.githubusercontent.com/assets/15971916/24311563/c958f856-10e5-11e7-8423-db134feb8254.PNG)
+
+### Emergency Contacts
+![contacts](https://cloud.githubusercontent.com/assets/15971916/24311560/c6e86642-10e5-11e7-9f8d-9967f80b2196.PNG)
+
 
 # Future Work
