@@ -48,7 +48,7 @@ The database will hold all the gathered information, mainly data collected from 
 Sensors are physical components, usually coupled with a low level software application (firmware), that are able to receive information from the outside world, process it into a readable format (e.g. JSON) and pass it to other parts of the system. In our system, the data will be sent to the system core and stored in the database for future access.
 
 ## Applications
-Applications are parts of the system that receive the gathered data, and decide what to do; they implement the logic. e.g. - an application can ask for information regarding the heart rate of an elder person (if such a sensor has been deployed) and decide whether or not to alert him or her if the heart rate has exceeded a certain limit.
+Applications are parts of the system that receive the gathered data and decide what to do; they implement the logic, e.g. - an application can ask for information regarding the heart rate of an elder person (if such a sensor has been deployed) and decide whether or not to alert him or her if the heart rate has exceeded a certain limit.
 
 Applications have two options if they want to receive data:
 
