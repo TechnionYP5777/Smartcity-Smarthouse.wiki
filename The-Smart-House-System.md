@@ -10,9 +10,19 @@ keeps track of the well being and day to day activity of an elderly person. The 
 # Table of Contents
 - [General Description](#general-description)
 - [System Components](#system-components)
-   - [System Core]()
-
-
+    - [System Core](#system-core)
+    - [Database](#database)
+    - [Sensors](#sensors)
+    - [Applications](#applications)
+- [Additional Products](#additional-products)
+    - [SOS Button](#sos-button)
+    - [Stove Sensor](#stove-sensor)
+    - [Vital Signs Sensor](#vital-signs-sensor)
+- [User Manual](#user-manual)
+    - [Run the Application](#run-the-application)
+    - [Add Sensors to the House](#add-sensors-to-the-house)
+    - [Add Applications to the House](#add-applications-to-the-house)
+    - [Set the User's Information](#Set the User's Information)
 
 
 # System Components
