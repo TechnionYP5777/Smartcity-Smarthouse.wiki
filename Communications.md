@@ -1,4 +1,4 @@
-To allow as much flexibility as possible, as well as having the option in the future to allow external companies support this project, we have decided to divide our project into multiple layers, each with its own purpose. To better understand the partitioning of our project, it is advised to read the [System Overview](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/System-Overview).
+To allow as much flexibility as possible, as well as having the option in the future to allow external companies support this project, we have decided to divide our project into multiple layers, each with its own purpose. To better understand the partitioning of our project, it is advised to read the [System Overview](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/The-Smart-House-System-Overview).
 
 Although the project is divided into several layers, each acting on its own, they must communicate to transmit data. There are several ways to send data from one layer to another - in this page we will discuss how this communication is done in this project.
 
