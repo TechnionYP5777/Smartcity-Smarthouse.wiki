@@ -34,6 +34,12 @@ class MyTest extends GuiTest {
   }
 }
 ```
+## Api
+Here are the manuals specifing the TestFx api:
+* Mouse: https://github.com/TestFX/TestFX/wiki/Mouse-Control
+* KeyBoard: https://github.com/TestFX/TestFX/wiki/Keyboard-Control
+* Assertions: https://github.com/TestFX/TestFX/wiki/Assertions
+* Waiting: https://github.com/TestFX/TestFX/wiki/Waiting
 ## Examples
 Here are some examples from the Testfx github wiki:
 * https://github.com/TestFX/TestFX/wiki/Login-form
