@@ -118,13 +118,6 @@ Save the user's personal info
 
 ### Emergency Contacts
 Add information of emergency contacts, and choose their emergency level.
-- Severity levels - 
-    - Low - contacts the client 
-    - Medium - contacts the designated contacts
-    - High - contacts the designated contacts and the appropriate emergency service
-- Means of contact - 
-    - Email - sent directly from the house
-    - SMS, phone call - forwarded to the community manager who will execute those requests
 
 ![contacts](https://cloud.githubusercontent.com/assets/15971916/24311560/c6e86642-10e5-11e7-9f8d-9967f80b2196.PNG)
 
