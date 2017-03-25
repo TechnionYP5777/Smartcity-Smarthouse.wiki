@@ -3,7 +3,8 @@
     * [The Applications Installer](The-Applications-Installer)
     * [Communications](Communications)
 * API
-    * [The SmartHouseApplication API](The-SmartHouseApplication-API)
+    * [Applications API](The-SmartHouseApplication-API)
+    * [Sensors API](Sensors-API)
 * Meetings
     * Weekly Meetings
         * [week 1](Week-1)
