@@ -58,12 +58,24 @@ Applications have two options if they want to receive data:
 # Additional Products
 For testing purposes, several sensors and applications were created.
 ## SOS Button
+The SOS button can be pressed in case of emergency.
+
+The SOS Application listens to this sensor. If the button was pressed, the application  will send an alert to the client’s contacts via email and presents an alert screen.
+
 ![sos](https://cloud.githubusercontent.com/assets/15971916/24309382/b3f719e2-10dc-11e7-837d-43ba77ae65fb.PNG)
 
 ## Stove Sensor
+A stove that can be turned on or off. If the stove is on, its temperature can be measured.
+
+The Stove application processes the information being gathered by the stove sensor (is it on and what is the current temperature). The application defines threshold for abnormal behaviors when the stove is operating (has been running for too long or is too hot). These thresholds are either the default set by the application or configured by the client using the configuration screen. when the thresholds are passed, the application will send an alert to the client’s contacts via email.
+
 ![stove](https://cloud.githubusercontent.com/assets/15971916/24311449/426f8e4a-10e5-11e7-94f0-d357ebff726a.PNG)
 
 ## Vital Signs Sensor
+A wristband that measures the client’s pulse and blood pressure (systolic and diastolic).
+
+The Vitals application processes the information being gathered by the vitals sensor (pulse and blood pressure). If the application detects an abnormal (i.e., too high or too low) pulse or blood pressure, it alerts the client’s contacts via email.
+
 ![vitals](https://cloud.githubusercontent.com/assets/15971916/24311463/5242a88e-10e5-11e7-80b0-6431aaef8e8c.PNG)
 
 # User Manual
@@ -105,9 +117,14 @@ Save the user's personal info
 ![userinfo](https://cloud.githubusercontent.com/assets/15971916/24311563/c958f856-10e5-11e7-8423-db134feb8254.PNG)
 
 ### Emergency Contacts
-Add information of emergency contacts, and choose their emergency level:
-- NOTIFY_ELDRLY
-- ...
+Add information of emergency contacts, and choose their emergency level.
+- Severity levels - 
+    - Low - contacts the client 
+    - Medium - contacts the designated contacts
+    - High - contacts the designated contacts and the appropriate emergency service
+- Means of contact - 
+    - Email - sent directly from the house
+    - SMS, phone call - forwarded to the community manager who will execute those requests
 
 ![contacts](https://cloud.githubusercontent.com/assets/15971916/24311560/c6e86642-10e5-11e7-9f8d-9967f80b2196.PNG)
 
