@@ -67,7 +67,7 @@ The SOS Application listens to this sensor. If the button was pressed, the appli
 ## Stove Sensor
 A stove that can be turned on or off. If the stove is on, its temperature can be measured.
 
-The Stove application processes the information being gathered by the stove sensor (is it on and what is the current temperature). The application defines threshold for abnormal behaviors when the stove is operating (has been running for too long or is too hot). These thresholds are either the default set by the application or configured by the client using the configuration screen. when the thresholds are passed, the application will send an alert to the client’s contacts via email.
+The Stove application processes the information being gathered by the stove sensor (is it on and what is the current temperature). The application defines threshold for abnormal behaviors when the stove is operating (has been running for too long or is too hot). These thresholds are either the default set by the application or configured by the client using the configuration screen. When the thresholds are passed, the application will send an alert to the client’s contacts via email.
 
 ![stove](https://cloud.githubusercontent.com/assets/15971916/24311449/426f8e4a-10e5-11e7-94f0-d357ebff726a.PNG)
 
