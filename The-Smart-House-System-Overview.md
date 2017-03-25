@@ -28,6 +28,8 @@ Applications and sensors that are developed by 3rd party developers, must implem
 
 The system keeps track of the well being and day to day activity of the user. In an emergency, the applications can send alerts to various emergency contacts.
 
+The system is also responsible for alerts and notifications, and on request from an application through the defined API, will contact the appropriate contacts (according to their emergency-level).
+
 # System Components
 ![](https://s28.postimg.org/6qvjecbf1/sys_Overview.png)
 
