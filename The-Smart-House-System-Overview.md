@@ -22,9 +22,9 @@
 # General Description
 The **Smart House System** is an autonomous system which receives data from house sensors, stores it in a database and runs applications that operate based on this data.
 
-The system keeps track of the well being and day to day activity of the user. It monitors the user's state via the sensors, and analyzes his behavior via the applications. The system can send alerts and notifications, and on request from an application through the defined API, will contact the appropriate contacts (according to their emergency-level).
+The system keeps track of the well being and day to day activity of the user. It monitors the user's state via the sensors and analyzes his or her behavior via the applications. The system can send alerts and notifications, and on request from an application through the defined API, will contact the appropriate contacts (according to their emergency-level).
 
-The system acts as a mediator between the sensors and the applications. The sensors send data to the system, and the system notifies the applications that a new data has been received. 
+The system acts as a mediator between the sensors and the applications. The sensors send data to the system and the system notifies the applications that a new data has been received. 
 
 Applications and sensors that are developed by 3rd party developers, must implement the platform's API.
 
