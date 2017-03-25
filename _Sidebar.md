@@ -1,8 +1,8 @@
-* System
+* System Overview
     * [The Smart House System Overview](The-Smart-House-System-Overview)
     * [The Applications Installer](The-Applications-Installer)
     * [Communications](Communications)
-* API
+* API for Developers
     * [Applications API](The-SmartHouseApplication-API)
     * [Sensors API](Sensors-API)
 * Meetings
@@ -11,6 +11,8 @@
     * Stand-up Meetings
         * [week 1](Week-1-Stand-up-(Yarden))
 * Milestones
-    * [Alpaca]()
+    * [Alpaca](Milestone-Alpaca)
     * [Bunny](Milestone-Bunny)
-    * [Chipmunk]()
+    * [Chipmunk](Milestone-Chipmunk)
+* Coding Conventions
+    * [Labels](Labels)
