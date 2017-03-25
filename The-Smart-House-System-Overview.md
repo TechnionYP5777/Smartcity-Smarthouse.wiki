@@ -62,7 +62,7 @@ The SOS button can be pressed in case of emergency.
 
 The SOS Application listens to this sensor. If the button was pressed, the application  will send an alert to the client’s contacts via email and presents an alert screen.
 
-![sos](https://cloud.githubusercontent.com/assets/15971916/24309382/b3f719e2-10dc-11e7-837d-43ba77ae65fb.PNG)
+![sos_gif](https://cloud.githubusercontent.com/assets/15971916/24317747/b7cd65d8-110b-11e7-88c3-99988bec4c15.gif)
 
 ## Stove Sensor
 A stove that can be turned on or off. If the stove is on, its temperature can be measured.
