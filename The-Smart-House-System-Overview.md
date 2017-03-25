@@ -26,9 +26,7 @@ The system acts as a mediator between the sensors and the applications. The sens
 
 Applications and sensors that are developed by 3rd party developers, must implement the platform's API.
 
-The system keeps track of the well being and day to day activity of the user. In an emergency, the applications can send alerts to various emergency contacts.
-
-The system is also responsible for alerts and notifications, and on request from an application through the defined API, will contact the appropriate contacts (according to their emergency-level).
+The system keeps track of the well being and day to day activity of the user. It monitors the user's state via the sensors, and analyzes his behavior via the applications. The system can send alerts and notifications, and on request from an application through the defined API, will contact the appropriate contacts (according to their emergency-level).
 
 # System Components
 ![](https://s28.postimg.org/6qvjecbf1/sys_Overview.png)
@@ -125,7 +123,7 @@ Add information of emergency contacts, and choose their emergency level.
 
 ## Create Your Own Sensor and Application
 The system is designed to handle 3rd party sensors and applications.
-- Sensors that wish to communicate with the system must follow this communication protocol: [The Sensors Communication Protocol]()
+- Sensors that wish to communicate with the system must follow this communication protocol: [The Sensors Communication Protocol](Sensors-API)
 - Applications that wish to be installed on the system must implement the following API: [The SmartHouseApplication API](The-SmartHouseApplication-API)
 
 # Future Work
