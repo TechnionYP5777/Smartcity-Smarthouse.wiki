@@ -13,6 +13,7 @@
         * [week 2](Week-2)
     * Stand-up Meetings
         * [week 1](Week-1-Stand-up-(Yarden))
+        * [week 2](Week-2(stand-up))
 * Milestones
     * [Alpaca](Milestone-Alpaca)
     * [Bunny](Milestone-Bunny)
