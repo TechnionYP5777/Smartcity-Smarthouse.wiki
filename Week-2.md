@@ -1,4 +1,5 @@
 in the meeting we:
+* At the beginning of the meeting we got Alex introduced to the project.
 * discussed the plan for the semester and assigned missions:
     + logging infrastructure - Ron.
     + hiatus page - Inbal.
