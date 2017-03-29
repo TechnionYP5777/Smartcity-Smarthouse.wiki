@@ -18,6 +18,7 @@
     * [Alpaca](Milestone-Alpaca)
     * [Bunny](Milestone-Bunny)
     * [Chipmunk](Milestone-Chipmunk)
+    * [Duckling](Milestone-Duckling)
 * Other
     * [Writing a JavaFX Application](Writing-a-JavaFX-Application)
     * [Testing JavaFX Applications](Testing-JavaFX-Applications)
