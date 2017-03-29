@@ -121,6 +121,15 @@ Add information of emergency contacts, and choose their emergency level.
 
 ![contacts](https://cloud.githubusercontent.com/assets/15971916/24311560/c6e86642-10e5-11e7-9f8d-9967f80b2196.PNG)
 
+There are several emergency levels, in case a contact is defined with a specific emergency level, he will be informed on any occasion matching his emergency level. The emergency levels are:
+1. *Notify Elderly*: Send a notification to the client, and notify him there is an abnormality. 
+2. *Email Emergency Contact*: Send an email to the emergency contacts in this category. 
+3. *SMS Emergency Contact*: Send a SMS to the emergency contacts in this category. 
+4. *Call Emergency Contact*: Call the emergency contacts in this category. 
+5. *Contact Police*: Notify the emergency contacts in this category in any case requiring contacting the police.
+6. *Contact Hospital*: Notify the emergency contacts in this category in any case requiring contacting the hospital.
+7. *Contact Fire Fighters*: Notify the emergency contacts in this category in any case requiring contacting the fire fighters.
+
 ## Create Your Own Sensor and Application
 The system is designed to handle 3rd party sensors and applications.
 - Sensors that wish to communicate with the system must follow this communication protocol: [The Sensors Communication Protocol](Sensors-API)
