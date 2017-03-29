@@ -1,5 +1,5 @@
 # Motivation
-In order to achieve full integration and successful  overall data flow, communication between all parts should be finalized. In this milestone we will complete the integration of the system and extend the functionalities in each part.
+In order to achieve full integration and successful overall data flow, communication between all parts should be finalized. In this milestone we will complete the integration of the system and extend the functionalities in each part.
  
 # Our main goals
 
