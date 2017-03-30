@@ -1,1 +1,1 @@
-Welcome to the SmartCity-Elderly-Support wiki!
+Welcome to the SmartCity-SmartHouse wiki!
