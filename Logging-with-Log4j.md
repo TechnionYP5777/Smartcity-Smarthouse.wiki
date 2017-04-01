@@ -32,10 +32,10 @@ Add the following dependency to pom.xml file:
 [Log4j Configuration Deep Dive](https://makotoconsulting.com/blog/-/blogs/log4j-configuration-deep-dive-video-?_33_redirect=https%3A%2F%2Fmakotoconsulting.com%3A443%2Fblog%3Fp_p_id%3D33%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-1%26p_p_col_count%3D2%26_33_groupId%3D10184%26_33_keywords%3Dlog4j%26_33_struts_action%3D%252Fblogs%252Fsearch%26_33_redirect%3Dhttps%253A%252F%252Fmakotoconsulting.com%253A443%252Fblog%253Fp_p_id%253D33%2526p_p_lifecycle%253D0%2526p_p_state%253Dnormal%2526p_p_mode%253Dview%2526p_p_col_id%253Dcolumn-1%2526p_p_col_count%253D2%26_33_formDate%3D1491075159932)
 
 # Learn more about Log4j
-- [Apache Log4j](https://logging.apache.org/log4j/2.x/)
-- [Logging and log4j.properties explained](https://www.youtube.com/watch?v=-GkRuFU_sUg)
-- [Log4j Configuration Deep Dive!](https://www.youtube.com/watch?v=V8t6hKjbIgg)
-- [log4j Tutorial](https://www.tutorialspoint.com/log4j/index.htm)
+- [Logging and log4j.properties explained - Video](https://www.youtube.com/watch?v=-GkRuFU_sUg)
+- [Log4j Configuration Deep Dive! - Video](https://www.youtube.com/watch?v=V8t6hKjbIgg)
+- [tutorials point - log4j Tutorial](https://www.tutorialspoint.com/log4j/index.htm)
 
 # Log4j 2
-[Migrating from Log4j 1.x](https://logging.apache.org/log4j/2.x/manual/migration.html)
+- [Apache Log4j 2](https://logging.apache.org/log4j/2.x/)
+- [Migrating from Log4j 1.x](https://logging.apache.org/log4j/2.x/manual/migration.html)
