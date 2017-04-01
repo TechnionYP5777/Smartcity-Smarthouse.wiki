@@ -3,7 +3,7 @@ Log4j is the industry-standard freeware logging tool for Java.
 # Logging levels
 | Log Level | Priority Order | Description |
 |  :---:  |  :---:  |  :---:  | 
-| FATAL | 1 - High | - | Designates very severe error events that will presumably lead the application to abort. |
+| FATAL | 1 - High | Designates very severe error events that will presumably lead the application to abort. |
 | ERROR | 2 | Designates error events that might still allow the application to continue running. Usually will be logged in a `catch` block. |
 | INFO | 3 | Designates informational messages that highlight the progress of the application at coarse-grained level. |
 | WARN | 4 | Designates potentially harmful situations. |
