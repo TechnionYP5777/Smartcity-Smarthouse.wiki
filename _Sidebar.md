@@ -5,8 +5,9 @@
 * API for Developers
     * [Applications API](The-SmartHouseApplication-API)
     * [Sensors API](Sensors-API)
-* Coding Conventions
+* Conventions
     * [Labels](Labels)
+    * [Coding Conventions](Coding-Conventions)
 * Meetings
     * Weekly Meetings
         * [week 1](Week-1)
