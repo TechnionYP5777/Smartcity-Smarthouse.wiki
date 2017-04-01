@@ -23,4 +23,4 @@
 * Other
     * [Writing a JavaFX Application](Writing-a-JavaFX-Application)
     * [Testing JavaFX Applications](Testing-JavaFX-Applications)
-    * [Log4j](Log4j)
+    * [Logging with Log4j](Logging-with-Log4j)
