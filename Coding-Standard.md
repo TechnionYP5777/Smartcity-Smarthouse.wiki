@@ -21,7 +21,7 @@ This page defines the coding standards of our project and applies for all its co
 - Don't push commented-out code. If you must, explain why it is commented-out with a `TODO` to whoever should un-comment it.
 
 # Documentation
-- Each class should have a documentation including a short description, then `@author` and `@since` annotations. Example:
+- Each class should have `@author` and `@since` annotations, as well as a short description of the class. Example:
 ```Java
 /**
  * @author Yarden
