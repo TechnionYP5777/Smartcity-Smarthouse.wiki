@@ -3,5 +3,34 @@
 This page defines the coding standards of our project and applies for all its contributors.
 
 # Environment
-- This project is written (mainly) in Java. If you wish to add code written in other languages, you must ask for permission.
+- This project is written (mainly) in Java.
+    - Use JDK 8 (latest version).
+    - If you wish to add code written in other languages, ask for permission.
 - The IDE we work with is Eclipse Java Neon, with the newest version of the Spartanizer plugin installed.
+
+# Spartanization
+- Fully spartanize the project before pushing commits.
+- Disable Centification and Dollarization: Go to `Window` -> `Preferences` -> `Java` -> `Installed JREs` -> `Laconization Tips` and uncheck them.
+
+# Before Pushing Commits
+- Make sure there are no warnings.
+- Run all tests.
+    - If a test fails, fix it before pushing.
+    - If you can't do it right now: Push your code, open an issue with a `Bug` label and explain the problem the best you can.
+- Don't push commented-out code. If you must, explain why it is commented-out with a `TODO` to whoever should un-comment it.
+
+# Documentation
+- Each class should have a documentation including a short description, then `@author` and `@since` annotations. Example:
+```Java
+/**
+ * @author Yarden
+ * @author Ron
+ * @since 3.4.17
+ *
+ * <short description>
+ */
+```
+- If you add code that is non-trivial in your opinion, add a short comment to explain it.
+- Add JavaDoc to `public` and `protected` methods.
+
+# Code Coverage
