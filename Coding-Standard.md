@@ -13,7 +13,8 @@ This page defines the coding standards of our project and applies for all its co
 - Disable Centification and Dollarization: Go to `Window` -> `Preferences` -> `Java` -> `Installed JREs` -> `Laconization Tips` and uncheck them.
 
 # Before Pushing Commits
-- Make sure there are no warnings.
+- Avoid warnings.
+    - If you see warnings in the code, try to solve them (even if they are not yours). Consult the team if necessary.
 - Run all tests.
     - If a test fails, fix it before pushing.
     - If you can't do it right now: Push your code, open an issue with a `Bug` label and explain the problem the best you can.
@@ -34,3 +35,6 @@ This page defines the coding standards of our project and applies for all its co
 - Add JavaDoc to `public` and `protected` methods.
 
 # Code Coverage
+- We wish to achieve code coverage of 75%.
+- We use the [Codecov](https://codecov.io/) in order to measure our code coverage.
+ - For more detailed explanation, read the Testing wiki page.
