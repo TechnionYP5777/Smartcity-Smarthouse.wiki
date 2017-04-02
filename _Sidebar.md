@@ -7,7 +7,7 @@
     * [Sensors API](Sensors-API)
 * Conventions
     * [Labels](Labels)
-    * [Coding Standard](Coding-Conventions)
+    * [Coding Standard](Coding-Standard)
 * Meetings
     * Weekly Meetings
         * [week 1](Week-1)
