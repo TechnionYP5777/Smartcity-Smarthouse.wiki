@@ -8,6 +8,7 @@
 * Conventions
     * [Labels](Labels)
     * [Coding Standard](Coding-Standard)
+    * [Testing](Testing-Conventions)
 * Meetings
     * Weekly Meetings
         * [week 1](Week-1)
