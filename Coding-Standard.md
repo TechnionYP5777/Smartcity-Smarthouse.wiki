@@ -18,6 +18,21 @@ This page defines the coding standards of our project and applies for all its co
     - If you can't do it right now: Push your code, open an issue with a `Bug` label and explain the problem the best you can.
 - Don't push commented-out code. If you must, explain why it is commented-out with a `TODO` to whoever should un-comment it.
 
+# Commits: Content & Structure
+- Try to commit a reasonable amount of code that makes sense logically.
+- Your commits should have the following structure:
+    ```
+    <Block> : <Title>
+    
+    <Explanations>
+
+    Issue: #<Issue number>.
+    ```
+    - **Block**: Specifies the part of the code you worked on (examples for our project: Android, Sensors, System, etc.)
+    - **Title**: A few words describing your commit (e.g. "Adding new server")
+    - **Explanation**: Explanation of the new features and / or content you added in this commit
+    - **Issue number**: The number of the issue that is relevant to this commit
+  
 # Documentation
 - Each class should have `@author` and `@since` annotations, as well as a short description of the class.
     - Write your name and not your email in the `@author` annotation.
