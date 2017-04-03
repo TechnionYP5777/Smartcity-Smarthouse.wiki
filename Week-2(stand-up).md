@@ -17,6 +17,9 @@ we agreed on the following task assigment for the next couple of weeks:
 * Logging and persistent system, research – Ron.
 * Elia and Yarden – sensors can run applications and receive messages.
 * Yarden – code coverage, raising code coverage percentage and look up how to ignore the gui classes.
-* Yarden and Roy – GUI testing, define test cases and write the tests using the TestFx library.  
+* Yarden and Roy – GUI testing, define test cases and write the tests using the TestFx library.
+* Inbal - create milestone and label pages.
+* Inbal - manage hitus page
+* Inbal - start working on moving the server to the cloud.   
 * Tanya – check what Yossi means by choose an admin.
 * Finish WIKIS!!!!!!!!!!!!!
