@@ -16,7 +16,8 @@ This page defines the coding standards of our project and applies for all its co
 - Run all tests.
     - If a test fails, fix it before pushing.
     - If you can't do it right now: Push your code, open an issue with a `Bug` label and explain the problem the best you can.
-- Don't push commented-out code. If you must, explain why it is commented-out with a `TODO` to whoever should un-comment it.
+- Don't push commented-out code.
+    - If you must, explain why it is commented-out with a `TODO` to whoever should un-comment it.
 
 # Commits: Content & Structure
 - Try to commit a reasonable amount of code that makes sense logically.
@@ -26,7 +27,7 @@ This page defines the coding standards of our project and applies for all its co
     
     <Explanations>
 
-    Issue: #<Issue number>.
+    Issue: #<Issue number>
     ```
     - **Block**: Specifies the part of the code you worked on (examples for our project: Android, Sensors, System, etc.)
     - **Title**: A few words describing your commit (e.g. "Adding new server")
@@ -37,15 +38,15 @@ This page defines the coding standards of our project and applies for all its co
 - Each class should have `@author` and `@since` annotations, as well as a short description of the class.
     - Write your name and not your email in the `@author` annotation.
     - Example:
-```Java
-/**
- * @author Yarden
- * @author Ron
- * @since 3.4.17
- *
- * <short description>
- */
-```
+        ```Java
+        /**
+         * @author Yarden
+         * @author Ron
+         * @since 3.4.17
+         *
+         * <short description>
+         */
+        ```
 - If you add code that is non-trivial in your opinion, add a short comment to explain it.
 - Add JavaDoc to `public` and `protected` methods.
 
