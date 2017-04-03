@@ -1,9 +1,9 @@
 # Genral Information
 ### Code Coverage
-as of writing this document our project stands at ~60% code coverage. we aim to raise the coverage to 70% on all System related classes (not including the System GUI - which will be tested as much as possible using TestFx) i.e. we will exclude all classes that are application or sensor related from the calculation. 
+As of writing this document our project stands at ~60% code coverage. We aim to raise the coverage to 70% on all System related classes (not including the System GUI - which will be tested as much as possible using TestFx) i.e. we will exclude all classes that are application or sensor related from the calculation. 
 We use the CodeCov platform to check our code coverage.
 ### Running The Test
-run `mvn test` from the root of the repository.
+Run `mvn test` from the root of the repository.
 ### Continues integration
 Using Travis. Each commit invokes all of the tests to run, simulating a regression check. if a programmer screwed up the system with his change we get notified.
 # Testing GuideLine
@@ -28,7 +28,7 @@ There’s more useful annotations available and developers should maximise these
 ### Don’t just pass the test just for the sake of passing it!
 Of course, everyone can just write ‘assert(true)’ just for the sake of passing a test case, but then what’s the point of doing it in the first place? The whole strategy of doing Junit test case is the fact that we want to ensure that the system is stable and scalable against any new extensions and requirements.
 ### Be creative with your test case!
-There will be a lot of scenarios possible for your test cases and in some instances, you might be dealing with a service that needs to generate specific HTML templates, velocity, jasper or wsdl files. Developers need to be creative to account for these specific scenarios. It’s not just about testing your Java Service code and check if it will give you no exception. It should do what it supposed to do.
+There will be a lot of scenarios possible for your test cases. It’s not just about testing your Java Service code and checking if it will give you any exception. It should do what it supposed to do.
 
 
 more information can be found in this terrific [Blog Post](https://examples.javacodegeeks.com/core-java/junit/junit-best-practices/) who wrote this rules of thumb and elaborates some more on the best practices of Junit testing    
