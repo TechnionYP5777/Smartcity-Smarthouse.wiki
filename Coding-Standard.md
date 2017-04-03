@@ -19,7 +19,9 @@ This page defines the coding standards of our project and applies for all its co
 - Don't push commented-out code. If you must, explain why it is commented-out with a `TODO` to whoever should un-comment it.
 
 # Documentation
-- Each class should have `@author` and `@since` annotations, as well as a short description of the class. Example:
+- Each class should have `@author` and `@since` annotations, as well as a short description of the class.
+    - Write your name and not your email in the `@author` annotation.
+    - Example:
 ```Java
 /**
  * @author Yarden
@@ -29,7 +31,6 @@ This page defines the coding standards of our project and applies for all its co
  * <short description>
  */
 ```
-    - Write your name and not your email in the `@author` annotation.
 - If you add code that is non-trivial in your opinion, add a short comment to explain it.
 - Add JavaDoc to `public` and `protected` methods.
 
