@@ -1,5 +1,3 @@
-*This page is not finished yet*
-
 This page defines the coding standards of our project and applies for all its contributors.
 
 # Environment
@@ -36,5 +34,5 @@ This page defines the coding standards of our project and applies for all its co
 
 # Code Coverage
 - We wish to achieve code coverage of 75%.
-- We use the [Codecov](https://codecov.io/) in order to measure our code coverage.
- - For more detailed explanation, read the Testing wiki page.
+- We use [Codecov](https://codecov.io/) in order to measure our code coverage.
+ - For more detailed explanation, read the [Testing](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Testing-Conventions) wiki page.
