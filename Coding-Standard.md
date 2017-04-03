@@ -29,6 +29,7 @@ This page defines the coding standards of our project and applies for all its co
  * <short description>
  */
 ```
+    - Write your name and not your email in the `@author` annotation.
 - If you add code that is non-trivial in your opinion, add a short comment to explain it.
 - Add JavaDoc to `public` and `protected` methods.
 
