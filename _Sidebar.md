@@ -15,9 +15,9 @@
         * [week 2](Week-2)
         * [week 3](Week-3)
     * Stand-up Meetings
-        * [week 1](Week-1(Stand-up))
-        * [week 2](Week-2(stand-up))
-        * [week 3](Week-3(stand-up))
+        * [week 1](Week-1-(Stand-up))
+        * [week 2](Week-2-(Stand-up))
+        * [week 3](Week-3-(Stand-up))
 * Milestones
     * [Alpaca](Milestone-Alpaca)
     * [Bunny](Milestone-Bunny)
