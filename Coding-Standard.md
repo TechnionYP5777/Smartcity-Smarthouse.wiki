@@ -51,6 +51,6 @@ This page defines the coding standards of our project and applies for all its co
 - Add JavaDoc to `public` and `protected` methods.
 
 # Code Coverage
-- We wish to achieve code coverage of 75%.
+- We wish to achieve code coverage of 70%.
 - We use [Codecov](https://codecov.io/) in order to measure our code coverage.
  - For more detailed explanation, read the [Testing](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Testing-Conventions) wiki page.
