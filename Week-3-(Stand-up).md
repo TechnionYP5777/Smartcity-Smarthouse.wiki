@@ -1,4 +1,4 @@
-<sub>Author: Elia Traore</sub><br><br>
+<sub>Author: Elia Traore</sub><br>
 ### Accomplishments
 * Ron - 
     - Researched about logging. Considered spartan's version and writing our own, concluded using `Log4j` is the best option.
