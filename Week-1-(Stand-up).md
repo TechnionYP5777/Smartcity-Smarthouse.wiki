@@ -1,4 +1,4 @@
-<sub>Meeting Date: 24.03.17     Author: Yarden Lev</sub><br>
+<sub>Meeting Date: 22.03.17     Author: Yarden Lev</sub><br>
 
 During the meeting we introduced our project (including a demo), reviewed some plans and new ideas for this semester and updated our labels.
 
