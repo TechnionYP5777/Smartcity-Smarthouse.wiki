@@ -1,4 +1,4 @@
-<sub>Author: Roy Shchory</sub><br>
+<sub>Meeting Date: 27.03.17     Author: Roy Shchory</sub><br>
 
 at the meeting we discussed out plans for the semester(as planned in the team meeting the previous day) and what each team mate accomplished this week.
 ### Accomplishments
