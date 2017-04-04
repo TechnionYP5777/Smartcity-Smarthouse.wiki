@@ -26,7 +26,7 @@
     - Opened 2 issues about use cases to be checked using GUI testing tools
 
 ### Dates
-* Due to Passover, all of the meetings next week are canceled.
+* Due to Passover, all of the meetings next week are cancelled.
 * 19.3 12:30 - Presenting our project presentation to Tanya (since 24-25.4 are dedicated to the course's projects presentations)
 
 #### misc. 
