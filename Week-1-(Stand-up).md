@@ -1,4 +1,4 @@
-<sub>Author: Yarden Lev</sub><br><br>
+<sub>Author: Yarden Lev</sub><br>
 
 During the meeting we introduced our project (including a demo), reviewed some plans and new ideas for this semester and updated our labels.
 
