@@ -3,8 +3,11 @@
     * [The Applications Installer](The-Applications-Installer)
     * [Communications](Communications)
 * API for Developers
-    * [Applications API](The-SmartHouseApplication-API)
-    * [Sensors API](Sensors-API)
+    * Applications API
+       * [Applications API](The-SmartHouseApplication-API)
+       * [Services](Services)
+    * Sensors API
+       * [Sensors API](Sensors-API)
 * Conventions
     * [Labels](Labels)
     * [Coding Standard](Coding-Standard)
@@ -26,5 +29,6 @@
 * Other
     * [Writing a JavaFX Application](Writing-a-JavaFX-Application)
     * [Testing JavaFX Applications](Testing-JavaFX-Applications)
-    * [Logging with Log4j](Logging-with-Log4j)
     * [Codecov: Getting Started](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Codecov:-Getting-Started)
+    * [Logging with Log4j](Logging-with-Log4j)
+    * [Integration Tests in a Multi-Module Maven Project](Integration-Tests-in-a-Multi-Module-Maven-Project)
