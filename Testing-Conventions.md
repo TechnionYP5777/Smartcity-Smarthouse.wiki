@@ -14,6 +14,13 @@ Test cases that can cause impact exhibit the following problems:
 * Test cases that require manual intervention
 ### Sensible Test Case names!
 All developers would agree on this. The test cases names should be valid and meaningful.
+
+Also, test classes' names must use the following naming conventions:
+- Test*
+- *Test
+- *TestCase
+
+By default Maven uses the following naming conventions when looking for tests to run.
 ###  Always aim to do one assertion for each test method
 One assertion = One test method. That’s the rule of thumb. If that rule is not followed try to break down the redundant scenarios.
 ### Assertions, maximize it!
