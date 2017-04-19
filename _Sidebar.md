@@ -17,6 +17,7 @@
         * [week 1](Week-1)
         * [week 2](Week-2)
         * [week 3](Week-3)
+        * [week 4](Week-4)
     * Stand-up Meetings
         * [week 1](Week-1-(Stand-up))
         * [week 2](Week-2-(Stand-up))
