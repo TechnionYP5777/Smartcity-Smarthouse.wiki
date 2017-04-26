@@ -7,3 +7,5 @@ In the same manner the logging in Java works, we would like our system to be abl
 
 The main idea which was presented and discussed was re-defining the structure of a message which is to be sent from the sensors to system and from our system will be dispatched to the different applications. The suggested structure is based on the tree-hierarchy. 
 A very basic example of a message to demonstrate this idea is: `sensor.external.billing.electricity.reading.read.12`. 
+
+The main goal is to create an (even) better communication protocol.
