@@ -3,6 +3,12 @@
 ### Miscellaneous 
    -  We accept the new idea for the messages' structure. We will plan ahead the changes which should be implemented in our next team-meeting.
 
+### Important notes:
+We all agreed on some pointers for our future work on the project:
+* Keep code-coverage high
+* Do not underestimate documentation! It is important to keep our project documented well.
+* Don't forget the coding standards.
+
 ### Plans for next week
 Continue working -
 * Solve issues related to GUI testing (Roy)
