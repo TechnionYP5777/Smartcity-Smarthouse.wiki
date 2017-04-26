@@ -1,3 +1,5 @@
+<sub>Meeting Date: 26.04.17     Author: Inbal Zukerman</sub><br>
+
 > **_Welcome changing requirements, even late in development. Agile processes harness change for the customer's competitive advantage._**
 
 
