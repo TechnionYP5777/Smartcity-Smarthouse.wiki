@@ -32,7 +32,12 @@ Continue working -
     - Started to work on the API to manage the user information.
     - Additional work on the presentation with Elia.
 * Yarden - 
-    
+    - Wrote a wiki page about Codecov
+    - Solved a bug in the sensors' server
+    - Wrote tests for sensors and increased code coverage
+    - Found a bug related to the GUI testing (that was later solved by Ron and Roy)
+    - Added logging and documentation to the sensors' part
+    - Started learning about GUI testing
 * Roy - 
    - Successful GUI testing
    - Researching the right way to bundle tests together (multiple tests in class problem)
