@@ -26,6 +26,9 @@ We all agreed on some pointers for our future work on the project:
     - Initial (basic) research on our ability to migrate our sensor server to a cloud.
     
 * Alex - 
+     - Completed few Cloud Messaging guides.
+     - Ran some examples on Android Intent Objects to study Email sending.
+     - Started working with google Firebase 
    
 * Inbal - 
     - Implemented communication and data-update of the server and tested it.
