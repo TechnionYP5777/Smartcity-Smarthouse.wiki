@@ -15,6 +15,7 @@ We all agreed on some pointers for our future work on the project:
 * Inbal: Continue migrating the database to the server and research working with the server after the changed to the messages structures.
 * Elia: Research about server on cloud possibilities and implement the preferred method.
 * Ron: Re-organize the project in a maven-logical way.
+* Roy: Starts working on the simulator.
 
 ### Accomplishments
 * Group work - writing the contents and designing the presentation for the course's presentation day.
