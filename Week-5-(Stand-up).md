@@ -10,11 +10,11 @@ We all agreed on some pointers for our future work on the project:
 * Don't forget the coding standards.
 
 ### Plans for next week
-Continue working -
-* Solve issues related to GUI testing (Roy)
-* Continue migrating the database to the server (Inbal)
-* Research about server on cloud possibilities and implement the preferred method (Elia and Yarden)
-* Re-organize the project in a maven-logical way (Ron)
+* Alex: get to know the applications' API and start working on a new application, which will use the bi-directional sensors.
+* Yarden: Solve issues related to GUI testing and continue working on GUI tests.
+* Inbal: Continue migrating the database to the server and research working with the server after the changed to the messages structures.
+* Elia: Research about server on cloud possibilities and implement the preferred method.
+* Ron: Re-organize the project in a maven-logical way.
 
 ### Accomplishments
 * Group work - writing the contents and designing the presentation for the course's presentation day.
