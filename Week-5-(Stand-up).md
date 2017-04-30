@@ -30,6 +30,7 @@ Continue working -
     - Implemented communication and data-update of the server and tested it.
     - Implemented API to manage contacts' information on the server and tested it.
     - Started to work on the API to manage the user information.
+    - Added logging and documentation to the system's part
     - Additional work on the presentation with Elia.
 * Yarden - 
     - Wrote a wiki page about Codecov
