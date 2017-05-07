@@ -9,6 +9,7 @@ in the meeting we:
       
  * Inbal:
        - Continue the migration to cloud - changing the data storage scheme to a hierarchical tree.
+
        * Elia:
        - Book an appointment with Yossi.
        - Expend "Yossi Concept" and coding style.
