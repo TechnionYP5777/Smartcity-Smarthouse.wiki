@@ -1,20 +1,23 @@
 in the meeting we:
+
 * Discussed:
-       *Ron:
+
+*Ron:
         - A better separation between GUI and system, we want the option to run GUI separately.
         - Continue  "mavenizing" the project - separation to a system , application, sensors.
         - Make a research about MVC/MVP and decide which is better for our goals.
-       * Inbal:
+      
+ * Inbal:
         - Continue the migration to cloud - changing the data storage scheme to a hierarchical tree.
        * Elia:
         - Book an appointment with Yossi.
         - Expend "Yossi Concept" and coding style.
         - Help Ron with MV research.
         - Add DB service that will allow assigning messages according to the new hierarchical structure.
-       * Alex:
+* Alex:
         - Delete the Android application
         - Start coding the application for bi-directional sensors
-       *Roy
+ *Roy
         - Continue to work on the simulator.
 
    * In addition:
