@@ -18,14 +18,14 @@ in the meeting we:
     -  Add DB service that will allow assigning messages according to the new hierarchical structure.
 
 * Alex:
-        - Delete the Android application.
-        - Start coding the application for bi-directional sensors.
+       -Delete the Android application.
+       - Start coding the application for bi-directional sensors.
 
  * Roy
-       - Continue to work on the simulator.
+      - Continue to work on the simulator.
 
 
-   * In addition:
+ * In addition:
     - We decided that everybody MUST!!!  code by the code conventions that defined in our wiki.
     - Need to check how to make a "Listener" for the events that we will receive from the sensors.
     - Everybody need to decide as quick as possible when they will take their holiday week
