@@ -10,16 +10,19 @@ in the meeting we:
  * Inbal:
        - Continue the migration to cloud - changing the data storage scheme to a hierarchical tree.
 
-       * Elia:
+* Elia:
        - Book an appointment with Yossi.
        - Expend "Yossi Concept" and coding style.
        - Help Ron with MV research.
        - Add DB service that will allow assigning messages according to the new hierarchical structure.
+
 * Alex:
-        - Delete the Android application
-        - Start coding the application for bi-directional sensors
+        - Delete the Android application.
+        - Start coding the application for bi-directional sensors.
+
  * Roy
        - Continue to work on the simulator.
+
 
    * In addition:
     - We decided that everybody MUST!!!  code by the code conventions that defined in our wiki.
