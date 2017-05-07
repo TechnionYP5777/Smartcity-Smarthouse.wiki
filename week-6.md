@@ -15,8 +15,8 @@ in the meeting we Discussed:
     -  Add DB service that will allow assigning messages according to the new hierarchical structure.
 
 * Alex:
-      - Delete the Android application.
-      - Start coding the application for bi-directional sensors.
+   - Delete the Android application.
+   - Start coding the application for bi-directional sensors.
 
  * Roy
       - Continue to work on the simulator.
