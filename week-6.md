@@ -8,13 +8,13 @@ in the meeting we:
      - Make a research about MVC/MVP and decide which is better for our goals.
      
 * Inbal:
-      - Continue the migration to cloud - changing the data storage scheme to a hierarchical tree.
+      -Continue the migration to cloud - changing the data storage scheme to a hierarchical tree.
 
 * Elia:
-       - Book an appointment with Yossi.
-       - Expend "Yossi Concept" and coding style.
-       - Help Ron with MV research.
-       - Add DB service that will allow assigning messages according to the new hierarchical structure.
+       -Book an appointment with Yossi.
+       -Expend "Yossi Concept" and coding style.
+       -Help Ron with MV research.
+       -Add DB service that will allow assigning messages according to the new hierarchical structure.
 
 * Alex:
         - Delete the Android application.
