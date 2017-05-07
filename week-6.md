@@ -1,4 +1,4 @@
-in the meeting we Discussed:
+in the meeting we discussed:
 
 * Ron:
      - A better separation between GUI and system, we want the option to run GUI separately.
