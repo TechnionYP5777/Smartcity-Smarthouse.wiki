@@ -24,6 +24,7 @@
         * [week 2](Week-2-(Stand-up))
         * [week 3](Week-3-(Stand-up))
         * [week 5](Week-5-(Stand-up))
+        * [week 6](Week-6-(Stand-up))
     * Client Meetings
         * [1st meeting](First-Client-Meeting)
 * Milestones
