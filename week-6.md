@@ -7,10 +7,10 @@ in the meeting we discussed:
      
 * Inbal:
      - Continue the migration to cloud - changing the data storage scheme to a hierarchical tree.
+     - Expend "Yossi Concept".
 
 * Elia:
     -  Book an appointment with Yossi.
-    -  Expend "Yossi Concept" and coding style.
     -  Help Ron with MV research.
     -  Add DB service that will allow assigning messages according to the new hierarchical structure.
 
@@ -24,5 +24,4 @@ in the meeting we discussed:
 
  * In addition:
     - We decided that everybody MUST!!!  code by the code conventions that defined in our wiki.
-    - Need to check how to make a "Listener" for the events that we will receive from the sensors.
     - Everybody need to decide as quick as possible when they will take their holiday week
