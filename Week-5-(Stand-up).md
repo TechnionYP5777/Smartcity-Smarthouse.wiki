@@ -14,7 +14,7 @@ We all agreed on some pointers for our future work on the project:
 * Yarden: Solve issues related to GUI testing and continue working on GUI tests.
 * Inbal: Continue migrating the database to the server and research working with the server after the changed to the messages structures.
 * Elia: ~Research about server on cloud possibilities and implement the preferred method.~ hiatus
-* Ron: Re-organize the project in a maven-logical way.
+* Ron: Vacation week.
 * Roy: Starts working on the simulator.
 
 ### Accomplishments
@@ -23,7 +23,7 @@ We all agreed on some pointers for our future work on the project:
     - First attempt at re-organizing the project (on going process on a different branch)
 * Elia - *Side-note: had Miluim during this week, couldn't work on the project as much*
     - Additional work on the presentation with Inbal.
-    - Initial (basic) research on our ability to migrate our sensor server to a cloud.
+    - Research on our ability to migrate our sensor server to a cloud.
     
 * Alex - 
      - Completed few Cloud Messaging guides.
