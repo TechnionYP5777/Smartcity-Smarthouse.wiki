@@ -20,14 +20,15 @@
 
    - Alex: write the application.
    - Ron: Separate the GUI and Model and better maven module separation.
-   - Elia: Book an appointment with Yossi. Refactor sensors and server to allow work on different 
+   - Elia: Refactor sensors and server to allow work on different 
             machines. Realize  "Yossi Concept" on the applications side.
+   - Inbal: Book an appointment with Yossi. Continue the migration to cloud - changing the data storage scheme to a hierarchical tree. Expand and implement the "Yossi Concept" on the system and sensors' side.
    - Roy: Continue working on the simulator.
    - Yarden: Continue working on GUI testing.
 
    ### Miscellaneous
 
- - Next week Stand-up meeting canceled since a third of the crew will be in I.D.F meeting.
+ - Next week Stand-up meeting is canceled since a third of the crew will be in I.D.F meeting.
  - Updates will be discussed in the Telegram group
 
   
