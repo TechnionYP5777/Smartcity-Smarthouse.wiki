@@ -27,6 +27,7 @@
         * [week 6](Week-6-(Stand-up))
     * Client Meetings
         * [1st meeting](First-Client-Meeting)
+        * [2nd meeting](Second-Client-Meeting)
 * Milestones
     * [Alpaca](Milestone-Alpaca)
     * [Bunny](Milestone-Bunny)
