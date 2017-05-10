@@ -22,3 +22,14 @@ The information can be suspected in the following "levels":
 3. electricity (second message)
 
 Our dashboard will present this data in any level the user would choose.
+
+
+
+***
+####
+####
+####
+
+
+Some motivation: 😄 
+![](http://atlassianblog.wpengine.com/devtools/fisheye-source-crucible-code-review-dashboard.png)
