@@ -2,7 +2,14 @@
     * [The Smart House System Overview](The-Smart-House-System-Overview)
     * [The Applications Installer](The-Applications-Installer)
     * [Communications](Communications)
+* Manual
+    * [Installing Manual for Users](Installing-Manual-for-Users)
+    * [Installing Manual for Developers](Installing-Manual-for-Developers)
 * API for Developers
+    * [The SmartHouseApplication API](The-SmartHouseApplication-API)
+    * System Services
+       * [Sensors Service](Sensors-Service)
+       * [Alerts Service](Alerts-Service)
     * Applications API
        * [Applications API](The-SmartHouseApplication-API)
        * [Services](Services)
