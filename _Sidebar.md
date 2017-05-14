@@ -6,7 +6,7 @@
     * [Installing Manual for Users](Installing-Manual-for-Users)
     * [Installing Manual for Developers](Installing-Manual-for-Developers)
 * API for Developers
-    * [The SmartHouseApplication API](The-SmartHouseApplication-API)
+    * [The Applications API](The-SmartHouseApplication-API)
     * System Services
        * [Sensors Service](Sensors-Service)
        * [Alerts Service](Alerts-Service)
