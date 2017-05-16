@@ -1,5 +1,1 @@
-# Accomplishments
-- Inbal
-   Divided the new feature into 2 parts:
-   1. Giving the database an hierarchical structure
-   2. 
+Due to the fact that our stand-up meeting this week (14.05.17 - 20.05.17) was very short, please see: [Week 7 - stand-up meeting log](Week-7-(Stand-up)) for the summary of both meetings
