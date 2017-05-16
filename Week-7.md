@@ -1,3 +1,3 @@
 # Accomplishments
-- Inbal:
+- Inbal
    - 
