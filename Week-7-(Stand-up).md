@@ -60,3 +60,9 @@
 - Personal meetings with Tanya:
 
    Please schedule a meeting with Tanya... she is in room 310.
+
+### Things to discuss in the future
+- What is the purpose of the applications in light of the dashboards?
+- What kind of dashboards should be created?
+- Should we allow developers to modify the dashboards?
+
