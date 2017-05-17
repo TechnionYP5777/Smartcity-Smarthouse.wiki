@@ -30,7 +30,7 @@
 ### Plans for the future
 - Inbal
 
-   Will finish the work on the DB change, and increase the coverage.
+   Will finish the work on the DB change and the new messages structure, and increase the coverage.
 
 - Yarden
 
