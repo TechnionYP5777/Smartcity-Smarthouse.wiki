@@ -2,7 +2,7 @@
 ### Accomplishments
 * Alex - hiatus.
 * Inbal - Continued the cloud migration and implementing the  שינויוסי.
-* Ron - Researched about event system, and partly implemented a dispatcher.
+* Ron - Researched about event system, and tested his ideas on a separate branch.
 * Elia - locally updated the sensors' server (will manually merge when the repo stabilize), continued working on the sensors simulator house design.
 * Roy - Continued the sensors simulator implementation, added marking sensors by label. Currently at 40% progress.
 * Yarden - Learnt the dashboard demo code and how to use it.
