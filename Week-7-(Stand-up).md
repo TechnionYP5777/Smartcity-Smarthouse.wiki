@@ -17,15 +17,15 @@
    - Continued the worked on the sensors simulator.
    - Made a list of optional streams for the new file system.
 - Alex
-
-   Started working on the GUI for the shutter sensor.
+   - Learnt the system components and their connection from Ron 
+   - Started working on the GUI for the shutter sensor. 
 - Elia
-
    Researching server communication with broadcast over UDP, and implementation.
 - Ron
    - Separated the project into sub-modules for easier compilation.
    - Started modifying the design pattern of the system's GUI. 
    - Modified the developers API to support launching the house emulator from the developer's environment.
+   - Went through the system with Alex 
 
 ### Plans for the future
 - Inbal
