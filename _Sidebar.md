@@ -4,8 +4,8 @@
 * [Communications](Communications)
 * [The Event System](The-Event-System)
 #### Manual
-* [Installing Manual for Users](Installing-Manual-for-Users)
-* [Installing Manual for Developers](Installing-Manual-for-Developers)
+* [Dashboard Manual](Dashboard-Manual)
+* [Sensors Simulator Manual](Sensors-Simulator-Manual)
 #### API for Developers
 * [The Applications API](The-SmartHouseApplication-API)
 * System Services
