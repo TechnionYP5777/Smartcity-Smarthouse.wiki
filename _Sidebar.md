@@ -47,6 +47,7 @@ old...
 * Client Meetings
     * [1st meeting](First-Client-Meeting)
     * [2nd meeting](Second-Client-Meeting)
+    * [Focus group meeting](Focus-Group-Meeting)
 #### Milestones
 * [Alpaca](Milestone-Alpaca)
 * [Bunny](Milestone-Bunny)
