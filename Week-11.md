@@ -16,7 +16,8 @@ In this meeting we,
         - Error handling system (with Yarden)
     - Yarden - 
         - Error handling system (with Ron)
-        - Extended the system GUI: Modes descriptions and theme & reorganization of the user information tab
+        - Operation modes (popup, tabs, descriptions & themes).
+        - Reorganization of the user information tab
    - Inbal - hiatus
 - Opened issues for any additional tasks that need to be implemented within the milestone: 
     - adding try to recover option to our report-failures system [#206](https://github.com/TechnionYP5777/Smartcity-Smarthouse/issues/206)
