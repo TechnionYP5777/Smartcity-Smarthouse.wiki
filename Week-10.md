@@ -34,4 +34,5 @@ Discussed the following:
       - Single line for loops.
       - For loop where if the loop block doesn't throw (meaning you would need to surround it with try-catch).
    - Replace `<enum>.fromString` calls with `<enums>.values().contains(foo)` (something like that, specific syntax is a bit different because you need their string name).
+   - Generally, use lambdas whenever possible.
    - Remove unused code and obvious code duplications.
