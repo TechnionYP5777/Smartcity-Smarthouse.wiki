@@ -1,23 +1,22 @@
 <sub>Meeting Date: 11.06.17     Author: Elia Traore</sub><br>
 Discussed the following:
 
-- Locations:
+### Locations:
+The original purpose of the location feature was to create distinction between multiple sensors of the same commercial name. This solution only partly works and doesn't handle more then 2 sensors of the same type well, and therefore was modified:
 
-   The original purpose of the location feature was to create distinction between multiple sensors of the same commercial name. This solution only partly works and doesn't handle more then 2 sensors of the same type well, and therefore was modified:
+- Location will be a user level feature, allowing the user to map his house to self defined locations. The list of the sensors connected to the system will show on the left.
 
-    - Location will be a user level feature, allowing the user to map his house to self defined locations. The list of the sensors connected to the system will show on the left.
+- Multiple instances of the same commercial name will be distinguished by their alias, which is sent in the registration of the sensor (and assumed to be configured through the sensor itself)     
 
-    - Multiple instances of the same commercial name will be distinguished by their alias, which is sent in the registration of the sensor (and assumed to be configured through the sensor itself)     
+- The developer will distinguish between sensors through the config region - the developer api will allow setting a config sensor field in which the user will which the right sensor by its alias
 
-    - The developer will distinguish between sensors through the config region - the developer api will allow setting a config sensor field in which the user will which the right sensor by its alias
-
-- User/Developer mode: 
+### User/Developer mode: 
 
    Decided to present a popup window when the system loads, and present the GUI accordingly 
-- API for Applications GUI development:
+### API for Applications GUI development:
 
    Ron will implement the API, and it will allow building GUI application without needing to know javafx
-- Coding standards:
+### Coding standards:
 
    Decided on specific coding standards in preparation to the code review:
    - The code is spartenized to the best of our ability.
