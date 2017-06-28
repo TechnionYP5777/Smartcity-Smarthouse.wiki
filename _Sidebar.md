@@ -37,6 +37,7 @@ old...
     * [week 9](Week-9)
     * [week 10](Week-10)
     * [week 11](Week-11)
+    * [week 12](Week-12)
 * Stand-up Meetings
     * [week 1](Week-1-(Stand-up))
     * [week 2](Week-2-(Stand-up))
@@ -48,6 +49,7 @@ old...
     * [week 9](Week-9-(Stand-up))
     * [week 10](Week-10-(Stand-up))
     * [week 11](Week-11-(Stand-up))
+    * [week 12](Week-12-(Stand-up))
 * Client Meetings
     * [1st meeting](First-Client-Meeting)
     * [2nd meeting](Second-Client-Meeting)
