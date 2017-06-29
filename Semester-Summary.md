@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/15971916/27695012-73ac7588-5cf6-11e7-8c49-f7fca544a252.png" align="right" hspace="10" vspace="9">
+
 #### Meetings
 * Weekly Meetings
     * [week 1](Week-1)
