@@ -9,11 +9,11 @@
 ### Wiki's Table of Contents
 From here you can navigate to all parts of the wiki.
 
-- [<b>System Overview</b>](System-Overview)
+- [<b>System Overview</b>](System-Overview) - An overview of the Smathouse system
 - [<b>System Developers Manual</b>](System-Developers-Manual)
 - [<b>3<sup>rd</sup> Party Application Developers Manual</b>](3rd-Party-Application-Developers-Manual)
 - [<b>User Manual</b>](User-Manual)
-- [<b>Semester Summary (Spring 2017)</b>](Semester-Summary)
+- [<b>Semester Summary (Spring 2017)</b>](Semester-Summary) - Team meetings, stand-up meetings, milestones and more
 - [<b>Appendix</b>](Appendix)
 - [<b>Credits</b>](Credits)
 
