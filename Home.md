@@ -15,3 +15,6 @@ From here you can navigate to all parts of the wiki.
 - [<b>User Manual</b>](User-Manual)
 - [<b>Semester Summary (Spring 2017)</b>](Semester-Summary)
 - [<b>Appendix</b>](Appendix)
+- [<b>Credits</b>](Credits)
+
+
