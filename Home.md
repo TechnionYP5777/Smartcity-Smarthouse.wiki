@@ -4,15 +4,15 @@
 </p>
 
 # Wiki's TOC
-#### System Overview
-* [The Smart House System Overview](The-Smart-House-System-Overview)
-* [The Applications Installer](The-Applications-Installer)
-* [Communications](Communications)
-* [The Event System](The-Event-System)
-* Conventions
-    * [Labels](Labels)
-    * [Coding Standard](Coding-Standard)
-    * [Testing](Testing-Conventions)
+1. System Overview
+   1.  [The Smart House System Overview](The-Smart-House-System-Overview)
+   2. [The Applications Installer](The-Applications-Installer)
+   3. [Communications](Communications)
+   4. [The Event System](The-Event-System)
+   5. Conventions
+      1. [Labels](Labels)
+      2. [Coding Standard](Coding-Standard)
+      3. [Testing](Testing-Conventions)
 #### For System Developers
 * Installation
 * SystemPresenter
