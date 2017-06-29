@@ -9,7 +9,7 @@
    2. [The Applications Installer](The-Applications-Installer)
    3. [Communications](Communications)
    4. [The Event System](The-Event-System)
-   5. Conventions
+   5. Coding Conventions
       1. [Labels](Labels)
       2. [Coding Standard](Coding-Standard)
       3. [Testing](Testing-Conventions)
@@ -77,3 +77,6 @@ old...
 * [Codecov: Getting Started](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Codecov:-Getting-Started)
 * [Logging with Log4j](Logging-with-Log4j)
 * [Integration Tests in a Multi-Module Maven Project](Integration-Tests-in-a-Multi-Module-Maven-Project)
+
+
+#### For us
