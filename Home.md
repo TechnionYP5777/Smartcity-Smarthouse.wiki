@@ -14,7 +14,7 @@ From here you can navigate to all parts of the wiki.
 - [<b>System Overview</b>](System-Overview)<br/>An overview of the Smathouse system
 - [<b>System Developers Manual</b>](System-Developers-Manual)
 - [<b>3<sup>rd</sup> Party Application Developers Manual</b>](3rd-Party-Application-Developers-Manual)
-- <b>3<sup>rd</sup> Party Sensor Developers Manual</b>](3rd-Party-Sensor-Developers-Manual)
+- [<b>3<sup>rd</sup> Party Sensor Developers Manual</b>](3rd-Party-Sensor-Developers-Manual)
 - [<b>User Manual</b>](User-Manual)
 - [<b>Semester Summary (Spring 2017)</b>](Semester-Summary)<br/>Team meetings, stand-up meetings, milestones and more
 - [<b>Appendix</b>](Appendix)
