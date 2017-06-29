@@ -4,9 +4,13 @@
 
 - [<b>Home</b>](Home)
 - [<b>System Overview</b>](System-Overview)
-- [<b>System Developers Manual</b>](System-Developers-Manual)
-- [<b>3<sup>rd</sup> Party Application Developers Manual</b>](3rd-Party-Application-Developers-Manual)
+##
 - [<b>User Manual</b>](User-Manual)
+- [<b>3<sup>rd</sup> Party Application Developers Manual</b>](3rd-Party-Application-Developers-Manual)
+- [<b>System Developers Manual</b>](System-Developers-Manual)
+##
+- [<b>3<sup>rd</sup> Party Sensor Developers Manual</b>](3rd-Party-Sensor-Developers-Manual)
+##
 - [<b>Semester Summary (Spring 2017)</b>](Semester-Summary)
 - [<b>Appendix</b>](Appendix)
 - [<b>Credits</b>](Credits)
