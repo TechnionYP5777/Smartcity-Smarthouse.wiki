@@ -9,7 +9,7 @@
 ### Wiki's Table of Contents
 From here you can navigate to all parts of the wiki.
 
-- [<b>System Overview</b>](System-Overview-Main-Page)
+- [<b>System Overview</b>](System-Overview)
 - [<b>System Developers Manual</b>](System-Developers-Manual)
 - [<b>3<sup>rd</sup> Party Application Developers Manual</b>](3rd-Party-Application-Developers-Manual)
 - [<b>User Manual</b>](User-Manual)
