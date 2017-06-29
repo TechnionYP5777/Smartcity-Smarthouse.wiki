@@ -4,7 +4,7 @@ Hello Smartcity member!
 <br/>
 This is your user manual. Here you will learn how to manage your new Smarthouse.
 
-#### Table of Contents
+### Table of Contents
 - [Installation](#installation)
 - [Registration](#registration)
 - [Alerts](#alerts)
