@@ -1,5 +1,16 @@
 <img src="https://user-images.githubusercontent.com/15971916/27711461-0abdc730-5d2c-11e7-9e75-d89e5fdcdc83.png" align="right" hspace="10" vspace="9">
 
+- [Introduction](#introduction)
+- [Installation](#installation)
+- [Registration](#registration)
+- [Alerts](#alerts)
+- [House Mapping](#house-mapping)
+- [Widgets Dashboard](#widgets-dashboard)
+- [Connecting sensors](#connecting-sensors)
+- [Installing applications](#installing-applications)
+- [The Notifications Center](#the-notifications-center)
+- [Failure Detector](#failure-detector)
+
 ## Introduction
 Hello Smartcity member!
 <br/>
