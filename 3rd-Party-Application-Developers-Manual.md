@@ -15,18 +15,9 @@ Our API will allow you to design and control your application. It provides 2 int
 In the following sections you will learn how to use our API in order to build your own application.
 
 - [The SmarthouseApplication API](The-SmarthouseApplication-API)
-When creating your application, you must have one class that extends 
-TODO: RON
 - [System Services](System-Services)
 - [Building the Application's GUI with the AppBuilder](AppBuilder's-GUI-API)
 - [Testing Your Application](Testing-the-Application)
-TODO: Ron
-In preparation to running your application on a real smart house, you should test it in a controlled environment.
-<br/>
-In order to allow that, we have provided you with means to run your own application and to easily write a simulation of sensors.
-<br/>
-<br/>
-...about how to write the main function, and reference to (Simulating Through Code)
 
 ## The Sensor's Simulator
 TODO: Elia & Roy
