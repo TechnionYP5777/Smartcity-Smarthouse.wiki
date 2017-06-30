@@ -6,9 +6,12 @@ From here you can navigate to the relevant sections in the wiki that will explai
 
 ## Installing the API
 Before getting started, you need to install the API...
+
 TODO: RON
+
 ## Using the API
 In the following sections you will learn how to use our API in order to build your own application.
+
 ### The SmarthouseApplication API
 TODO: RON
 ### System Services
