@@ -10,20 +10,15 @@ Before getting started, you need to install the API...
 TODO: RON
 
 ## Using the API
+Our API...
 In the following sections you will learn how to use our API in order to build your own application.
 
-### The SmarthouseApplication API
+- The SmarthouseApplication API
 TODO: RON
-### System Services
+- System Services
 
-### Building the Application's GUI with the AppBuilder
-#### GUIDataObjects
-#### Regions
-##### configurations region
-##### r2
-##### r3
-##### custom region
-### Testing your application
+- Building the Application's GUI with the AppBuilder
+- Testing your application
 TODO: Ron
 In preparation to running your application on a real smart house, you should test it in a controlled environment.
 <br/>
