@@ -26,6 +26,7 @@ In order to allow that, we have provided you with means to run your own applicat
 <br/>
 <br/>
 ...about how to write the main function, and reference to (Simulating Through Code)
+
 ## The Sensor's Simulator
 TODO: Elia & Roy
 ### Simulating Through Code
