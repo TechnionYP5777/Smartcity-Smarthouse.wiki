@@ -47,7 +47,9 @@ Just drag and drop the application into the house:
 ## The Notifications Center
 System notifications will popup in the top-right corner of your screen:
 
-![notifications2](https://user-images.githubusercontent.com/15971916/27714929-a95ed220-5d3c-11e7-9914-283683b55c02.gif)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/15971916/27714929-a95ed220-5d3c-11e7-9914-283683b55c02.gif">
+</p>
 
 ## Failure Detector
 <img src="https://user-images.githubusercontent.com/15971916/27732876-083ca18c-5d9c-11e7-9613-bd0f017f5908.png" align="left">
