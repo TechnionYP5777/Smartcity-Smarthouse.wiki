@@ -26,17 +26,21 @@ TODO: @roy-shchory
 ## Widgets Dashboard
 TODO: @inbalzukerman
 ## Connecting sensors
+<img src="https://user-images.githubusercontent.com/15971916/27732623-cbfadbae-5d9a-11e7-9ad9-7ec78799cda2.png" align="left">
+
 **That is easy!**
-<br/>
+
 Turn on the device and wait for the following notification:
 
 ![newsensor](https://user-images.githubusercontent.com/15971916/27713585-10e51556-5d35-11e7-841b-bac3846833cb.png)
 
 ## Installing applications
-**That is also easy!**
-<br/>
-Just drag and drop the application into the house:
+<img src="https://user-images.githubusercontent.com/15971916/27732757-8cb6a594-5d9b-11e7-9227-b1c3839eba7c.png" align="left">
 
+**That is also easy!**
+
+Just drag and drop the application into the house:
+<br/><br/><br/><br/>
 ![installapp](https://user-images.githubusercontent.com/15971916/27714327-da6563ba-5d38-11e7-86e8-f4c04d59b7b7.gif)
 <!--<img src="https://user-images.githubusercontent.com/15971916/27714327-da6563ba-5d38-11e7-86e8-f4c04d59b7b7.gif" width="50%" height="50%">-->
 
@@ -46,10 +50,14 @@ System notifications will popup in the top-right corner of your screen:
 ![notifications2](https://user-images.githubusercontent.com/15971916/27714929-a95ed220-5d3c-11e7-9914-283683b55c02.gif)
 
 ## Failure Detector
-In case of a failure, don't panic!
-<br/>
+<img src="https://user-images.githubusercontent.com/15971916/27732876-083ca18c-5d9c-11e7-9613-bd0f017f5908.png" align="left">
+
+In case of a failure, **don't panic!**
+
 Just send us the error report:
+<br/><br/><br/>
 ![fd](https://user-images.githubusercontent.com/15971916/27716009-d8dc8c70-5d43-11e7-9aeb-85c0ef676489.gif)
 
 Note that sometimes you could try to recover from the error. If recovery is not possible, we will close all windows:
+
 ![fd_badcase](https://user-images.githubusercontent.com/15971916/27716395-b7f4a4ae-5d46-11e7-936e-567d409d416f.gif)
