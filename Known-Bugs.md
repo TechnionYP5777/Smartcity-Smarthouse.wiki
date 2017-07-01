@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/15971916/27759798-fac06c90-5e41-11e7-9eca-38df4f73c1c1.png" align="right">
+
 This page list all the bugs currently observed in the project. <br>
 Bugs have 2 types:
 - Known bugs - problems that are not being handled at the moment. 
