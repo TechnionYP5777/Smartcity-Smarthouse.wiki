@@ -50,7 +50,7 @@ Read here to learn how to install and use the application API, and how to create
 ### [3<sup>rd</sup> Party Sensor Developers Manual](3rd-Party-Sensor-Developers-Manual)
 **Designing a real sensor that will interact with a smarthouse? read here about the minimal requirements.**
 <br>
-This category contains information on the manner of communication expected between a sensor and the system, and the protocol of messages defined between the sides.
+Read here to learn on the manner of communication expected between a sensor and the system, and the protocol of messages defined between the sides.
 
 ## Continuous development
 This section contains entries relating to fact that the project is not "finished" and is currently being developed. 
