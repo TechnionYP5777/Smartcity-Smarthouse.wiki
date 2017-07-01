@@ -46,7 +46,7 @@ Read here to learn how to install and use the application API, and how to create
 <br>
 Read here to learn on the manner of communication expected between a sensor and the system, and the protocol of messages defined between the sides.
 
-## Continuous development
+## Continuous Development
 This section contains entries relating to fact that the project is not "finished" and is currently being developed. 
 ### [Known Bugs](Known-Bugs)
 This page contains a summery of all the known bugs in the system. This includes (but not limited to) the issues marked as "bug" in our github repository.
