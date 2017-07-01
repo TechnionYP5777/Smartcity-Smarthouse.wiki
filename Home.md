@@ -23,11 +23,11 @@ Below is a short summery of our wiki categories, in an easily navigable structur
 
 ## Smarthouse usage
 
-### [Users Reviews Related Information](Users-Reviews-Related-Information)
-Read here on the required format and location for your reviews on your experience with the house and any support issues.
-
 ### [User Manual](User-Manual)
 **Smarthouse owner Looking for guides on house operation? look no further.** 
+
+### [Users Reviews Related Information](Users-Reviews-Related-Information)
+Read here on the required format and location for your reviews on your experience with the house and any support issues.
 
 ## Smarthouse Development
 **Joining the team? Learn everything you need here.**
