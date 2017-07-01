@@ -20,14 +20,18 @@ TODO: RON
 ## Registration
 TODO: @ylevv
 ## Alerts
-TODO: @inbalzukerman
+TODO: @ylevv
 ## House Mapping
 TODO: @roy-shchory
 
 TODO: We should add a gif here
 
 ## Widgets Dashboard
-TODO: @inbalzukerman
+The Dashboard is the easy way to see all the information you want at once! 
+You may decide which data form whichever sensor is important to you, and how do you want to visualize it - it may be a graph, a list or even a switch. All you have to do is few simple steps to configure your personal Dashboard:
+
+#### Adding Widgets:
+You can add a widget simply by pressing on the "+" square from the grid. A pop-up will appear, in which you can choose which kind of widget you'd like to use, and on which paths of information (which are defined by the available sensors) you want your data to be taken from.
 
 TODO: We should add a gif here
 
