@@ -18,6 +18,12 @@ public abstract class SmarthouseApplication {
 
 ## The abstract functions
 ### onLoad
+This function will run once, when the application loads.
+
+In here you should determine the design of the application's GUI with the [`AppBuilder`](#Get-the-AppBuilder). 
+<br/>
+Here you can ask the system for various [services](#Get-a-system-service), and use them to connect to sensors, send alerts and etc.
+
 ### getApplicationName
 This function should return the name of your application as a String.
 
@@ -29,6 +35,16 @@ For example:
 ```
 
 ## The launch function
+TODO: ???
+
 ## Get the AppBuilder
+With this object you can design the application's GUI.
+
+Essentially this is a fun wrapper to JavaFX
+[](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/AppBuilder's-GUI-API)
+
 ## Get a system service
 ## Save and load application's data
+
+
+[JavaFX]: a software platform for creating and delivering desktop applications, as well as rich internet applications (RIAs) that can run across a wide variety of devices.
