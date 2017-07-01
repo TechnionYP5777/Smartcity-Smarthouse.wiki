@@ -53,7 +53,9 @@ There is no need to run an actual sensor for testing. with our Developer Sensor 
 ### Simulating Through Code
 TODO: Elia
 ### Simulating Through GUI
-TODO: Roy
+through the GUI you can create new sensors, clone sensors and give them a new alias and connect them to the system while generating traffic to simulate the actual function of the sensor.
+#### Adding a new sensor
+you click the add a new sensor button and config the fields:
 
 ## The delivered product
 The developers must deliver a `.jar` file of the application.
