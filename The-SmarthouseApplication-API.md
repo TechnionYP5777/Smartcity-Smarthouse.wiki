@@ -36,7 +36,7 @@ For example:
 
 ## The `launch` Function - Your Way to Test Your Application
 In order to test your application, we have provided you with a simple way to run the Smarthouse in developer mode.
-<br/>
+
 Using the `launch` function, you can start the Smarthouse system and the Sensor's Simulator simultaneously. Just make sure your `main` function looks like this:
 ```java
 public static void main(String[] args) throws Exception {
@@ -48,10 +48,9 @@ To learn more about how to use the `launch` function to test your application, g
 
 ## Get the AppBuilder
 With this object you can design the application's GUI.
-
-Essentially this is a fun wrapper to <abbr title="a software platform for creating and delivering desktop applications">JavaFX</abbr> that gives a unified look to all of the applications in the system.
 <br/>
-If you really want, you can still use <abbr title="a software platform for creating and delivering desktop applications">JavaFX</abbr>.
+Essentially this is a fun wrapper to <abbr title="a software platform for creating and delivering desktop applications">JavaFX</abbr> that gives a unified look to all of the applications in the system.
+But if you really want, you can still use <abbr title="a software platform for creating and delivering desktop applications">JavaFX</abbr>.
 
 For more information go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/AppBuilder's-GUI-API).
 
@@ -64,8 +63,8 @@ For more information go to [here](https://github.com/TechnionYP5777/Smartcity-Sm
 If you want to store data on the house's storage, you can use the following functions:
 - `void saveApplicationData(final Object data, final String... path)`
 
-   Save `data` on the [Smathouse's File System](The-Smathouse's-File-System) for persistent keeping.<br/>The data will be stored on the given File System path.
+   Save `data` on the [Smathouse's File System](The-Smathouse's-File-System) for persistent keeping. The data will be stored on the given File System path.
 - `<T> T readApplicationData(final String... path)`
 
-   Read your saved data from the [File System](The-Smathouse's-File-System).<br/>The data from the given path will be returned. If no data was present on that path, `null` will be returned.
+   Read your saved data from the [File System](The-Smathouse's-File-System). The data from the given path will be returned. If no data was present on that path, `null` will be returned.
 
