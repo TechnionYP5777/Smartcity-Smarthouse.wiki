@@ -15,4 +15,4 @@ setting up the failure detector
 * User/Developer Mode
 * coding conventions
 * logger
-* future dev options? userinfoservice, extend on widgets, add services, extend the app api [elia?]
+* future dev options? userinfoservice, extend on widgets, add services, extend the app api [elia?] also, go wild: sensors catalog, app store etc.
