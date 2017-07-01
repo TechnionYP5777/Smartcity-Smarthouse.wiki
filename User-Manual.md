@@ -86,9 +86,7 @@ The emergency level defines the cases in which this contact will be notified. Th
 **Note!** In the current version of the Smart-House, you cannot delete an emergency contact or update his / hers details after you added him / her (this is a known missing functionality). 
 
 ## House Mapping
-TODO: @roy-shchory
-
-TODO: We should add a gif here
+You can create a mapping of your home - create the rooms in your house and place the sensor in there respected room    
 
 ## Widgets Dashboard
 <img src="https://user-images.githubusercontent.com/15971916/27762405-25de4f4a-5e7a-11e7-9448-2dd989a2f1aa.png" align="left">
