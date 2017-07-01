@@ -16,7 +16,8 @@ This is your user manual. Here you will learn how to manage your new Smarthouse.
 - [Failure Detector](#failure-detector)
 ---
 ## Installation
-TODO: RON
+Very easy, just download [System-1.01-jar-with-dependencies.jar](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and run it with `java -jar System-1.01-jar-with-dependencies.jar`
+
 ## Registration
 
 To register, open the Smart-House in User Mode.
