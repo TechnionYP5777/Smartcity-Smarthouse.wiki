@@ -108,6 +108,7 @@ The API allows you to subscribe to new events from the sensor, subscribe on time
 If the sensor is bi-directional, you can also send it instructions.
 
 **Important note**: the `SensorApi` is created with a specific commercial name, but not with a specific alias. The alias can change if you want. The commercial name can't (you must ask the `SensorsService` for a new `SensorApi`).
+
 ---
 ### `FILE_SYSTEM_SERVICE`
 
