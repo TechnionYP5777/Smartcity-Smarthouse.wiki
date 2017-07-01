@@ -41,8 +41,13 @@ Note that when calling for a `SensorApi` from the `SensorsService`, you must pas
 
 We will start with an example:
 <br/>
-Assume we have a stove sensor connected, that sends data on 2 <abbr title="File System path">paths</abbr> (Recall that sensors send their data on paths in the File System. In the background the `SensorApi` interacts with the File System and not directly with the sensor)
+Assume we have a stove sensor connected, that sends data on 2 <abbr title="File System path">paths</abbr> (Recall that sensors send their data on paths in the File System. In the background the `SensorApi` interacts with the File System and not directly with the sensor):
+- _stove.is_on_ - sends boolean data on this path
+- _stove.temperature_ - sends an integer data on this path
 
+On every sensor update, we would like to retrieve information from all of the paths that it writes on.
+<br/>
+In order to do this, we will implement a class that extends `SensorData`. This class will have at least 2 fields, one for each path. Now, in order to bind a parameter in the class to a File System path, use the `@SystemPath` annotation in the following way:
 ```java
 public class StoveSensor extends SensorData {
 	@SystemPath("stove.is_on")
