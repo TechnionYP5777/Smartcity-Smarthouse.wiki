@@ -22,7 +22,7 @@ TODO: ron
 how to show new notifications
 ### Failure Detector
 setting up the failure detector
-### User/Developer Mode
+### User / Developer Mode
 ### Coding Conventions
 Read our coding conventions in the following sections:
 - [Coding Standard](Coding-Standard)
