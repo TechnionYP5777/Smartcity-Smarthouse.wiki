@@ -20,7 +20,8 @@ In the following sections you will learn how to use our API in order to build yo
 - [Testing Your Application](Testing-the-Application)
 
 ## The Sensor's Simulator
-TODO: Elia & Roy
+We develop't a simulating tool for you to test your applications integration with the system from the comfort of your own workstation!
+There is no need to run an actual sensor for testing. with our Developer Sensor Simulator you can create and configure sensors and have them stream messages with fields and ranges you configure and manipulate. 
 ### Simulating Through Code
 TODO: Elia
 ### Simulating Through GUI
