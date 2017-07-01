@@ -183,6 +183,17 @@ A region that presents widgets that you can define. The user can add your widget
 
 To get the `WidgetsRegionBuilder` just call: `getAppBuilder().getWidgetsRegionBuilder()`.
 ```java
+public interface WidgetsRegionBuilder {
+    /** Set a title to the region - the default one is "Widgets" */
+    public WidgetsRegionBuilder setTitle(String title);
+
+    /** TODO ELIA */
+    public WidgetsRegionBuilder addWidget(WidgetType type, InfoCollector info);
+
+    /** TODO ELIA */
+    public <T extends SensorData> WidgetsRegionBuilder addWidget(WidgetType type, InfoCollector info,
+                    SensorApi<T> sensor, Function<T, Map<String, Object>> sensorProcessor);
+}
 ```
 
 ## Custom Region
