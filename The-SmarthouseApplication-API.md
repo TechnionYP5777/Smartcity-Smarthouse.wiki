@@ -34,8 +34,17 @@ For example:
 }
 ```
 
-## The launch function
-TODO: ???
+## The `launch` Function - Your Way to Test Your Application
+In order to test your application, we have provided you with a simple way to run the Smarthouse in developer mode.
+<br/>
+Using the `launch` function, you can start the Smarthouse system and the Sensor's Simulator simultaneously. Just make sure your `main` function looks like this:
+```java
+public static void main(String[] args) throws Exception {
+    launch(simulator, true);
+}
+```
+
+To learn more about how to use the `launch` function to test your application, go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Testing-the-Application)
 
 ## Get the AppBuilder
 With this object you can design the application's GUI.
