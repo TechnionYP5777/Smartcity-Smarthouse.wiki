@@ -13,7 +13,7 @@ That is it! now you can start coding.
 ### Starting the System
 ### Important Modules and Packages
 ### Persistence Storage
-Read more about the persistence storage on the local machine and on the cloud [here](wiki/Persistence-Storage:-Locally-and-on-the-Cloud).
+Read more about the persistence storage on the local machine and on the cloud [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Persistence-Storage:-Locally-and-on-the-Cloud).
 
 ### Widgets (how to create new tiles)
 TODO: elia
