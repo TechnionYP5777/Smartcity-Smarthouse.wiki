@@ -4,8 +4,10 @@
 
 TODO: CHOOSE AN ICON...
 
+<br/><br/><br/><br/>
 
 OLD STUFF:
+
 The system listens on port number 40,001 (TCP) for incoming connections from sensors. Once a connection has been established, a register message is sent from the sensor to the system. If the message is accepted by the system, the sensor is registered to the system and is allowed to send data. If the registration request was rejected, the sensor will keep trying to register, until it succeeds or aborted by the user.
 
 The system acts as a server that is always responsive and ready to handle new connections from sensors (they are the “clients”). Each time a new connections is opened, a thread is created which handles the communication with the relevant sensor.
