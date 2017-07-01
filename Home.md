@@ -15,7 +15,7 @@ From here you can navigate to all parts of the wiki.
 ---
 - [<b>User Manual</b>](User-Manual)
 - [<b>3<sup>rd</sup> Party Application Developers Manual</b>](3rd-Party-Application-Developers-Manual)
-- [<b>System Developers Manual</b>](System-Developers-Manual)
+- [<b>System Developers Manual</b>](System-Developers-Manual)<br/>Joining the team? Learn everything you need here.
 ---
 - [<b>3<sup>rd</sup> Party Sensor Developers Manual</b>](3rd-Party-Sensor-Developers-Manual)
 --- 
