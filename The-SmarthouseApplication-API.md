@@ -20,7 +20,7 @@ public abstract class SmarthouseApplication {
 ### onLoad
 This function will run once, when the application loads.
 
-In here you should determine the design of the application's GUI with the [`AppBuilder`](#Get-the-AppBuilder). 
+In here you should determine the design of the application's GUI with the [`AppBuilder`](#get-the-appbuilder). 
 <br/>
 Here you can ask the system for various [services](#Get-a-system-service), and use them to connect to sensors, send alerts and etc.
 
