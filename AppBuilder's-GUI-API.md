@@ -99,6 +99,7 @@ getAppBuilder().getStatusRegionBuilder()
                                .addRange(5, Color.GREEN));
 ```
 And here is the result:
+
 ![colorrange](https://user-images.githubusercontent.com/15971916/27761990-b9f7d8fe-5e70-11e7-8232-4426d5108642.gif)
 
 You can also set a dynamic range based on another `GuiBinderObject`:
