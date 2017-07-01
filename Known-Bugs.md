@@ -1,7 +1,7 @@
 This page list all the bugs currently observed in the project. <br>
 Bugs have 2 types:
 - Known bugs - problems that are not being handled at the moment. 
-- bugs - problems that might be handled (the status might change while debugging since we need to assess the worth of a bug fix against the time needed to detect the root of the problem.)
+- bugs - problems that _might_ be handled at the moment (the status might change while debugging since we need to assess the worth of a bug fix against the time needed to detect the root of the problem.)
 
 ### Known Bugs
 <u>Problematic Presentation on Widget</u> <br>
