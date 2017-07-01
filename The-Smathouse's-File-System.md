@@ -8,11 +8,12 @@ Event handlers that have subscribed to the File System, will be notified when a 
 </div>
 
 ### The File System's Structure and Paths
-<div align="justify">
-The File System is a hierarchical tree structure. Each node in the tree has a name, and contains data and a list of event handlers (Consumer functions).
+The File System has a hierarchical tree structure. Each node in the tree has a name, and contains data and a list of event handlers (Consumer functions).
 
+Accessing nodes in the File System is done via a string path, like: `stove.is_on`, `billing.water`, and etc.
 
-</div>
+Event handlers subscribe on any path. When a new data is sent on that path, an event will be fired to all subscribers. For example, if an event handler subscribes on the path: `system.internals`, they will be notified when ever new data is sent on that branch (paths of the form: `system.internals.*`).
 
 ### Special Uses within the Smarthouse
+<img src="https://user-images.githubusercontent.com/15971916/27763838-11928e1a-5e94-11e7-973a-f01303ea9af8.png" align="right">
 
