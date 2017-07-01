@@ -49,20 +49,30 @@ If everything was filled correctly, you will receive a success message.
 </p>
 Otherwise, you will receive an error message, specifying what went wrong.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/22223943/27764840-270ce6ec-5eac-11e7-9b8e-6d7471ad7606.PNG">
-</p> 
+<img src="https://user-images.githubusercontent.com/22223943/27764773-7d0b2240-5eaa-11e7-97be-2c4ebba5901d.PNG">
+</p>
 
 ## Alerts
 
-After registration, you can add people to your emergency contacts list. People on this list will be notified in case something worrying is happening. You can see your current emergency contacts in the table at the "Emergency Contacts" section.
-To add an emergency contact:
-- Fill his / hers name, ID, phone number and e-mail address in the empty fields under the table at the "Emergency Contacts" section.
-    - If you filled a field correctly, it will have a green border around it.
-    - Otherwise, it will have a red border around it.
-- Choose his / hers emergency level.
-- Click "Save".
-    - If everything was done correctly, you will receive a success message.
-    - Otherwise, you will receive an error message, specifying what went wrong. 
+After registration, you can add people to your emergency contacts list. People on this list will be notified in case something worrying is happening.
+To add an emergency contact, fill his / hers name, ID, phone number and e-mail address in the empty fields under the table at the "Emergency Contacts" section. If you filled a field correctly, it will be marked in green. Otherwise, it will marked in red. You also must choose his / hers emergency level.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764874-e04c65c4-5eac-11e7-8a3a-3ea33e9e0c4d.PNG">
+</p> 
+Now click "Save". If everything was done correctly, you will receive a success message.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764917-8fbf1aba-5ead-11e7-8e09-f559ddac9f9b.PNG">
+</p> 
+Otherwise, you will receive an error message, specifying what went wrong.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764773-7d0b2240-5eaa-11e7-97be-2c4ebba5901d.PNG">
+</p>
+You can see your current emergency contacts in the table at the "Emergency Contacts" section.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764949-21515330-5eae-11e7-9a88-37f5275a5b52.PNG">
+</p>
+
+### Emergency levels
 The emergency level defines the cases in which this contact will be notified. These are all the emergency levels:
 1. *Notify Client*: Send a notification to the client, and notify him there is an abnormality. 
 2. *Email Emergency Contact*: Send an email to the emergency contact. 
