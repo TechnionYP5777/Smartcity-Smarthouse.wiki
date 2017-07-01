@@ -55,7 +55,7 @@ Read here to learn on the manner of communication expected between a sensor and 
 ## Continuous development
 This section contains entries relating to fact that the project is not "finished" and is currently being developed. 
 ### [Known Bugs](Known-Bugs)
-This entry is a summery of all the known bugs in the system. This includes (but not limited to) the issues marked as "bug" in our github repository.
+This page contains a summery of all the known bugs in the system. This includes (but not limited to) the issues marked as "bug" in our github repository.
 ### [Development Process](Development-Process)
 If you're interested in our development process, please look in to this category. It contains protocols of our team and stand-up meetings, milestones documentation and more.
 ## Miscellaneous
