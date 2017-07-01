@@ -25,17 +25,32 @@ To register, open the Smart-House in User Mode.
 </p>
 Click the User Information tab. Fill your name, ID, phone number and home address in the empty fields at the "User Information" section.
 If you filled a field correctly, a green check mark will appear next to it.
-Otherwise, a red cross mark will appear next to it and an error message will appear under it.
+Otherwise, a red cross mark will appear next to it and an error message will appear under it. If you encounter such case, you must fix your input.
 <p align="center">
 <img src="https://user-images.githubusercontent.com/22223943/27764757-1b2d5a7a-5eaa-11e7-89e3-d0cd902272c8.PNG">
 </p>
 Now click "Save".
 If everything was done correctly, you will receive a success message.
-    - Otherwise, you will receive an error message, specifying what went wrong.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764792-0c9d15da-5eab-11e7-84cb-f1a17fef8c55.PNG">
+</p>
+Otherwise, you will receive an error message, specifying what went wrong.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764773-7d0b2240-5eaa-11e7-97be-2c4ebba5901d.PNG">
+</p>
 
 After you registered, you can update your phone number and home address by modifying the relevant fields and clicking "Save" again.
-- If everything was filled correctly, you will receive a success message.
-- Otherwise, you will receive an error message, specifying what went wrong. 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764815-ab1095ca-5eab-11e7-9294-26d13df6b226.PNG">
+</p>
+If everything was filled correctly, you will receive a success message.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764828-f01b4aa2-5eab-11e7-8efc-8bc18163704d.PNG">
+</p>
+Otherwise, you will receive an error message, specifying what went wrong.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764840-270ce6ec-5eac-11e7-9b8e-6d7471ad7606.PNG">
+</p> 
 
 ## Alerts
 
