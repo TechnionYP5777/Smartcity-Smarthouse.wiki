@@ -4,28 +4,28 @@
 
 **Smarthouse usage**
 
-[User Manual](User-Manual)
+- [User Manual](User-Manual)
 
-Smarthouse Development
+**Smarthouse Development**
 
-[System Overview](System-Overview)
+- [System Overview](System-Overview)
 
-[System Developers Manual](System-Developers-Manual)
+- [System Developers Manual](System-Developers-Manual)
 
-[3<sup>rd</sup> Party Application Developers Manual](3rd-Party-Application-Developers-Manual)
+- [3<sup>rd</sup> Party Application Developers Manual](3rd-Party-Application-Developers-Manual)
 
-[3<sup>rd</sup> Party Sensor Developers Manual](3rd-Party-Sensor-Developers-Manual)
+- [3<sup>rd</sup> Party Sensor Developers Manual](3rd-Party-Sensor-Developers-Manual)
 
-Continuous development
+**Continuous development**
 
-[Known Bugs](Known-Bugs)
+- [Known Bugs](Known-Bugs)
 
-[Development Process](Development-Process)
+- [Development Process](Development-Process)
 
-Misc.
+**Misc.**
 
-[Appendix](Appendix)
+- [Appendix](Appendix)
 
-[Credits](Credits)
+- [Credits](Credits)
 
 
