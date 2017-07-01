@@ -10,7 +10,7 @@ Each bug is assigned a severity level. The Levels are: <br>
 <br>
 
 ### Bugs:
-1. <u>Problematic Presentation on Widget</u> <br>
+1. <u>Problematic Presentation on Widgets</u> <br>
 Description: labels of text in the widget can hover over one another, making information less readable<br>
 Suspected Cause: the problem is from the underling widget library used, and cannot be changed on our project's level. <br>
 Severity: Low<br>
