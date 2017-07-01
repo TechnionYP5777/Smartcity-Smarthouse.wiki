@@ -1,0 +1,9 @@
+As mentioned in our homepage, <br>
+Please feel free to leave a review of your installation experience in the following [drive folder](https://drive.google.com/drive/folders/0B9O0osaF9Thoc3RHaVZGN2xfRVE?usp=sharing). Notice that it is a shared drive, so you're trusted to behave in a respectful manner toward other users sharing their experiance.<br>
+If your are reviewing us during 2<sup>nd</sup>-3<sup>rd</sup> of July 2017 between 12:30-14:30 GMT+3, you can also receive live support from our team - just open an issue and we'll try to assist you.
+### Suggested support issue structure:
+Title: \<one sentence describing the problem\> <br>
+labels: "Bug" or "Tech support needed" <br>
+Description: <br>
+- what we're the steps that led to the problem
+- what we're the steps you took to solve the problem yourself (if any)
