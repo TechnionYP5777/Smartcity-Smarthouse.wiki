@@ -111,12 +111,59 @@ If the sensor is bi-directional, you can also send it instructions.
 
 ---
 ### `FILE_SYSTEM_SERVICE`
+`getService(ServiceType.FILE_SYSTEM_SERVICE)` returns a `FileSystemService` object:
+```java
+public class FileSystemService extends Service {
+    public String subscribe(final BiConsumer<String, Object> eventHandler, final String... path);
+    public void unsubscribe(final String subscriberId);
+    public <T> T getData(final String... path);
+}
+```
+
+Read more about the File System [here](The-Smathouse's-File-System)
 
 ---
 ### `ALERTS_SERVICE`
+`getService(ServiceType.ALERTS_SERVICE)` returns a `AlertsManager` object:
+```java
+public class AlertsManager extends Service {
+    /**
+     * Report an abnormality in the expected schedule. The system will contact
+     * the needed personal, according to the urgency level
+     * 
+     * @param message
+     *            Specify the abnormality, will be presented to the contacted
+     *            personal
+     * @param eLevel
+     *            The level of personnel needed in the situation
+     */
+    public final void sendAlert(final String senderName, final String message, final EmergencyLevel eLevel);
+}
+```
+
 ---
 ### `EMAIL_SERVICE`
+`getService(ServiceType.EMAIL_SERVICE)` returns a `EmailService` object:
+```java
+public class EmailService extends CommunicationService {
+    public String sendMsg(final String destEmail, final String msg);
+}
+```
+
 ---
 ### `PHONE_SERVICE`
+`getService(ServiceType.PHONE_SERVICE)` returns a `PhoneService` object:
+```java
+public class PhoneService extends CommunicationService {
+    public String makeCall(final String phoneNumber);
+}
+```
+
 ---
 ### `SMS_SERVICE`
+`getService(ServiceType.SMS_SERVICE)` returns a `SmsService` object:
+```java
+public class SmsService extends CommunicationService {
+    public String sendMsg(final String destPhoneNumber, final String msg);
+}
+```
