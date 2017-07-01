@@ -22,7 +22,18 @@ public final class SensorsService extends Service {
     public List<String> getCommercialNames();
 }
 ```
+This service allows the developer to get an sensor handler API object, called `SensorApi`.
 
+Sensors have a commercial name that was defined by the sensor's manufacturer. For example: _iSos_, _iVitals_, _SuperStove_, and etc.
+<br/>
+When calling for a `SensorApi`, you must specify a commercial name that will be bind the API to an actual sensor.
+
+Sensors also have an alias name, like: _Jane's Vitals Watch_, _Bob's SmartTV_, _Alice's Toster_, and etc.
+<br/>
+The alias is given by the sensor's owner. It can be configured on the sensor's hardware, and send to the Smarthouse when the sensor connects to it.
+<br/>
+When calling for a `SensorApi`
+#### `sensorDataClass`
 #### `SensorApi`
 
 
