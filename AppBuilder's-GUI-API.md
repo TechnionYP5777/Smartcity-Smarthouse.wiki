@@ -90,12 +90,35 @@ You can set the color of the fields in the status region with the `ColorRange` c
 
 For example, if you have a numeric value and want to set its color based on its value, do this:
 ```java
+GuiBinderObject<Integer> integerSpinnerField = new GuiBinderObject<>(0);
+
 getAppBuilder().getStatusRegionBuilder()
                .addStatusField("Current Integer", integerSpinnerField, 
                                new ColorRange<Integer>()
-                                   .addRange(3, Color.RED)
-                                   .addRange(5, Color.GREEN));
+                               .addRange(3, Color.RED)
+                               .addRange(5, Color.GREEN));
 ```
+And here is the result:
+![colorrange](https://user-images.githubusercontent.com/15971916/27761990-b9f7d8fe-5e70-11e7-8232-4426d5108642.gif)
+
+You can also set a dynamic range based on another `GuiBinderObject`:
+```java
+GuiBinderObject<Integer> integerSpinnerField = new GuiBinderObject<>(0);
+GuiBinderObject<Integer> dynamicRange = new GuiBinderObject<>(0);
+
+getAppBuilder().getConfigurationsRegionBuilder()
+                .addIntegerInputField("Give me a lower bound for the red color", dynamicRange)
+                .addIntegerInputField("Give me a number", integerSpinnerField);
+
+getAppBuilder().getStatusRegionBuilder()
+                .addStatusField("Current Red Lower Bound", dynamicRange)
+                .addStatusField("Current Integer", integerSpinnerField, 
+                                new ColorRange<Integer>()
+                                .addRange(dynamicRange, Color.RED));
+```
+And here is the result:
+
+![colorrangedynamic](https://user-images.githubusercontent.com/15971916/27761991-bb37ca80-5e70-11e7-9fd9-ba4dc3052fdb.gif)
 
 ---
 ## Configurations Region
