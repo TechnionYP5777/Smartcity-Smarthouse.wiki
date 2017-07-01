@@ -123,6 +123,8 @@ And here is the result:
 
 ---
 ## Configurations Region
+A region with editable field. The application's user will use this region to pass parameters to your application.
+
 To get the `ConfigurationsRegionBuilder` just call: `getAppBuilder().getConfigurationsRegionBuilder()`.
 ```java
 public interface ConfigurationsRegionBuilder {
@@ -147,14 +149,40 @@ public interface ConfigurationsRegionBuilder {
 }
 ```
 
-To know more about `GuiBinderObject` read about them in the [section above](#)
-To know more about sensor aliases and the `SensorApi` read about the [Sensors Service](System-Services#sensors_service)
+To know more about `GuiBinderObject` read about it in the [linking data to fields section from above](#linking-data-to-fields-with-the-guibinderobject).
+
+To know more about sensor aliases and the `SensorApi` read about the [Sensors Service](System-Services#sensors_service).
 
 ## Status Region
+A region with read-only fields. Here you can present information to the application's user.
+
 To get the `StatusRegionBuilder` just call: `getAppBuilder().getStatusRegionBuilder()`.
 ```java
+public interface StatusRegionBuilder {
+    /** Set a title to the region - the default one is "Status" */
+    public StatusRegionBuilder setTitle(String title);
+	
+    // Regular status field
+    public <T> StatusRegionBuilder addStatusField(String title, GuiBinderObject<T> bindingDataObject);
+    public <T extends Comparable<T>> StatusRegionBuilder addStatusField(String title, GuiBinderObject<T> bindingDataObject, ColorRange<T> r);
 
+    // Timer status field:
+    // Starts the timer when timerToggle is true, and resets it when timerToggle is false.
+    // The current timer's value will be placed in timerDuration.
+    public StatusRegionBuilder addTimerStatusField(String title, GuiBinderObject<Boolean> timerToggle, GuiBinderObject<Double> timerDuration);
+    public StatusRegionBuilder addTimerStatusField(String title, GuiBinderObject<Boolean> timerToggle, GuiBinderObject<Double> timerDuration, ColorRange<Double> d);
+}
 ```
 
+To know more about `GuiBinderObject` read about it in the [linking data to fields](#linking-data-to-fields-with-the-guibinderobject) section from above.
+
+To know more about `ColorRange` read about it in the [`ColorRange`](#colorrange) section from above.
+
 ## Widgets Region
+A region that presents widgets that you can define. The user can add your widgets to his Dashboard.
+
+To get the `WidgetsRegionBuilder` just call: `getAppBuilder().getWidgetsRegionBuilder()`.
+```java
+```
+
 ## Custom Region
