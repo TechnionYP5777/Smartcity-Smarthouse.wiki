@@ -16,3 +16,8 @@ In order to allow that, we have provided you with means to run your own applicat
 <br/>
 <br/>
 ...about how to write the main function, and reference to (Simulating Through Code)
+
+
+
+
+# ALSO: write about dev-mode
