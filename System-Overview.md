@@ -5,13 +5,14 @@ The <b>Smarthouse<sup>TM</sup></b> is an automatic home management system. It co
 In order to efficiently communicate the information between those components, We've implemented an <b>OS-like system</b> that runs a local sensors-server, contains an event driven file-system and an access control mechanism.
 </div>
 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/15971916/27762611-5390527c-5e7e-11e7-91e4-1a8c599949a7.png" align="center" width="400" height="200">
-</p>
-
 ### The System's Components
 - [**The System Core**]()
 - [**The File System**](The-Smathouse's-File-System)
 - [**The Sensors Server**]()
 - [**The Cloud Database**]()
 - [**Applications**]()
+
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/15971916/27762611-5390527c-5e7e-11e7-91e4-1a8c599949a7.png" align="center" width="400" height="200">
+</p>
