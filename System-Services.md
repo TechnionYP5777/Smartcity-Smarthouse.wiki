@@ -26,13 +26,16 @@ This service allows the developer to get an sensor handler API object, called `S
 
 Sensors have a commercial name that was defined by the sensor's manufacturer. For example: _iSos_, _iVitals_, _SuperStove_, and etc.
 <br/>
-When calling for a `SensorApi`, you must specify a commercial name that will be bind the API to an actual sensor.
+When calling for a `SensorApi`, you must specify a commercial name that will be bind the API to an actual sensor. If a sensor with the given commercial name is connected to the system, the API will bind to it. Otherwise, the API will wait for such sensor to connect, and then it will bind to it.
 
 Sensors also have an alias name, like: _Jane's Vitals Watch_, _Bob's SmartTV_, _Alice's Toster_, and etc.
 <br/>
 The alias is given by the sensor's owner. It can be configured on the sensor's hardware, and send to the Smarthouse when the sensor connects to it.
 <br/>
-When calling for a `SensorApi`
+When calling for a `SensorApi`, you can specify an alias if you want. If you do, the API will bind to the sensor with the given alias, or wait for such sensor to connect to the house. Otherwise, the API will bind to one of the sensors with the given commercial name, disregarding the alias.
+
+The `SensorsService` can also give you the available commercial names (commercial names of the sensors that are currently connected to the system), with `getCommercialNames()`.
+
 #### `sensorDataClass`
 #### `SensorApi`
 
