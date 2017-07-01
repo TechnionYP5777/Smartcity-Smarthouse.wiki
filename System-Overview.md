@@ -14,4 +14,4 @@ In order to efficiently communicate the information between those components, We
 - [**The File System**](The-Smathouse's-File-System)
 - [**The Sensors Server**]()
 - [**The Cloud Database**]()
-- [**The Applications**]()
+- [**Applications**]()
