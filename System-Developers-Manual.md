@@ -5,9 +5,15 @@ Hello programmer, welcome to our family!
 Here we will go over some guidelines to help you start working with the Smarthouse system's source code.
 
 ### Joining the Project
+First, you should [clone](https://github.com/TechnionYP5777/Smartcity-Smarthouse.git) the project.
+Then, import it to your <abbr title="Integrated development environment">IDE</abbr> with [<abbr title="Apache Maven is a software project management and comprehension tool">Maven</abbr>](https://maven.apache.org/). 
+
+That is it! now you can start coding.
+
 ### Starting the System
 ### Important Modules and Packages
-### [Persistence (local and server)](Persistence-local-and-server)
+### Persistence Storage
+Read more about the persistence storage on the local machine and on the cloud [here](Persistence-Storage:-Locally-and-on-the-Cloud)
 ### Widgets (how to create new tiles)
 TODO: elia
 ### Notifications
