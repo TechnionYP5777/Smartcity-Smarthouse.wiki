@@ -19,10 +19,12 @@ This wiki contains documentation and useful guides on Smarthouse usage as a home
 We've worked hard to organize everything in a reasonable format, but like everyone we're prune to human error. Please let us know if you find anything to be lacking or unclear :)
 
 <br>
-
 Below is a short summery of our wiki categories, in an easily navigable structure:
 
 ## Smarthouse usage
+
+### [Users Reviews Related Information](Users-Reviews-Related-Information)
+**Read here on the required format and location for your reviews and support issues.**
 
 ### [User Manual](User-Manual)
 **Smarthouse owner Looking for guides on house operation? look no further.** 
