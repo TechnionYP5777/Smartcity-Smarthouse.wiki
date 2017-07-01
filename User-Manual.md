@@ -58,7 +58,7 @@ System notifications will popup in the top-right corner of your screen:
 </p>
 
 ## Failure Detector
-<img src="https://user-images.githubusercontent.com/15971916/27732876-083ca18c-5d9c-11e7-9613-bd0f017f5908.png" align="left">
+<img src="https://user-images.githubusercontent.com/15971916/27758812-d91d49d4-5e26-11e7-9a27-1a8c208a4915.png" align="left">
 
 In case of a failure, **don't panic!**
 
