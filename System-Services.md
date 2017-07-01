@@ -60,11 +60,26 @@ public class StoveSensor extends SensorData {
 	int getTemperture() { return temperature; }
 }
 ```
+
+This class must be passed to the `SensorsService` when calling for a `SensorApi`! Now, on every data update, the `SensorApi` will pass a `StoveSensor` object to our functions. This object will be filled in with the new parameters from the sensor. Here is a use example:
+```java
+SensorApi<StoveSensor> myStove = super.<SensorsService>getService(ServiceType.SENSORS_SERVICE)
+                .getSensor("iStoves", StoveSensor.class);
+
+myStove.subscribe(stoveDataObj -> someTextFieldForTheTemperture
+                .setData(!stoveDataObj.isOn() ? 0 : stoveDataObj.getTemperture()));
+```
+
 #### `SensorApi`
 
 
+---
 ### `FILE_SYSTEM_SERVICE`
+---
 ### `ALERTS_SERVICE`
+---
 ### `EMAIL_SERVICE`
+---
 ### `PHONE_SERVICE`
+---
 ### `SMS_SERVICE`
