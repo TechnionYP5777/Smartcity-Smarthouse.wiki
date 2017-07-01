@@ -15,5 +15,6 @@ Accessing nodes in the File System is done via a string path, like: `stove.is_on
 Event handlers subscribe on any path. When a new data is sent on that path, an event will be fired to all subscribers. For example, if an event handler subscribes on the path: `system.internals`, they will be notified when ever new data is sent on that branch (paths of the form: `system.internals.*`).
 
 ### Special Uses within the Smarthouse
-<img src="https://user-images.githubusercontent.com/15971916/27763838-11928e1a-5e94-11e7-973a-f01303ea9af8.png" align="right">
+<img src="https://user-images.githubusercontent.com/15971916/27763838-11928e1a-5e94-11e7-973a-f01303ea9af8.png" 
+title="The File System view can be seen on the right panel in the developer mode" align="right"/>
 
