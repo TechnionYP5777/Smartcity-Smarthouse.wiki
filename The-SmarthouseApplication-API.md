@@ -19,6 +19,15 @@ public abstract class SmarthouseApplication {
 ## The abstract functions
 ### onLoad
 ### getApplicationName
+This function should return the name of your application as a String.
+
+For example:
+```java
+    @Override public String getApplicationName() {
+        return "SOS Application";
+    }
+```
+
 ## The launch function
 ## Get the AppBuilder
 ## Get a system service
