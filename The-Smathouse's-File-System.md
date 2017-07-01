@@ -18,3 +18,14 @@ Event handlers subscribe on any path. When a new data is sent on that path, an e
 <img src="https://user-images.githubusercontent.com/15971916/27763838-11928e1a-5e94-11e7-973a-f01303ea9af8.png" 
 title="The File System view can be seen on the right panel in the developer mode" align="right"/>
 
+#### Sensors
+The File System is heavily integrated to the sensors communication component of the system.
+<br/>
+The sensors' hardware sends <path, data> messages to the system. Then, the sensors' local server sends the given data on the File System. All event handlers will be notified, including the applications that are listening on these paths with the [`SensorApi`](System-Services#sensorapi) or with the [`FileSystemService`](System-Services#file_system_service).
+
+#### Saving the house
+When ever a system component decides to save the system image to the cloud or local database, it sends a message on the path: `system.internals.saveme`. The `SystemCore` always listens on this path, and when the event occurs, it saves the system's image.
+
+#### Storing persistent data
+Parts of the File System are saved to the cloud. When the house loads, it can add entries to its File System form the loaded system image.
+This feature is especially used by the applications. Applications can read and write private data to the File System. Each application gets a separate entry, and they have no way of accessing other applications' saved data.
