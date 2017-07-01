@@ -21,7 +21,7 @@ If your are reviewing us during 2<sup>nd</sup>-3<sup>rd</sup> of July 2017 betwe
 <br>
 <br>
 
-Below is a short summery of our wiki entries, in an easily navigable structure
+Below is a short summery of our wiki categories, in an easily navigable structure:
 
 ## Smarthouse usage
 
@@ -46,10 +46,14 @@ Read here if you're interested in how (in the lower level) information is transf
 <br>
 This category contains information on the manner of communication expected between a sensor and the system, and the protocol of messages defined between the sides.
 
-## Miscellaneous
-
+## Continuous development
+This section contains entries relating to fact that the project is not "finished" and is currently being developed. 
+### [Known Bugs](Known-Bugs)
+This entry is a summery of all the known bugs in the system. This includes (but not limited to) the issues marked as "bug" in our github repository.
 ### [Development Process](Development-Process)
 If you're interested in our development process, please look in to this category. It contains protocols of our team and stand-up meetings, milestones documentation and more.
+## Miscellaneous
+
 ### [Appendix](Appendix)
 ### [Credits](Credits)
 
