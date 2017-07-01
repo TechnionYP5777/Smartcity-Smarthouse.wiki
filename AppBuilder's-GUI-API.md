@@ -17,8 +17,74 @@ Any region that you leave empty, will not be previewed to the user.
 Here is a look on the functionality the `AppBuilder` gives you:
 
 ![appbuilderfull](https://user-images.githubusercontent.com/15971916/27761392-ab49fa92-5e63-11e7-8b07-2afc716e96a9.gif)
+
+Here is the source code that made this:
+```java
+@Override
+public void onLoad() throws Exception {
+    SensorApi<SosSensor> mySosSensor = ((SensorsService) super.getService(ServiceType.SENSORS_SERVICE))
+                    .getSensor("iSOS", SosSensor.class);
+	
+    // ...subscribing to mySosSensor, and other things...
+
+    GuiBinderObject<String>  buttonClickedStatusString = new GuiBinderObject<>("Button Not Pressed Yet");
+    GuiBinderObject<Boolean> okButtonValue =             new GuiBinderObject<>(false);
+    GuiBinderObject<Boolean> toggleButtonValue =         new GuiBinderObject<>(false);
+    GuiBinderObject<String>  textFieldString =           new GuiBinderObject<>();
+    GuiBinderObject<Integer> integerSpinnerField =       new GuiBinderObject<>();
+
+    getAppBuilder().getConfigurationsRegionBuilder()
+                   .addSensorAliasSelectionField("Selected SOS Sensor Alias", mySosSensor)
+                   .addButtonInputField("Press me", "OK", okButtonValue.addOnDataChangedListener(z -> buttonClickedStatusString.setData("Button Pressed")))
+                   .addButtonToggleField("Toggle me", toggleButtonValue)
+                   .addStringInputField("Give me a text", textFieldString)
+                   .addIntegerInputField("Give me a number", integerSpinnerField);
+
+    getAppBuilder().getStatusRegionBuilder()
+                   .addStatusField("Button Clicked Status", buttonClickedStatusString, new ColorRange<String>(Color.RED).addIfEquals("Button Pressed", Color.GREEN))
+                   .addTimerStatusField("Time Passed After Button Toggle", toggleButtonValue, new GuiBinderObject<>())
+                   .addStatusField("Current String", textFieldString)
+                   .addStatusField("Current Integer", integerSpinnerField);
+
+    getAppBuilder().getWidgetsRegionBuilder()
+                   .addWidget(WidgetType.SWITCH, new InfoCollector().addInfoEntry("sos.pressed", null));
+}
+```
+
 ---
 ## Linking Data to Fields with the `GuiBinderObject`
+This object is passed as a parameter to 
+Use this object to link data fields to the GUI's configuration and status fields.
+```java
+public final class GuiBinderObject<T> {
+    // Constructors:
+    /** Create an empty GuiBinderObject with null as data */
+    public GuiBinderObject();
+	
+    /** Create a GuiBinderObject with an initial value */
+    public GuiBinderObject(T initialValue);
+
+    // Getters - get the inner data in various formats:
+    public T getData();
+    public T getData(T orElseValue);
+    public String getDataAsString();
+    public Optional<T> getDataAsOptional();
+	
+    /** Set the inner data to newData. All listeners will be notified */
+    public GuiBinderObject<T> setData(T newData);
+
+    /** Notify all listeners on this GuiBinderObject */    
+	public void notifyListeners();
+    
+    /** Add a listener for new data. The listener will get this object as input (for convenience) */
+	public GuiBinderObject<T> addOnDataChangedListener(Consumer<GuiBinderObject<T>> listener);
+	
+    /** Add a listener for new data */
+    public GuiBinderObject<T> addOnDataChangedListener(Runnable listener);
+}
+```
+
+### `ColorRange`
 
 ---
 ## Configurations Region
