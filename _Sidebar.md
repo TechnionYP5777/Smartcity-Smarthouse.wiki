@@ -2,28 +2,28 @@
 <img src="https://cloud.githubusercontent.com/assets/15971916/24823370/5f96f4fa-1c06-11e7-9784-0089af77932f.png" width="100">
 </p>
 
-### Smarthouse usage
+#### Smarthouse usage
 
-#### [User Manual](User-Manual)
+##### [User Manual](User-Manual)
 
-### Smarthouse Development
+#### Smarthouse Development
 
-#### [System Overview](System-Overview)
+##### [System Overview](System-Overview)
 
-#### [System Developers Manual](System-Developers-Manual)
+##### [System Developers Manual](System-Developers-Manual)
 
-#### [3<sup>rd</sup> Party Application Developers Manual](3rd-Party-Application-Developers-Manual)
+##### [3<sup>rd</sup> Party Application Developers Manual](3rd-Party-Application-Developers-Manual)
 
-#### [3<sup>rd</sup> Party Sensor Developers Manual](3rd-Party-Sensor-Developers-Manual)
+##### [3<sup>rd</sup> Party Sensor Developers Manual](3rd-Party-Sensor-Developers-Manual)
 
-### Continuous development
+#### Continuous development
 
-#### [Known Bugs](Known-Bugs)
+##### [Known Bugs](Known-Bugs)
 
-#### [Development Process](Development-Process)
+##### [Development Process](Development-Process)
 
-#### [Appendix](Appendix)
+##### [Appendix](Appendix)
 
-#### [Credits](Credits)
+##### [Credits](Credits)
 
 
