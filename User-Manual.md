@@ -19,13 +19,18 @@ This is your user manual. Here you will learn how to manage your new Smarthouse.
 TODO: RON
 ## Registration
 
-To register:
-- Open the Smart-House in User Mode and click the User Information tab.
-- Fill in your name, ID, phone number and home address at the "User Information" section.
-    - If you filled a field correctly, a green check mark will appear next to it.
-    - Otherwise, a red cross mark will appear next to it and an error message will appear under it.
-- Click "Save".
-    - If everything was done correctly, you will receive a success message.
+To register, open the Smart-House in User Mode.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764675-94a71efc-5ea7-11e7-8083-cd73e4c04604.PNG">
+</p>
+Click the User Information tab. Fill your name, ID, phone number and home address in the empty fields at the "User Information" section.
+If you filled a field correctly, a green check mark will appear next to it.
+Otherwise, a red cross mark will appear next to it and an error message will appear under it.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27764757-1b2d5a7a-5eaa-11e7-89e3-d0cd902272c8.PNG">
+</p>
+Now click "Save".
+If everything was done correctly, you will receive a success message.
     - Otherwise, you will receive an error message, specifying what went wrong.
 
 After you registered, you can update your phone number and home address by modifying the relevant fields and clicking "Save" again.
