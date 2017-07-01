@@ -5,7 +5,7 @@ The Smarthouse system offers developers various services that will allow the dev
 In order to use a service, call the function [`getService`](The-SmarthouseApplication-API#get-a-system-service) from the [`SmarthouseApplication`](The-SmarthouseApplication-API) class.
 
 The system offers the following services:
-- [**`SENSORS_SERVICE`**](#SENSORS_SERVICE)
+- [**`SENSORS_SERVICE`**](#sensors_service)
 - [**`FILE_SYSTEM_SERVICE`**](#FILE_SYSTEM_SERVICE)
 - [**`USER_INFORMATION_SERVICE`**](#USER_INFORMATION_SERVICE)
 - [**`ALERTS_SERVICE`**](#ALERTS_SERVICE)
@@ -14,17 +14,9 @@ The system offers the following services:
 - [**`SMS_SERVICE`**](#SMS_SERVICE)
 ---
 ## `SENSORS_SERVICE`
-aa
-
-a
-
-
-a
-
-a
-
-
-a
-
-a
-a
+## `FILE_SYSTEM_SERVICE`
+## `USER_INFORMATION_SERVICE`
+## `ALERTS_SERVICE`
+## `EMAIL_SERVICE`
+## `PHONE_SERVICE`
+## `SMS_SERVICE`
