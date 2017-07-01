@@ -123,6 +123,38 @@ And here is the result:
 
 ---
 ## Configurations Region
+To get the `ConfigurationsRegionBuilder` just call: `getAppBuilder().getConfigurationsRegionBuilder()`.
+```java
+public interface ConfigurationsRegionBuilder {
+    /** Set a title to the region - the default one is "Configurations" */
+    public ConfigurationsRegionBuilder setTitle(String title);
+
+    // General input fields:
+    public ConfigurationsRegionBuilder addStringInputField(String title, GuiBinderObject<String> bindingDataObject);
+    public ConfigurationsRegionBuilder addDoubleInputField(String title, GuiBinderObject<Double> bindingDataObject);
+    public ConfigurationsRegionBuilder addIntegerInputField(String title, GuiBinderObject<Integer> bindingDataObject);
+    public <T> ConfigurationsRegionBuilder addComboboxInputField(String title, GuiBinderObject<T> bindingDataObject, T... comboOptions);
+    public ConfigurationsRegionBuilder addButtonToggleField(String title, GuiBinderObject<Boolean> bindingDataObject);
+    public <T> ConfigurationsRegionBuilder addButtonInputField(String title, String textOnButton, GuiBinderObject<T> bindingDataObject);
+
+    /** A sensor alias selection field allows the user to select a sensor based on its alias */
+    public <T extends SensorData> ConfigurationsRegionBuilder addSensorAliasSelectionField(String title, SensorApi<T> sensorApiObject);
+
+    /** A sensor alias selection field - in this one you can pass an aliasesConsumer that will be 
+        notified when the alias value in combobox changes */
+    public <T extends SensorData> ConfigurationsRegionBuilder addSensorAliasSelectionField(String title,
+                    SensorApi<T> sensorApiObject, BiConsumer<String, String> aliasesConsumer);
+}
+```
+
+To know more about `GuiBinderObject` read about them in the [section above](#)
+To know more about sensor aliases and the `SensorApi` read about the [Sensors Service](System-Services#sensors_service)
+
 ## Status Region
+To get the `StatusRegionBuilder` just call: `getAppBuilder().getStatusRegionBuilder()`.
+```java
+
+```
+
 ## Widgets Region
 ## Custom Region
