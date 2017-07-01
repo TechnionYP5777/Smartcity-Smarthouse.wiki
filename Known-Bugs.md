@@ -1,7 +1,7 @@
 <img src="https://user-images.githubusercontent.com/15971916/27759798-fac06c90-5e41-11e7-9eca-38df4f73c1c1.png" align="right">
 
 This page contains a list of any bug we're currently aware of in the system. You've found a bug? please open an issue with an appropriate label and we'll tend to it ASAP. <br>
-Each bug is assigned a severity level. The Levels are (in ascending order): <br>
+Each bug is assigned a severity level. The Levels are: <br>
 1. slight<br>
 2. low<br>
 3. medium<br>
