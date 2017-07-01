@@ -6,12 +6,11 @@ In order to efficiently communicate the information between those components, We
 </div>
 
 ### The System's Components
-- [**The System Core**]()
+- [**The System Core**](The-System-Core)
 - [**The File System**](The-Smathouse's-File-System)
-- [**The Sensors Server**]()
-- [**The Cloud Database**]()
-- [**Applications**]()
-
+- [**The Sensors Server**](The-Sensors-Server)
+- [**The Cloud Database**](The-Cloud-Database)
+- [**Applications**](The-Applications)
 
 <p align="center">
 <!--<img src="https://user-images.githubusercontent.com/15971916/27762611-5390527c-5e7e-11e7-91e4-1a8c599949a7.png" align="center" width="400" height="200">-->
