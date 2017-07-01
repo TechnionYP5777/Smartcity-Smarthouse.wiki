@@ -22,7 +22,7 @@ This function will run once, when the application loads.
 
 In here you should determine the design of the application's GUI with the [`AppBuilder`](#get-the-appbuilder). 
 <br/>
-Here you can ask the system for various [services](#Get-a-system-service), and use them to connect to sensors, send alerts and etc.
+Here you can ask the system for various [services](#get-a-system-service), and use them to connect to sensors, send alerts and etc.
 
 ### getApplicationName
 This function should return the name of your application as a String.
