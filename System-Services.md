@@ -71,6 +71,7 @@ myStove.subscribe(stoveDataObj -> someTextFieldForTheTemperture
 ```
 
 #### `SensorApi`
+Lets dive right in:
 ```java
 public interface SensorApi<T extends SensorData> {
     String getCommercialName();
@@ -89,7 +90,7 @@ public interface SensorApi<T extends SensorData> {
     /** returns true if an alias was found (the sensor has connected) */
     boolean isConnected();
     
-    // Subscribe functions
+    // subscribe functions - return the subscriberID (you can unsubscribe with it)
     String subscribe(Consumer<T> functionToRun);
     String subscribeOnTime(Consumer<T> functionToRun, LocalTime timeToStartOn);
     String subscribeOnTime(Consumer<T> functionToRun, LocalTime timeToStartOn, long milliseconds);
@@ -102,8 +103,14 @@ public interface SensorApi<T extends SensorData> {
     void instruct(String instruction, String... path);
 }
 ```
+The API allows you to subscribe to new events from the sensor, subscribe on time, and to run a function when the sensor is available.
+<br/>
+If the sensor is bi-directional, you can also send it instructions.
+
+**Important note**: the `SensorApi` is created with a specific commercial name, but not with a specific alias. The alias can change if you want. The commercial name can't (you must ask the `SensorsService` for a new `SensorApi`).
 ---
 ### `FILE_SYSTEM_SERVICE`
+
 ---
 ### `ALERTS_SERVICE`
 ---
