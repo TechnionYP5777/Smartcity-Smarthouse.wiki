@@ -44,7 +44,7 @@ public static void main(String[] args) throws Exception {
 }
 ```
 
-To learn more about how to use the `launch` function to test your application, go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Testing-the-Application)
+To learn more about how to use the `launch` function to test your application, go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Testing-the-Application).
 
 ## Get the AppBuilder
 With this object you can design the application's GUI.
@@ -53,12 +53,12 @@ Essentially this is a fun wrapper to <abbr title="a software platform for creati
 <br/>
 If you really want, you can still use <abbr title="a software platform for creating and delivering desktop applications">JavaFX</abbr>.
 
-For more information go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/AppBuilder's-GUI-API)
+For more information go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/AppBuilder's-GUI-API).
 
 ## Get a system service
 With the `getService` function you can ask the system for various services that will allow you to connect to sensors, send alerts, and more.
 
-For more information go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/System-Services)
+For more information go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/System-Services).
 
 ## Save and load application's data
 If you want to store data on the house's storage, you can use the following functions:
