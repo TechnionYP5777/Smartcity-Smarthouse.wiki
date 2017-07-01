@@ -1,4 +1,6 @@
 ##  Saving the smarthouse system's information
+<img src="https://user-images.githubusercontent.com/15971916/27765881-282833b8-5ec7-11e7-8693-ee9cc974f0e6.png" align="right"/>
+
 In order to ensure persistence of the smarthouse system, two methods were pursued and implemented. You may use each one separately, or combine them, as you'd like. All the required classes can be found in the `system.database` package of the `System` module.
 
 ### Saving on the server
