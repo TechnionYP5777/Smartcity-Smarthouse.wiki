@@ -1,4 +1,4 @@
-TODO: Ron
+TODO: ELIA
 
 In preparation to running your application on a real smart house, you should test it in a controlled environment.
 <br/>
