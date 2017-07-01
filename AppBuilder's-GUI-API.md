@@ -213,3 +213,4 @@ public interface CustomRegionBuilder {
 }
 ```
 
+Read more about writing a <abbr title="a software platform for creating and delivering desktop applications">JavaFX</abbr> Application here: [Writing a JavaFX Application](https://github.com/TechnionYP5777/SmartCity-Elderly-Support/wiki/Writing-a-JavaFX-Application)
