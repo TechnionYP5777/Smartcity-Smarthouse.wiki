@@ -12,6 +12,6 @@ In order to efficiently communicate the information between those components, We
 ### The System's Components
 - [**The System Core**]()
 - [**The File System**](The-Smathouse's-File-System)
-- [**Sensors Server**]()
-- [**Cloud Database**]()
-- [**Applications**]()
+- [**The Sensors Server**]()
+- [**The Cloud Database**]()
+- [**The Applications**]()
