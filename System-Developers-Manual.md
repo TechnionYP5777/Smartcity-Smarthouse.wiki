@@ -15,4 +15,4 @@ setting up the failure detector
 * User/Developer Mode
 * coding conventions
 * logger
-* future dev options? userinfoservice, extend on widgets, add services, extend the app api [elia?] also, go wild: sensors catalog, app store etc.
+* future dev options? ELIA userinfoservice, extend on widgets, add services, extend the app api  also, go wild: sensors catalog, app store etc. Improve realtime performance (possible way: change underling gui library from javafx to something else (excuse: expected to run alone on pc)
