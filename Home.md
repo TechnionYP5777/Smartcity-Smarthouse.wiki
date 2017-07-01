@@ -41,10 +41,11 @@ This category contains information about the components of our system, how they 
 Read here if you're interested in how (in the lower level) information is transferred in the system from sensors to the requesting applications. 
 
 ### [System Developers Manual](System-Developers-Manual)
-**Care to expend on our operating system? read here to see where you should start** 
-
+**Care to expend on our operating system? read here to see where you should start** <br>
+Read here to learn how to expand different parts of the system, and which new features you can implement in order to extend the functionality of the Smarthouse.
 ### [3<sup>rd</sup> Party Application Developers Manual](3rd-Party-Application-Developers-Manual)
-**Developing an application for the Smarthouse? read here for the do's and don'ts.**
+**Developing an application for the Smarthouse? read here for the do's and don'ts.**<br>
+Read here to learn how to install and use the application API, and how to create a simulation to allow you to test your application without psychical sensors.
 
 ### [3<sup>rd</sup> Party Sensor Developers Manual](3rd-Party-Sensor-Developers-Manual)
 **Designing a real sensor that will interact with a smarthouse? read here about the minimal requirements.**
