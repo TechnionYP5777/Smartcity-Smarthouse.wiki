@@ -37,6 +37,24 @@ When calling for a `SensorApi`, you can specify an alias if you want. If you do,
 The `SensorsService` can also give you the available commercial names (commercial names of the sensors that are currently connected to the system), with `getCommercialNames()`.
 
 #### `sensorDataClass`
+Note that when calling for a `SensorApi` from the `SensorsService`, you must pass a `Class<T extends SensorData> sensorDataClass`. This is a class that defines the interaction with the sensor's data.
+
+We will start with an example:
+<br/>
+Assume we have a stove sensor connected, that sends data on 2 <abbr title="File System path">paths</abbr> (Recall that sensors send their data on paths in the File System. In the background the `SensorApi` interacts with the File System and not directly with the sensor)
+
+```java
+public class StoveSensor extends SensorData {
+	@SystemPath("stove.is_on")
+	private boolean on;
+
+	@SystemPath("stove.temperature")
+	private int temperature;
+
+	boolean isOn() { return on; }
+	int getTemperture() { return temperature; }
+}
+```
 #### `SensorApi`
 
 
