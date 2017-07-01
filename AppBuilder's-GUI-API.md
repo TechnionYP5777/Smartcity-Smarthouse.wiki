@@ -85,6 +85,16 @@ public final class GuiBinderObject<T> {
 ```
 
 ### `ColorRange`
+You can set the color of the fields in the status region with the `ColorRange` class.
+
+For example, if you have a numeric value and want to set its color based on its value, do this:
+```java
+getAppBuilder().getStatusRegionBuilder()
+               .addStatusField("Current Integer", integerSpinnerField, 
+                               new ColorRange<Integer>()
+                                   .addRange(3, Color.RED)
+                                   .addRange(5, Color.GREEN));
+```
 
 ---
 ## Configurations Region
