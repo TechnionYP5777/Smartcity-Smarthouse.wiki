@@ -71,8 +71,37 @@ myStove.subscribe(stoveDataObj -> someTextFieldForTheTemperture
 ```
 
 #### `SensorApi`
-
-
+```java
+public interface SensorApi<T extends SensorData> {
+    String getCommercialName();
+    String getSensorAlias();
+    String getSensorLocation();
+	
+    /** select a different alias of the commercial name */
+    void reselectSensorByAlias(String alias);
+	
+    /** get all aliases of the commercial name */
+    List<String> getAllAliases();
+    
+    /** place a listener for new aliases of the commercial name */
+    String listenForNewAliases(Consumer<String> functionToRun);
+    
+    /** returns true if an alias was found (the sensor has connected) */
+    boolean isConnected();
+    
+    // Subscribe functions
+    String subscribe(Consumer<T> functionToRun);
+    String subscribeOnTime(Consumer<T> functionToRun, LocalTime timeToStartOn);
+    String subscribeOnTime(Consumer<T> functionToRun, LocalTime timeToStartOn, long milliseconds);
+    String subscribeOnTime(Consumer<T> functionToRun, long milliseconds);
+    String runWhenSensorIsFound(Consumer<T> functionToRun);
+    
+    void unsubscribe(String listenerId);
+	
+    /** send an instruction to the sensor on the given path */
+    void instruct(String instruction, String... path);
+}
+```
 ---
 ### `FILE_SYSTEM_SERVICE`
 ---
