@@ -23,8 +23,14 @@ TODO: @ylevv
 TODO: @inbalzukerman
 ## House Mapping
 TODO: @roy-shchory
+
+TODO: We should add a gif here
+
 ## Widgets Dashboard
 TODO: @inbalzukerman
+
+TODO: We should add a gif here
+
 ## Connecting sensors
 <img src="https://user-images.githubusercontent.com/15971916/27732623-cbfadbae-5d9a-11e7-9ad9-7ec78799cda2.png" align="left">
 
