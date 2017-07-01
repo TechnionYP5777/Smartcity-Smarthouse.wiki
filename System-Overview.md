@@ -15,5 +15,8 @@ In order to efficiently communicate the information between those components, We
 
 <p align="center">
 <!--<img src="https://user-images.githubusercontent.com/15971916/27762611-5390527c-5e7e-11e7-91e4-1a8c599949a7.png" align="center" width="400" height="200">-->
+<!--
 <img src="https://user-images.githubusercontent.com/15971916/27763154-cec39d0c-5e86-11e7-9b1f-1d2ac3af88c7.png" align="center" width="600" height="300">
+-->
+<img src="https://user-images.githubusercontent.com/15971916/27763215-b4e5f640-5e87-11e7-830a-6db1f49b5eba.png" align="center" width="600" height="300">
 </p>
