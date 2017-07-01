@@ -40,11 +40,11 @@ TODO: ???
 ## Get the AppBuilder
 With this object you can design the application's GUI.
 
-Essentially this is a fun wrapper to JavaFX
-[](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/AppBuilder's-GUI-API)
+Essentially this is a fun wrapper to <abbr title="a software platform for creating and delivering desktop applications">JavaFX</abbr> that gives a unified look to all of the applications in the system.
+
+For more information go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/AppBuilder's-GUI-API)
 
 ## Get a system service
 ## Save and load application's data
 
 
-[JavaFX]: a software platform for creating and delivering desktop applications, as well as rich internet applications (RIAs) that can run across a wide variety of devices.
