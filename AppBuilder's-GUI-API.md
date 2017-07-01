@@ -186,3 +186,19 @@ To get the `WidgetsRegionBuilder` just call: `getAppBuilder().getWidgetsRegionBu
 ```
 
 ## Custom Region
+A custom region in which you can add your own <abbr title="a software platform for creating and delivering desktop applications">JavaFX</abbr> `Node`. It allows you to load your own <abbr title="an XML-based user interface markup language created by Oracle Corporation for defining the user interface of a JavaFX application">FXML</abbr>.
+
+To get the `CustomRegionBuilder` just call: `getAppBuilder().getCustomRegionBuilder()`.
+```java
+public interface CustomRegionBuilder {
+    /** Set a title to the region - the default one is "Custom Region" */
+    public CustomRegionBuilder setTitle(String title);
+	
+    /** add a JavaFX node to the region */
+    public CustomRegionBuilder add(Node n);
+
+    /** add your own FXML, and we will build it for you. You can get the controller as an output from outController */
+    public CustomRegionBuilder add(String fxmlFileName, GuiBinderObject<? extends Initializable> outController);
+}
+```
+
