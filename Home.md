@@ -21,7 +21,7 @@ If your are reviewing us during 2<sup>nd</sup>-3<sup>rd</sup> of July 2017 betwe
 <br>
 <br>
 
-# Table of Contents
+Below is a short summery of our wiki entries, in an easily navigable structure
 
 ## Smarthouse usage
 
