@@ -3,8 +3,7 @@
 * Joining the Project
 * The SystemPresenter
 * Important Modules and Packages
-* Presistance (local and server)
-TODO: inbal
+* [Presistance (local and server)](Presistance-local-and-server)
 * Widgets (how to create new tiles)
 TODO: elia
 * Notifications
