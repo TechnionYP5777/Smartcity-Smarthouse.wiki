@@ -18,9 +18,42 @@ This is your user manual. Here you will learn how to manage your new Smarthouse.
 ## Installation
 TODO: RON
 ## Registration
-TODO: @ylevv
+
+To register:
+- Open the Smart-House in User Mode and click the User Information tab.
+- Fill in your name, ID, phone number and home address at the "User Information" section.
+    - If you filled a field correctly, a green check mark will appear next to it.
+    - Otherwise, a red cross mark will appear next to it and an error message will appear under it.
+- Click "Save".
+    - If everything was done correctly, you will receive a success message.
+    - Otherwise, you will receive an error message, specifying what went wrong.
+
+After you registered, you can update your phone number and home address by modifying the relevant fields and clicking "Save" again.
+- If everything was filled correctly, you will receive a success message.
+- Otherwise, you will receive an error message, specifying what went wrong. 
+
 ## Alerts
-TODO: @ylevv
+
+After registration, you can add people to your emergency contacts list. People on this list will be notified in case something worrying is happening. You can see your current emergency contacts in the table at the "Emergency Contacts" section.
+To add an emergency contact:
+- Fill his / hers name, ID, phone number and e-mail address in the empty fields under the table at the "Emergency Contacts" section.
+    - If you filled a field correctly, it will have a green border around it.
+    - Otherwise, it will have a red border around it.
+- Choose his / hers emergency level.
+- Click "Save".
+    - If everything was done correctly, you will receive a success message.
+    - Otherwise, you will receive an error message, specifying what went wrong. 
+The emergency level defines the cases in which this contact will be notified. These are all the emergency levels:
+1. *Notify Client*: Send a notification to the client, and notify him there is an abnormality. 
+2. *Email Emergency Contact*: Send an email to the emergency contact. 
+3. *SMS Emergency Contact*: Send a SMS to the emergency contact. 
+4. *Call Emergency Contact*: Call the emergency contact. 
+5. *Contact Police*: Notify the emergency contact in any case requiring contacting the police.
+6. *Contact Hospital*: Notify the emergency contact in any case requiring contacting the hospital.
+7. *Contact Fire Fighters*: Notify the emergency contact in any case requiring contacting the fire fighters.
+
+**Note!** In the current version of the Smart-House, you cannot delete an emergency contact or update his / hers details after you added him / her (this is a known missing functionality). 
+
 ## House Mapping
 TODO: @roy-shchory
 
