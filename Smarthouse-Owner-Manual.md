@@ -5,14 +5,15 @@ Hello Smartcity member!
 This is your user manual. Here you will learn how to manage your new Smarthouse.
 
 ### Table of Contents
-- [**Installing the Smarthouse system**](#installing-the-smarthouse-system)
-- [**Installing 3<sup>rd</sup> party applications on the Smarthouse**](#installing-applications)
-- [**Connecting to sensors**](#connecting-sensors)
-- [**Widgets dashboard**](#widgets-dashboard)
-- [**House mapping**](#house-mapping)
-- [**User information management**](#user-information-management)
-- [**The notifications center**](#the-notifications-center)
-- [**Exception handling**](#exception-handling)
+- [Installing the Smarthouse system](#installing-the-smarthouse-system)
+- [Installing 3<sup>rd</sup> party applications on the Smarthouse](#installing-3-sup-rd--sup--party-applications-on-the-smarthouse)
+- [Connecting to sensors](#connecting-to-sensors)
+- [Widgets Dashboard](#widgets-dashboard)
+    + [Adding Widgets:](#adding-widgets-)
+- [House Mapping](#house-mapping)
+- [User Information Management](#user-information-management)
+- [The Notifications Center](#the-notifications-center)
+- [Exception Handling](#exception-handling)
 ---
 ## Installing the Smarthouse system
 In order to install the Smarthouse system on your machine, just download [System-1.01-jar-with-dependencies.jar](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and run it with `java -jar System-1.01-jar-with-dependencies.jar`
