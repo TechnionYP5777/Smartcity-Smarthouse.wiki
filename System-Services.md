@@ -11,6 +11,9 @@ The system offers the following services:
 - [**`EMAIL_SERVICE`**](#email_service)
 - [**`PHONE_SERVICE`**](#phone_service)
 - [**`SMS_SERVICE`**](#sms_service)
+
+(click the link to jump to the section describing the service you want to read about)
+
 ---
 ### `SENSORS_SERVICE`
 #### `SensorsService`
