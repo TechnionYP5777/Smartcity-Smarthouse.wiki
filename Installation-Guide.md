@@ -1,14 +1,14 @@
 ## Install the Smarthouse with pre-installed applications
 In order to view a nice **demo** of the Smarthouse system, download `ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar` (from our [latest release][RELEASE]) and run it with `java -jar ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`.
 
-2 applications should open: the [Smarthouse system](System-Overview) (with some pre-installed demo applications) and the [Sensors Simulator](Sensors-Simulator-GUI) (with some pre-defined sensors).
+2 applications should open: the [**Smarthouse system**][SYS_OVERVIEW] (with some pre-installed demo applications) and the [**Sensors Simulator**][SIM] (with some pre-defined sensors).
 
 ![full_sys](https://user-images.githubusercontent.com/15971916/27771599-854d8726-5f5a-11e7-85d3-273836a26aed.gif)
 
 ## Install a clean version of the Smarthouse
 Originally the Smarthouse system comes without any pre-installed applications.
 
-In order to experience the Smarthouse as a **Smarthouse-owner**, download the clean version, `System-1.01-jar-with-dependencies.jar` (from our [latest release](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/latest)), and run it with `java -jar System-1.01-jar-with-dependencies.jar`.
+In order to experience the Smarthouse as a **Smarthouse-owner**, download the clean version, `System-1.01-jar-with-dependencies.jar` (from our [latest release][RELEASE]), and run it with `java -jar System-1.01-jar-with-dependencies.jar`.
 
 - Install some applications on the clean Smarthouse
 
@@ -20,10 +20,10 @@ In order to experience the Smarthouse as a **Smarthouse-owner**, download the cl
   Stove-1.01.jar
   Vitals-1.01.jar
   ```
-  Now you can just Drap&Drop them into the installation area in the Smarthouse. See an example in the [3<sup>rd</sup> Party Application Developer Manual](Smarthouse-Owner-Manual#installing-3rd-party-applications-on-the-smarthouse).
+  Now you can just Drap&Drop them into the installation area in the Smarthouse. See an example in the [Smarthouse Owner Manual][USER_MAN].
 - Simulate your own sensors
 
-  With the [Sensors Simulator](Sensors-Simulator-GUI) you can simulate your own sensors in order to test the Smarthouse's response to them.
+  With the [**Sensors Simulator**][SIM] you can simulate your own sensors in order to test the Smarthouse's response to them.
 
   Download `SensorsSimulator-1.01-jar-with-dependencies.jar` (from our [latest release][RELEASE]) and run it with `java -jar SensorsSimulator-1.01-jar-with-dependencies.jar`.
   
@@ -40,11 +40,16 @@ Vitals-1.01-jar-with-dependencies.jar
 ```
 The zip contains runnable applications created by 3<sup>rd</sup> party developers.
 
-If you are interested in learning how to create your own applications, read about it in the [3<sup>rd</sup> Party Application Developer Manual](3rd-Party-Application-Developers-Manual).
+If you are interested in learning how to create your own applications, read about it in the [3<sup>rd</sup> Party Application Developer Manual][MAN].
 
 ## Download the API
 In order to experience the Smarthouse as a **3<sup>rd</sup> party developer** you can also download our API and develop your own application.
 
-Read about the API's installation in the [3<sup>rd</sup> Party Application Developer Manual](3rd-Party-Application-Developers-Manual#installing-the-api)
+Read about the API's installation in the [3<sup>rd</sup> Party Application Developer Manual][MAN_API]
 
 [RELEASE]: https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/latest
+[SYS_OVERVIEW]: System-Overview
+[SIM]: Sensors-Simulator-GUI
+[USER_MAN]: Smarthouse-Owner-Manual#installing-3rd-party-applications-on-the-smarthouse
+[MAN]: 3rd-Party-Application-Developers-Manual
+[MAN_API]: 3rd-Party-Application-Developers-Manual#installing-the-api
