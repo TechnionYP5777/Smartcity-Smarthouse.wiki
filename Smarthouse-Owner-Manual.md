@@ -5,17 +5,17 @@ Hello Smartcity member!
 This is your user manual. Here you will learn how to manage your new Smarthouse.
 
 ### Table of Contents
-- [Installation](#installation)
-- [House Mapping](#house-mapping)
-- [Widgets Dashboard](#widgets-dashboard)
-- [Connecting sensors](#connecting-sensors)
-- [Installing applications](#installing-applications)
-- [User Information Management](user-information-management)
-- [The Notifications Center](#the-notifications-center)
-- [Failure Detector](#failure-detector)
+- [**Installing the Smarthouse system**](#installation)
+- [**Installing 3<sup>rd</sup> party applications on the Smarthouse**](#installing-applications)
+- [**Connecting to sensors**](#connecting-sensors)
+- [**Widgets dashboard**](#widgets-dashboard)
+- [**House mapping**](#house-mapping)
+- [**User information management**](user-information-management)
+- [**The notifications center**](#the-notifications-center)
+- [**Exception handling**](#exception-handling)
 ---
-## Installation
-Very easy, just download [System-1.01-jar-with-dependencies.jar](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and run it with `java -jar System-1.01-jar-with-dependencies.jar`
+## Installing the Smarthouse system
+In order to install the Smarthouse system on your machine, just download [System-1.01-jar-with-dependencies.jar](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and run it with `java -jar System-1.01-jar-with-dependencies.jar`
 
 ## House Mapping
 You can create a mapping of your home - create the rooms in your house and place the sensor in there respected room    
@@ -52,8 +52,10 @@ Just drag and drop the application into the house:
 <!--<img src="https://user-images.githubusercontent.com/15971916/27714327-da6563ba-5d38-11e7-86e8-f4c04d59b7b7.gif" width="50%" height="50%">-->
 
 ## User Information Management
+<img src="https://user-images.githubusercontent.com/15971916/27772364-2bf56504-5f69-11e7-9742-bf16f1f906c4.png" align="left">
+
 You can add your user information and setup a contact list that can be notified if an emergency occurs.
-Read more about this [here](User-Information-Management)
+Read more about this [here](User-Information-Management).
 
 ## The Notifications Center
 System notifications will popup in the top-right corner of your screen:
@@ -62,7 +64,7 @@ System notifications will popup in the top-right corner of your screen:
 <img src="https://user-images.githubusercontent.com/15971916/27714929-a95ed220-5d3c-11e7-9914-283683b55c02.gif">
 </p>
 
-## Failure Detector
+## Exception Handling
 <img src="https://user-images.githubusercontent.com/15971916/27758812-d91d49d4-5e26-11e7-9a27-1a8c208a4915.png" align="left">
 
 In case of a failure, **don't panic!**
