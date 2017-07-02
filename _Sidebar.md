@@ -24,7 +24,7 @@
 
 - [3<sup>rd</sup> Party Sensor Developers Manual](3rd-Party-Sensor-Developers-Manual)
 
-**Continuous development**
+**Continuous Development**
 
 - [Known Bugs](Known-Bugs)
 
