@@ -22,7 +22,8 @@ If you had difficulties with the process, you can watch [this](https://www.youtu
 ## Using the API
 A standard Smarthouse application developement is comprised of 4 main components:  
 ### Inheriting from `class SmarthouseApplication`
-Your application must have a class inheriting from `class SmarthouseApplication` in order to allow the Smarthouse to load it. [Read here](The-SmarthouseApplication-API) to learn which methods are available in the class and how are you expected to implement any abstract methods there.
+Your application must have a class inheriting from `class SmarthouseApplication` in order to allow the Smarthouse to load it. <br>
+[Read here](The-SmarthouseApplication-API) to learn which methods are available in the class and how are you expected to implement any abstract methods there.
 ### Communicating with Services
 Services provide various functionalities - alerts sending, sensor managing (receiving information, sending instructions) and more. [Read here](System-Services) to learn about the services available at the moment along with usage examples.  
 ### Designing the GUI with `class AppBuilder`
