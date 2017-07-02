@@ -1,9 +1,3 @@
-
-- [Install the Smarthouse with pre-installed applications](#install-the-smarthouse-with-pre-installed-applications)
-- [Install a clean version of the Smarthouse](#install-a-clean-version-of-the-smarthouse)
-- [Download and run example applications in developer mode](#download-and-run-example-applications-in-developer-mode)
-- [Download the API](#download-the-api)
-
 ## Install the Smarthouse with pre-installed applications
 In order to view a nice **demo** of the Smarthouse system, download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-ALL_APPS/ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar) and run it with `java -jar ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`.
 
