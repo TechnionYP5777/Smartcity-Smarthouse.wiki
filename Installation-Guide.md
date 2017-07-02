@@ -7,7 +7,8 @@ Download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://gi
 
 ## Install a clean version of the Smarthouse
 Originally the Smarthouse system comes without any pre-installed applications.
-Download the clean version from [`System-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar) and run it with `java -jar System-1.01-jar-with-dependencies.jar`.
+
+In order to experience the Smarthouse as an owner, download the clean version from [`System-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar) and run it with `java -jar System-1.01-jar-with-dependencies.jar`.
 
 - Install some applications on the clean Smarthouse
   Download [`Installable.Apps.zip`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/Installable.Apps.zip) and unzip it:
