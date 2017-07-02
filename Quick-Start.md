@@ -18,7 +18,9 @@ Sos-1.01-jar-with-dependencies.jar
 Stove-1.01-jar-with-dependencies.jar
 Vitals-1.01-jar-with-dependencies.jar
 ```
-The zip contains runnable applications created by 3<sup>rd</sup> party developers. For the developer's convenience, they run in _developer mode_ They run in developer mode. To learn how to create your own applications, go to [here](TODO).
+The zip contains runnable applications created by 3<sup>rd</sup> party developers. For the developer's convenience, they run in _**developer mode**_ They run in developer mode. 
+
+If you are interested in learning how to create your own applications, go to [here](TODO).
 
 ### Download the API
 You can also download our API and develop your own application as a 3<sup>rd</sup> party developer.
