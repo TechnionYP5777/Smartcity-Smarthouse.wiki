@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/15971916/27718552-4a7b3bb8-5d55-11e7-8304-85d95feff6ab.png" align="right">
 
-The **SmarthouseApplication** API is your interface to communicate with the Smarthouse system.
+The **SmarthouseApplication** API is your interface to communicate with the Smarthouse system - It makes your app loadable from the system, and defines what will happen as it's loaded on.
 
 When creating your application, you must have one class that extends `SmarthouseApplication`:
 ```java
