@@ -23,7 +23,7 @@ In order to experience the Smarthouse as a **Smarthouse-owner**, download the cl
   Now you can just Drap&Drop them into the installation area in the Smarthouse. See an example [here](Smarthouse-Owner-Manual#installing-3rd-party-applications-on-the-smarthouse).
 - Simulate your own sensors
 
-  With the [Sensors Simulator](Sensors-Simulator) you can simulate your own sensors in order to test the Smarthouse's response to them.
+  With the [Sensors Simulator](Sensors-Simulator-GUI) you can simulate your own sensors in order to test the Smarthouse's response to them.
 
   Download it from [`SensorsSimulator-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/SensorsSimulator-1.01-jar-with-dependencies.jar) and run it with `java -jar SensorsSimulator-1.01-jar-with-dependencies.jar`.
   
