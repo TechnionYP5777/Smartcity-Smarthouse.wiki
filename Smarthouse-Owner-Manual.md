@@ -55,6 +55,8 @@ You can create a mapping of your home.<br/>Create the rooms in your house and pl
 ![housemapping](https://user-images.githubusercontent.com/23057062/27766340-842ab20e-5ed5-11e7-9832-af8e5b595414.gif)
 
 ## User Information Management
+<img src="https://user-images.githubusercontent.com/15971916/27773625-7c0cedc4-5f86-11e7-944e-e4aec60268c1.png" align="left">
+
 You can add your user information and setup a contact list that can be notified if an emergency occurs.
 Read more about this [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/User-Information-Management).
 
