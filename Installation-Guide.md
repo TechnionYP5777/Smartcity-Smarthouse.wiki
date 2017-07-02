@@ -22,7 +22,7 @@ Download the clean version from [`System-1.01-jar-with-dependencies.jar`](https:
 - Simulate your own sensors
   With the [Sensors Simulator](Sensors-Simulator) you can simulate your own sensors in order to test the Smarthouse's response to them.
   
-### Run example applications in developer mode
+## Download and run example applications in developer mode
 Download [Runnable.Apps.zip](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-SNAPSHOT/Runnable.Apps.zip) and unzip it:
 ```
 ACU-1.01-jar-with-dependencies.jar
