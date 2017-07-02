@@ -18,7 +18,8 @@ public abstract class SmarthouseApplication {
 }
 ```
 
-## The abstract functions
+# Important Methods
+## Abstract Methods
 ### onLoad
 This function will run once, when the application loads.
 
@@ -35,8 +36,8 @@ For example:
     return "SOS Application";
 }
 ```
-
-## The `launch` Function - Your Way to Test Your Application
+## Given API methods
+### launch
 In order to test your application, we have provided you with a simple way to run the Smarthouse in developer mode.
 
 Using the `launch` function, you can start the Smarthouse system and the Sensor's Simulator simultaneously. Just make sure your `main` function looks like this:
@@ -46,9 +47,9 @@ public static void main(String[] args) throws Exception {
 }
 ```
 
-To learn more about how to use the `launch` function to test your application, go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Testing-the-Application).
+To learn more about how to use the `launch` function to test your application, go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/3rd-Party-Application-Developers-Manual#testing-your-application).
 
-## Get the AppBuilder
+### getAppBuilder
 With this object you can design the application's GUI.
 <br/>
 Essentially this is a fun wrapper to <abbr title="a software platform for creating and delivering desktop applications">JavaFX</abbr> that gives a unified look to all of the applications in the system.
@@ -56,12 +57,12 @@ But if you really want, you can still use <abbr title="a software platform for c
 
 For more information go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/AppBuilder's-GUI-API).
 
-## Get a system service
+### getService
 With the `getService` function you can ask the system for various services that will allow you to connect to sensors, send alerts, and more.
 
 For more information go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/System-Services).
 
-## Save and load application's data
+### Save and load application's data
 If you want to store data on the house's storage, you can use the following functions:
 - `void saveApplicationData(final Object data, final String... path)`
 
