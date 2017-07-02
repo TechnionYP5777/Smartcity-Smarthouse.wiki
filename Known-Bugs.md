@@ -29,11 +29,15 @@ Suspected Cause: The send rate of the simulated sensors might be too high for so
 Severity: medium <br>
 Status: **found a work-around** - please adjust go to `Entry.java` file in that module, and adjust the constant in the `setGeneralStreamingInteval` method:<br>
 
-```java
-(25) SensorsSimulator simulator = new SensorsSimulator()
-                                  .setGeneralStreamingInteval(TimeUnit.SECONDS.toMillis(5));
-```
+   ```java
+   (25) SensorsSimulator simulator = new SensorsSimulator()
+                                     .setGeneralStreamingInteval(TimeUnit.SECONDS.toMillis(5));
+   ```
 
-3. <u>House mapping update room dosent work properly</u> <br>
+4. <u>House mapping update room dosent work properly</u> <br>
 feature broken on current release - dosen't update propearly <br>
 Status:fixed on master. <br>
+
+5. <u>New widgets on dashboard won't warp</u> <br>
+New widgets go off screen to the right instead of warping to a new line<br>
+Status:not fixed yet. <br>
