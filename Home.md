@@ -10,8 +10,7 @@
 
 Welcome to the Smarthouse Wiki!
 
-This wiki contains documentation and useful guides on Smarthouse usage as a Smarthouse-owner, and Smarthouse development as a developer.<br>
-We've worked hard to organize everything in a reasonable format, but like everyone we're prune to human error. Please let us know if you find anything to be lacking or unclear :)
+This wiki contains documentation and useful guides on Smarthouse usage as a Smarthouse-owner, and Smarthouse development as a developer.
 
 Below is a short summery of our wiki categories, in an easily navigable structure:
 
