@@ -14,10 +14,6 @@ This wiki contains documentation and useful guides on Smarthouse usage as a Smar
 
 Below is a short summery of our wiki categories, in an easily navigable structure:
 
-### Overview
-- [**System Overview**](system-overview)<br/>
-  This category contains information about the components of our system, how they communicate and connect and what they offer.<br/>Read here if you're interested in how (in the lower level) information is transferred in the system from sensors to the requesting applications. 
-
 ### Quick Start
 - [**Installation Guide**](Installation-Guide)
 
@@ -42,6 +38,10 @@ Read here to learn how to install and use the application API, and how to create
 - [**3<sup>rd</sup> Party Sensor Developers Manual**](3rd-Party-Sensor-Developers-Manual)<br/>
   **Designing a real sensor that will interact with a smarthouse? read here about the minimal requirements.**<br/>
 Read here to learn on the manner of communication expected between a sensor and the system, and the protocol of messages defined between the sides.
+
+### Overview
+- [**System Overview**](system-overview)<br/>
+  This category contains information about the components of our system, how they communicate and connect and what they offer.<br/>Read here if you're interested in how (in the lower level) information is transferred in the system from sensors to the requesting applications.
 
 ### Continuous Development
 This section contains entries relating to fact that the project is not "finished" and is currently being developed. 
