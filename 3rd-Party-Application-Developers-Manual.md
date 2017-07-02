@@ -4,70 +4,37 @@ Welcome developer!
 <br/>
 From here you can navigate to the relevant sections in the wiki that will explain to you how to build your own application.
 
-## Installing the API
-Before getting started, you need to install the API...
+## The Developer API
+The API allows you to:
+- Easily create GUI for the application, that can be loaded directly into the house
+- Communicate with a sensor connected to the system:
+   - Receive the information the sensor observed in the environment <br>
+      (e.g. be notified by a stove sensor on the current temperature of the stove)
+   - Instruct the sensor  <br>
+      (e.g. tell the stove sensor to turn the stove off)
 
-Download [System-1.01-jar-with-dependencies.jar](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and add it as a dependency to your java project.
+Instruction on how to install the API and add it to your project are available [here](Installing-the-API)
 
-Now you can create a class that extends `il.ac.technion.cs.smarthouse.developers_api.SmarthouseApplication`.
+### Using the API
+A standard Smarthouse application developement is comprised of 4 main components:  
+#### Inheriting from `class SmarthouseApplication`
+Your application must have a class inheriting from `class SmarthouseApplication` in order to allow the Smarthouse to load it. [Read here](The-SmarthouseApplication-API) to learn which methods are available in the class and how are you expected to implement any abstract methods there.
+#### Communicating with Services
+Services provide various functionalities - alerts sending, sensor managing (receiving information, sending instructions) and more. [Read here](System-Services) to learn about the services available at the moment along with usage examples.  
+#### Designing the GUI with the `class AppBuilder`
+You can easily generate GUI with through our javafx abstraction class, `AppBuilder`. [Read here](AppBuilder's-GUI-API) to learn how to add various GUI elements to your application and update the contents of those elements.
+#### Testing your application
+You can set up the system and use real sensors to verify the correctness of you application, but it might be time consuming and hard to control. Moreover, if you're an independent application developer you might even not have a physical sensor available.
 
-For example, create the following class and run it:
-```java
-import il.ac.technion.cs.smarthouse.developers_api.SmarthouseApplication;
+Because of those reasons, we've created API allowing you to simulate sensors.
+simulated sensors can be:
+- Configured to send messages identical to those the real sensors will send
+- Run from a separate computer (in the same sub-net as the running Smarthouse instance) 
 
-public class TestApp extends SmarthouseApplication {
-    public static void main(String[] args) throws Exception {
-        launch(null, false);
-    }
+[Read here](Sensors-Simulator) to learn how to configure a sensors simulator - adding sensors, controling sent message, emulating instructions processing
+[Read here](Sensors-Simulator-GUI) about the the simulator GUI and it's various functionalities
+[Read here](Testing-the-Application) to learn how to run your application in developer mode with a simulator you defined.
 
-    @Override
-    public String getApplicationName() { return "TEST"; }
+## Deploying Your Application
+In order to run your application on a smarthouse, you must produce a `.jar` file that contains a class that extends the `class SmarthouseApplication`.
 
-    @Override
-    public void onLoad() throws Exception {}
-}
-
-```
-
-The Smarthouse should now start in developer mode:
-
-<div align="center">
-<img title="The Smarthouse Developer Mode" src="https://user-images.githubusercontent.com/15971916/27765810-0e2ccf66-5ec5-11e7-990f-298e72b1408c.PNG">
-</div>
-
-If you don't know how to add a dependency to a Jar file in eclipse, watch [this](https://www.youtube.com/watch?v=oM-kii63bg8)
-
-## Using the API
-Our API will allow you to design and control your application. It provides 2 interfaces: one with the Smarthouse system, and another with the application's user.
-
-In the following sections you will learn how to use our API in order to build your own application.
-
-- [The SmarthouseApplication API](The-SmarthouseApplication-API)
-- [System Services](System-Services)
-- [Building the Application's GUI with the AppBuilder](AppBuilder's-GUI-API)
-- [Testing Your Application](Testing-the-Application)
-
-## The Sensor's Simulator
-We develop't a simulating tool for you to test your applications integration with the system from the comfort of your own workstation!
-There is no need to run an actual sensor for testing. with our Developer Sensor Simulator you can create and configure sensors and have them stream messages with fields and ranges you configure and manipulate. 
-### Simulating Through Code
-TODO: Elia
-### Simulating Through GUI
-through the GUI you can create new sensors, clone sensors and give them a new alias and connect them to the system while generating traffic to simulate the actual function of the sensor.
-#### Adding a new sensor
-you click the add a new sensor button and config the fields:
-
-![addsensor](https://user-images.githubusercontent.com/23057062/27766382-8b60479a-5ed6-11e7-8111-abf5b2c5fbad.gif)
-
-you can create a new clone of a sensor by clicking the clone button
-
-![clonesensor](https://user-images.githubusercontent.com/23057062/27766353-dafb622c-5ed5-11e7-8bcc-6a7cd06b295c.gif)
-
-and start streaming messages by clicking the message button
-
-![startstream](https://user-images.githubusercontent.com/23057062/27766361-16693208-5ed6-11e7-952e-b53111818d8f.gif)
-
-and deleting sensors by clicking the re x button (no gif here its pretty straight froward) 
-## The delivered product
-The developers must deliver a `.jar` file of the application.
-The `.jar` must contain one class that extends `SmarthouseApplication`.
