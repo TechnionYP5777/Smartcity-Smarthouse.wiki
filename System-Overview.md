@@ -5,6 +5,9 @@ The <b>Smarthouse</b><sup>TM</sup> is an automatic home management system. It co
 In order to efficiently communicate the information between those components, We've implemented an <b>OS-like system</b> that runs a local sensors-server, contains an event driven file-system and an access control mechanism.
 </div>
 
+### Our Customers
+We aim our project 
+
 ### The System's Components
 - [**The System Core**](The-System-Core)
 - [**The File System**](The-Smathouse's-File-System)
