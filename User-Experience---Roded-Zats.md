@@ -1,4 +1,11 @@
 1. I downloaded the jar as described in the user manual and ran it.
 ![Imgur](http://i.imgur.com/M2Paafb.png)
-2. Home page was opened and I clicked on the User Information tab and filled my details.
+2. Home page was opened and I clicked on the User Information tab and filled my details. Also added emergency contact.
 ![Imgur](http://i.imgur.com/NisF56W.png)
+![Imgur](http://i.imgur.com/1nXOisa.png)
+![Imgur](http://i.imgur.com/4Cyhyj7.png)
+3. Opened 'House mapping' tab and added new rooms. However there were no available sensors as described in the wiki so I opened a new issue and got a response from the team. I needed to download a new jar in order to have sensors.
+![Imgur](http://i.imgur.com/p2W6M9g.png)
+4. Opened Dashboard and tried to add new widget but got null pointer exception. I saw that other testers opened relevant issues about this bug so I read the answers from the team.
+![Imgur](http://i.imgur.com/be7xcfY.png)
+![Imgur](http://i.imgur.com/PA7fEHW.png)
