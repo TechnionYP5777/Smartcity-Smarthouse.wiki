@@ -34,10 +34,13 @@ Simulated sensors can:
 
 #### The Sensors Simulator
 You can learn about configuring and running the simulator in the following pages: 
-* [Sensors Simulator](Sensors-Simulator) - configuring sensors through code
-* [Sensors Simulator GUI](Sensors-Simulator-GUI) - general manual on what the GUI offers, and how to use it to configure sensors on-the-fly
-* [Simulator in dev mode](Testing-the-Application) - instructions on how to run your application in developer mode with a simulator you defined
+* [Sensors Simulator](Sensors-Simulator) - configuring sensors through code.
+* [Sensors Simulator GUI](Sensors-Simulator-GUI) - general manual on what the GUI offers, and how to use it to configure sensors on-the-fly.
+* [Simulator in dev mode](Testing-the-Application) - instructions on how to run your application in developer mode with a simulator you defined.
 
 ## Deploying Your Application
-In order to run your application on a smarthouse, you must produce a `.jar` file that contains a class that extends the `class SmarthouseApplication`.
-
+In order to run your application on a smarthouse, you must produce a `.jar` file that contains a class that extends the `class SmarthouseApplication`.<br>
+Such jar file can be added to our AppStore<sup>[1]</sup> and be available to any Smarthouse owner.
+<br>
+<br>
+<sub>[1] Not being developed at the moment, but part of the wider design for the Smarthouse<sub>
