@@ -74,6 +74,6 @@ Just send us the error report:
 <br/><br/><br/>
 ![fd](https://user-images.githubusercontent.com/15971916/27716009-d8dc8c70-5d43-11e7-9aeb-85c0ef676489.gif)
 
-Note that sometimes you could try to recover from the error. If recovery is not possible, we will close all windows:
+Note that sometimes you could **try to recover** from the error. If recovery is not possible, we will close all windows:
 
 ![fd_badcase](https://user-images.githubusercontent.com/15971916/27716395-b7f4a4ae-5d46-11e7-936e-567d409d416f.gif)
