@@ -21,19 +21,22 @@ A standard Smarthouse application developement is comprised of 4 main components
 Your application must have a class inheriting from `class SmarthouseApplication` in order to allow the Smarthouse to load it. [Read here](The-SmarthouseApplication-API) to learn which methods are available in the class and how are you expected to implement any abstract methods there.
 ### Communicating with Services
 Services provide various functionalities - alerts sending, sensor managing (receiving information, sending instructions) and more. [Read here](System-Services) to learn about the services available at the moment along with usage examples.  
-### Designing the GUI with the `class AppBuilder`
+### Designing the GUI with `class AppBuilder`
 You can easily generate GUI with through our javafx abstraction class, `AppBuilder`. [Read here](AppBuilder's-GUI-API) to learn how to add various GUI elements to your application and update the contents of those elements.
 ### Testing your application
 You can set up the system and use real sensors to verify the correctness of you application, but it might be time consuming and hard to control. Moreover, if you're an independent application developer you might even not have a physical sensor available.
 
-Because of those reasons, we've created API allowing you to simulate sensors.
-simulated sensors can be:
-- Configured to send messages identical to those the real sensors will send
+Because of those reasons, we've created the `Sensors Simulator` - an API abstracting sensors simulation.<br>
+Simulated sensors can:
+- Be configured to send messages identical to those the real sensors will send
+- Execute intricate scenarios (e.g. temperature sensors reporting temperature changes compatible with a specific country)
 - Run from a separate computer (in the same sub-net as the running Smarthouse instance) 
 
-[Read here](Sensors-Simulator) to learn how to configure a sensors simulator - adding sensors, controling sent message, emulating instructions processing. <br>
-[Read here](Sensors-Simulator-GUI) about the the simulator GUI and it's various functionalities. <br>
-[Read here](Testing-the-Application) to learn how to run your application in developer mode with a simulator you defined. <br>
+#### The Sensors Simulator
+You can learn about configuring and running the simulator in the following pages: 
+* [Sensors Simulator](Sensors-Simulator) - configuring sensors through code
+* [Sensors Simulator GUI](Sensors-Simulator-GUI) - general manual on what the GUI offers, and how to use it to configure sensors on-the-fly
+* [Simulator in dev mode](Testing-the-Application) - instructions on how to run your application in developer mode with a simulator you defined
 
 ## Deploying Your Application
 In order to run your application on a smarthouse, you must produce a `.jar` file that contains a class that extends the `class SmarthouseApplication`.
