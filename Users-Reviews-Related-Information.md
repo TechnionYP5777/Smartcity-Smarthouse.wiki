@@ -9,3 +9,7 @@ labels: "Bug" or "Tech support needed" <br>
 Description: <br>
 - what we're the steps that led to the problem
 - what we're the steps you took to solve the problem yourself (if any)
+
+### Good starting point
+You can take part in the project as a user (home owner) or as a developer. 
+If you're a user and intrested in seeing a house demo, please download the source code and run the `Entry.java` in the `ApplicationsIncludedHouse` moudle
