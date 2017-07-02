@@ -13,6 +13,8 @@ The `AppBuilder` allows you to set and modify 4 regions:
 - [Widgets Region](#widgets-region)<br/>A region that presents widgets that you can define. The user can add your widgets to his Dashboard.
 - [Custom Region](#custom-region)<br/>A custom region in which you can add your own <abbr title="a software platform for creating and delivering desktop applications">JavaFX</abbr> `Node`. It allows you to load your own <abbr title="an XML-based user interface markup language created by Oracle Corporation for defining the user interface of a JavaFX application">FXML</abbr>.
 
+(click a link to jump to the section describing the region you want to read about)
+
 Any region that you leave empty, will not be previewed to the user.
 
 Here is a look on the functionality the `AppBuilder` gives you:
