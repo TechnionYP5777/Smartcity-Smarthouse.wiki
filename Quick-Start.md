@@ -8,7 +8,7 @@ Download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://gi
 
 ### Run a clean version of the Smarthouse
 - [Install some applications on it](Smarthouse-Owner-Manual#installing-3rd-party-applications-on-the-smarthouse)
-- [Simulate your own sensors](Sensors-Simulator)
+- Simulate your own sensors with the [Sensors Simulator](Sensors-Simulator)
 ### Run example applications in developer mode
 Download [Runnable.Apps.zip](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-SNAPSHOT/Runnable.Apps.zip):
 ```
