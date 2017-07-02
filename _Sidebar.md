@@ -16,7 +16,7 @@
 
 **Smarthouse Development**
 
-- [System Overview](Quick-Start#system-overview)
+- [System Overview](system-overview)
 
 - [System Developers Manual](System-Developers-Manual)
 
