@@ -9,13 +9,8 @@
 -->
 
 Welcome to the Smarthouse Wiki!
-<br>
 
-The Smarthouse is an automatic home management system. It communicates between physical senors in the house to applications configuring and controlling those sensors, allowing the owner to increase the automation of his day-to-day life. <br>
-In order to efficiently communicate the information between those components, We've implemented an **OS-like system** that runs a local sensors-server, contains an event driven file-system and an access control mechanism.
-<br>
-
-This wiki contains documentation and useful guides on Smarthouse usage as a home-owner, and Smarthouse development as a developer.<br>
+This wiki contains documentation and useful guides on Smarthouse usage as a Smarthouse-owner, and Smarthouse development as a developer.<br>
 We've worked hard to organize everything in a reasonable format, but like everyone we're prune to human error. Please let us know if you find anything to be lacking or unclear :)
 
 <br>
