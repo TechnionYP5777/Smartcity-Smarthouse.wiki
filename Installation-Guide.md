@@ -1,4 +1,4 @@
-## Install the Smarthouse with example application
+## Install the Smarthouse with pre-installed applications
 Download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-ALL_APPS/ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar) and run it with `java -jar ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`.
 
 2 applications should open: the [Smarthouse system](System-Overview) (with some pre-installed demo applications) and the [Sensors Simulator](Sensors-Simulator) (with some pre-defined sensors).
