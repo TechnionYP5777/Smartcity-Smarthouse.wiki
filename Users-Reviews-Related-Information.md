@@ -13,3 +13,12 @@ Description: <br>
 ### Good starting point
 You can take part in the project as a user (home owner) or as a developer. 
 If you're a user and intrested in seeing a house demo, please download the source code and run the `Entry.java` in the `ApplicationsIncludedHouse` moudle
+
+
+<br>
+<br>
+### User Reviews we received:
+- [Experience in installation of Netanel Felcher](Experience-in-installation-of-Netanel-Felcher)
+- [Experience of Project of David Cohen](Experience-of-Project---David-Cohen)
+- [User Experience of Roded Zats](User-Experience---Roded-Zats)
+- [Project Review of koby Ben Shimol](Project-Review,--kobybs)
