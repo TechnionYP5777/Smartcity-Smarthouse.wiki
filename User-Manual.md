@@ -87,6 +87,7 @@ The emergency level defines the cases in which this contact will be notified. Th
 
 ## House Mapping
 You can create a mapping of your home - create the rooms in your house and place the sensor in there respected room    
+![housemapping](https://user-images.githubusercontent.com/23057062/27766340-842ab20e-5ed5-11e7-9832-af8e5b595414.gif)
 
 ## Widgets Dashboard
 <img src="https://user-images.githubusercontent.com/15971916/27762405-25de4f4a-5e7a-11e7-9448-2dd989a2f1aa.png" align="left">
