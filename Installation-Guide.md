@@ -20,7 +20,7 @@ In order to experience the Smarthouse as a **Smarthouse-owner**, download the cl
   Stove-1.01.jar
   Vitals-1.01.jar
   ```
-  Now you can just Drap&Drop them into the installation area in the Smarthouse. See an example [here](Smarthouse-Owner-Manual#installing-3rd-party-applications-on-the-smarthouse).
+  Now you can just Drap&Drop them into the installation area in the Smarthouse. See an example in the [3<sup>rd</sup> Party Application Developer Manual](Smarthouse-Owner-Manual#installing-3rd-party-applications-on-the-smarthouse).
 - Simulate your own sensors
 
   With the [Sensors Simulator](Sensors-Simulator-GUI) you can simulate your own sensors in order to test the Smarthouse's response to them.
@@ -45,4 +45,4 @@ If you are interested in learning how to create your own applications, read abou
 ## Download the API
 In order to experience the Smarthouse as a **3<sup>rd</sup> party developer** you can also download our API and develop your own application.
 
-To read about installing the API go to [here](3rd-Party-Application-Developers-Manual#installing-the-api)
+Read about the API's installation in the [3<sup>rd</sup> Party Application Developer Manual](3rd-Party-Application-Developers-Manual#installing-the-api)
