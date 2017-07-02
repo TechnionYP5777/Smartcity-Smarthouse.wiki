@@ -1,13 +1,15 @@
-## Quick Demo Installation
-### Run the Smarthouse with example application
+## Install the Smarthouse with example application
 Download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-ALL_APPS/ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar) and run it with `java -jar ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`.
 
 2 applications should open: the [Smarthouse system](System-Overview) (with some pre-installed demo applications) and the [Sensors Simulator](Sensors-Simulator) (with some pre-defined sensors).
 
 ![full_sys](https://user-images.githubusercontent.com/15971916/27771599-854d8726-5f5a-11e7-85d3-273836a26aed.gif)
 
-### Run a clean version of the Smarthouse
-- Install some applications on the Smarthouse
+## Install a clean version of the Smarthouse
+Originally the Smarthouse system comes without any pre-installed applications.
+Download the clean version from [`System-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar) and run it with `java -jar System-1.01-jar-with-dependencies.jar`.
+
+- Install some applications on the clean Smarthouse
   Download [`Installable.Apps.zip`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/Installable.Apps.zip) and unzip it:
   ```
   ACU-1.01.jar
@@ -36,6 +38,3 @@ If you are interested in learning how to create your own applications, go to [he
 ### Download the API
 In order to experience the Smarthouse as a 3<sup>rd</sup> party developer you can also download our API and develop your own application.
 To read about installing the API go to [here](Installing-the-API)
-
-## Experiencing the Smarthouse as an owner
-Read our [Smarthouse Owner Manual](Smarthouse-Owner-Manual).
