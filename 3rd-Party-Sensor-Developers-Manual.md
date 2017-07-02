@@ -1,12 +1,8 @@
-<img src="https://user-images.githubusercontent.com/15971916/27758328-fedcd0d4-5e19-11e7-8f50-f0a28ae8376f.png" align="right">
-<img src="https://user-images.githubusercontent.com/15971916/27762370-6cc98768-5e79-11e7-8c68-9a727d39f2af.png" align="right">
+<!--<img src="https://user-images.githubusercontent.com/15971916/27758328-fedcd0d4-5e19-11e7-8f50-f0a28ae8376f.png" align="right">
+<img src="https://user-images.githubusercontent.com/15971916/27762370-6cc98768-5e79-11e7-8c68-9a727d39f2af.png" align="right">-->
 <img src="https://user-images.githubusercontent.com/15971916/27762373-854587e2-5e79-11e7-92c8-7e7f4b9cfc94.png" align="right">
 
-TODO: CHOOSE AN ICON...
-
-<br/><br/><br/><br/>
-
-OLD STUFF:
+This page is for **sensor hardware developers** only!!!
 
 The system listens on port number 40,001 (TCP) for incoming connections from sensors. Once a connection has been established, a register message is sent from the sensor to the system. If the message is accepted by the system, the sensor is registered to the system and is allowed to send data. If the registration request was rejected, the sensor will keep trying to register, until it succeeds or aborted by the user.
 
