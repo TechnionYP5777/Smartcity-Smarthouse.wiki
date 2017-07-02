@@ -12,7 +12,7 @@
 
 **Smarthouse Usage for Owners**
 
-- [Home Owner Manual](Home-Owner-Manual)
+- [Smarthouse Owner Manual](Smarthouse-Owner-Manual)
 
 **Smarthouse Development**
 
