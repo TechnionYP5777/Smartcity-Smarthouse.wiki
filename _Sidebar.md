@@ -10,7 +10,7 @@
 
 **Quick Start**
 
-- [Quick Start](Quick-Start)
+- [Installation Guide](Installation-Guide)
 
 - [Users Reviews Related Information](Users-Reviews-Related-Information)
 
