@@ -66,6 +66,6 @@ For more information go to [here](https://github.com/TechnionYP5777/Smartcity-Sm
 If you want to store data on the house's storage, you can use the following functions:
 ### saveApplicationData
 Save `data` on the [Smathouse's File System](The-Smathouse's-File-System) for persistent keeping. The data will be stored on the given File System path.
-###readApplicationData
+### readApplicationData
 Read your saved data from the [File System](The-Smathouse's-File-System). The data from the given path will be returned. If no data was present on that path, `null` will be returned.
 
