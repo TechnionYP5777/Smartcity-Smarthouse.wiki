@@ -1,3 +1,3 @@
-Page not done
+Page under construction
 ---
-Read more about this [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/3rd-Party-Application-Developers-Manual)
+Read more about this in the [3rd Party Application Developers Manual](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/3rd-Party-Application-Developers-Manual)
