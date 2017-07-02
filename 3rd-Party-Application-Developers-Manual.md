@@ -13,7 +13,7 @@ The API allows you to:
    - Instruct the sensor  <br>
       (e.g. tell the stove sensor to turn the stove off)
 
-Instruction on how to install the API and add it to your project are available [here](Installing-the-API)
+Instructions on how to install the API and add it to your project are available [here](Installing-the-API)
 
 ### Using the API
 A standard Smarthouse application developement is comprised of 4 main components:  
