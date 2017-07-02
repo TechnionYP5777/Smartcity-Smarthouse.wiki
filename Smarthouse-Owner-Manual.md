@@ -60,6 +60,8 @@ You can create a mapping of your home.<br/>Create the rooms in your house and pl
 You can add your user information and setup a contact list that can be notified if an emergency occurs.
 Read more about this [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/User-Information-Management).
 
+<br/>
+
 ## The Notifications Center
 System notifications will popup in the top-right corner of your screen:
 
