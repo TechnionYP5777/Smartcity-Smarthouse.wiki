@@ -7,7 +7,7 @@
 **Smarthouse usage**
 - [Users Reviews Related Information](Users-Reviews-Related-Information)
 
-- [User Manual](User-Manual)
+- [Home Owner Manual](Home-Owner-Manual)
 
 **Smarthouse Development**
 
