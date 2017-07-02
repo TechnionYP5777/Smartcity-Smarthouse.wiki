@@ -1,8 +1,8 @@
 <img src="https://user-images.githubusercontent.com/15971916/27718552-4a7b3bb8-5d55-11e7-8304-85d95feff6ab.png" align="right">
 
-Welcome developer!
+Welcome application developer!
 <br/>
-From here you can navigate to the relevant sections in the wiki that will explain to you how to build your own application.
+This page contains a guide to writing a Smarthouse application.
 
 ## The Developer API
 The API allows you to:
@@ -13,8 +13,12 @@ The API allows you to:
    - Instruct the sensor  <br>
       (e.g. tell the stove sensor to turn the stove off)
 
-Instructions on how to install the API and add it to your project are available [here](Installing-the-API)
+### Installing the API
+1. Download [`System-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and add it as a dependency to your java project.
 
+2. You can add a jar in Eclipse by right-clicking on the Project → Build Path → Configure Build Path. Under Libraries tab, click Add Jars or Add External JARs and give the Jar.
+
+If you had difficulties with the process, you can watch [this](https://www.youtube.com/watch?v=oM-kii63bg8) video guide.
 ## Using the API
 A standard Smarthouse application developement is comprised of 4 main components:  
 ### Inheriting from `class SmarthouseApplication`
