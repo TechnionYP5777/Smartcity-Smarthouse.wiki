@@ -11,6 +11,7 @@ Originally the Smarthouse system comes without any pre-installed applications.
 In order to experience the Smarthouse as an owner, download the clean version from [`System-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar) and run it with `java -jar System-1.01-jar-with-dependencies.jar`.
 
 - Install some applications on the clean Smarthouse
+
   Download [`Installable.Apps.zip`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/Installable.Apps.zip) and unzip it:
   ```
   ACU-1.01.jar
@@ -21,10 +22,11 @@ In order to experience the Smarthouse as an owner, download the clean version fr
   ```
   Now you can just Drap&Drop them into the installation area in the Smarthouse. See an example [here](Smarthouse-Owner-Manual#installing-3rd-party-applications-on-the-smarthouse).
 - Simulate your own sensors
+
   With the [Sensors Simulator](Sensors-Simulator) you can simulate your own sensors in order to test the Smarthouse's response to them.
   
 ## Download and run example applications in developer mode
-Download [Runnable.Apps.zip](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-SNAPSHOT/Runnable.Apps.zip) and unzip it:
+Download [`Runnable.Apps.zip`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-SNAPSHOT/Runnable.Apps.zip) and unzip it:
 ```
 ACU-1.01-jar-with-dependencies.jar
 Calculator-1.01-jar-with-dependencies.jar
