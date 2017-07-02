@@ -9,7 +9,6 @@ This is your user manual. Here you will learn how to manage your new Smarthouse.
 - [Installing 3<sup>rd</sup> party applications on the Smarthouse](#installing-3-sup-rd--sup--party-applications-on-the-smarthouse)
 - [Connecting to sensors](#connecting-to-sensors)
 - [Widgets Dashboard](#widgets-dashboard)
-    + [Adding Widgets:](#adding-widgets-)
 - [House Mapping](#house-mapping)
 - [User Information Management](#user-information-management)
 - [The Notifications Center](#the-notifications-center)
