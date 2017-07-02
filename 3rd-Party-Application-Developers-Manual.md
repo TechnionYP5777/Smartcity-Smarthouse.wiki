@@ -31,9 +31,9 @@ simulated sensors can be:
 - Configured to send messages identical to those the real sensors will send
 - Run from a separate computer (in the same sub-net as the running Smarthouse instance) 
 
-[Read here](Sensors-Simulator) to learn how to configure a sensors simulator - adding sensors, controling sent message, emulating instructions processing
-[Read here](Sensors-Simulator-GUI) about the the simulator GUI and it's various functionalities
-[Read here](Testing-the-Application) to learn how to run your application in developer mode with a simulator you defined.
+[Read here](Sensors-Simulator) to learn how to configure a sensors simulator - adding sensors, controling sent message, emulating instructions processing. <br>
+[Read here](Sensors-Simulator-GUI) about the the simulator GUI and it's various functionalities. <br>
+[Read here](Testing-the-Application) to learn how to run your application in developer mode with a simulator you defined. <br>
 
 ## Deploying Your Application
 In order to run your application on a smarthouse, you must produce a `.jar` file that contains a class that extends the `class SmarthouseApplication`.
