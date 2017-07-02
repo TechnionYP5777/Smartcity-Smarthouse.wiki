@@ -15,7 +15,7 @@ This is your user manual. Here you will learn how to manage your new Smarthouse.
 - [Exception Handling](#exception-handling)
 ---
 ## Installing the Smarthouse system
-In order to install the Smarthouse system on your machine, just download [System-1.01-jar-with-dependencies.jar](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and run it with `java -jar System-1.01-jar-with-dependencies.jar`
+In order to install the Smarthouse system on your machine, just download [`System-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and run it with `java -jar System-1.01-jar-with-dependencies.jar`
 
 ## Installing 3<sup>rd</sup> party applications on the Smarthouse
 <img src="https://user-images.githubusercontent.com/15971916/27732757-8cb6a594-5d9b-11e7-9227-b1c3839eba7c.png" align="left">
