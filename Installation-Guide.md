@@ -12,7 +12,7 @@ In order to experience the Smarthouse as a **Smarthouse-owner**, download the cl
 
 - Install some applications on the clean Smarthouse
 
-  Download [`Installable.Apps.zip`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/Installable.Apps.zip) and unzip it:
+  Download `Installable.Apps.zip` (from our [latest release](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/latest)) and unzip it:
   ```
   ACU-1.01.jar
   Calculator-1.01.jar
