@@ -12,7 +12,7 @@ This is your user manual. Here you will learn how to manage your new Smarthouse.
 - [House Mapping](#house-mapping)
 - [User Information Management](#user-information-management)
 - [The Notifications Center](#the-notifications-center)
-- [Exception Handling](#exception-handling)
+- [Technical Support - Exception Handling](#technical-support---exception-handling)
 ---
 ## Installing the Smarthouse system
 In order to install the Smarthouse system on your machine, just download [`System-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and run it with `java -jar System-1.01-jar-with-dependencies.jar`
@@ -69,7 +69,7 @@ System notifications will popup in the top-right corner of your screen:
 <img src="https://user-images.githubusercontent.com/15971916/27714929-a95ed220-5d3c-11e7-9914-283683b55c02.gif">
 </p>
 
-## Exception Handling
+## Technical Support - Exception Handling
 <img src="https://user-images.githubusercontent.com/15971916/27758812-d91d49d4-5e26-11e7-9a27-1a8c208a4915.png" align="left">
 
 In case of a failure, **don't panic!**
