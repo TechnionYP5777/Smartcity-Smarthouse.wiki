@@ -4,7 +4,11 @@
 </a>
 </p>
 
-**Smarthouse Quick Start**
+**Overview**
+
+- [System Overview](system-overview)
+
+**Quick Start**
 
 - [Quick Start](Quick-Start)
 
@@ -14,9 +18,7 @@
 
 - [Smarthouse Owner Manual](Smarthouse-Owner-Manual)
 
-**Smarthouse Development**
-
-- [System Overview](system-overview)
+**Development Manuals**
 
 - [System Developers Manual](System-Developers-Manual)
 
