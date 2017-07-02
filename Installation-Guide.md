@@ -1,5 +1,5 @@
 ## Install the Smarthouse with pre-installed applications
-In order to view a nice **demo** of the Smarthouse system, download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-ALL_APPS/ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar) and run it with `java -jar ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`.
+In order to view a nice **demo** of the Smarthouse system, download `ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar` (from our [latest release](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/latest)) and run it with `java -jar ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`.
 
 2 applications should open: the [Smarthouse system](System-Overview) (with some pre-installed demo applications) and the [Sensors Simulator](Sensors-Simulator-GUI) (with some pre-defined sensors).
 
@@ -8,7 +8,7 @@ In order to view a nice **demo** of the Smarthouse system, download [`Applicatio
 ## Install a clean version of the Smarthouse
 Originally the Smarthouse system comes without any pre-installed applications.
 
-In order to experience the Smarthouse as a **Smarthouse-owner**, download the clean version from [`System-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar) and run it with `java -jar System-1.01-jar-with-dependencies.jar`.
+In order to experience the Smarthouse as a **Smarthouse-owner**, download the clean version, `System-1.01-jar-with-dependencies.jar` (from our [latest release](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/latest)), and run it with `java -jar System-1.01-jar-with-dependencies.jar`.
 
 - Install some applications on the clean Smarthouse
 
@@ -25,12 +25,12 @@ In order to experience the Smarthouse as a **Smarthouse-owner**, download the cl
 
   With the [Sensors Simulator](Sensors-Simulator-GUI) you can simulate your own sensors in order to test the Smarthouse's response to them.
 
-  Download it from [`SensorsSimulator-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/SensorsSimulator-1.01-jar-with-dependencies.jar) and run it with `java -jar SensorsSimulator-1.01-jar-with-dependencies.jar`.
+  Download `SensorsSimulator-1.01-jar-with-dependencies.jar` (from our [latest release](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/latest)) and run it with `java -jar SensorsSimulator-1.01-jar-with-dependencies.jar`.
   
 ## Download and run example applications in developer mode
 When a 3<sup>rd</sup> party developer creates an application, he can run it in **developer mode** for testing. Here you can see some examples of that.
 
-Download [`Runnable.Apps.zip`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-SNAPSHOT/Runnable.Apps.zip) and unzip it:
+Download `Runnable.Apps.zip` (from our [latest release](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/latest)) and unzip it:
 ```
 ACU-1.01-jar-with-dependencies.jar
 Calculator-1.01-jar-with-dependencies.jar
