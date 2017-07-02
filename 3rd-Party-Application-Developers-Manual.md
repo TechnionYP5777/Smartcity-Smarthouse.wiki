@@ -15,15 +15,15 @@ The API allows you to:
 
 Instructions on how to install the API and add it to your project are available [here](Installing-the-API)
 
-### Using the API
+## Using the API
 A standard Smarthouse application developement is comprised of 4 main components:  
-#### Inheriting from `class SmarthouseApplication`
+### Inheriting from `class SmarthouseApplication`
 Your application must have a class inheriting from `class SmarthouseApplication` in order to allow the Smarthouse to load it. [Read here](The-SmarthouseApplication-API) to learn which methods are available in the class and how are you expected to implement any abstract methods there.
-#### Communicating with Services
+### Communicating with Services
 Services provide various functionalities - alerts sending, sensor managing (receiving information, sending instructions) and more. [Read here](System-Services) to learn about the services available at the moment along with usage examples.  
-#### Designing the GUI with the `class AppBuilder`
+### Designing the GUI with the `class AppBuilder`
 You can easily generate GUI with through our javafx abstraction class, `AppBuilder`. [Read here](AppBuilder's-GUI-API) to learn how to add various GUI elements to your application and update the contents of those elements.
-#### Testing your application
+### Testing your application
 You can set up the system and use real sensors to verify the correctness of you application, but it might be time consuming and hard to control. Moreover, if you're an independent application developer you might even not have a physical sensor available.
 
 Because of those reasons, we've created API allowing you to simulate sensors.
