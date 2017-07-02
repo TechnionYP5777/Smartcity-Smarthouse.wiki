@@ -1,6 +1,8 @@
-Before getting started, you need to install the API...
+Before getting started, you need to install the API
 
-Download [System-1.01-jar-with-dependencies.jar](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and add it as a dependency to your java project.
+1. Download [System-1.01-jar-with-dependencies.jar](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and add it as a dependency to your java project.
+
+2. You can add a jar in Eclipse by right-clicking on the Project → Build Path → Configure Build Path. Under Libraries tab, click Add Jars or Add External JARs and give the Jar.
 
 Now you can create a class that extends `il.ac.technion.cs.smarthouse.developers_api.SmarthouseApplication`.
 
