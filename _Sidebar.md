@@ -4,8 +4,13 @@
 </a>
 </p>
 
-**Smarthouse usage**
+**Smarthouse Tour**
+
+- [Take the Tour](Take-the-Tour)
+
 - [Users Reviews Related Information](Users-Reviews-Related-Information)
+
+**Smarthouse Usage**
 
 - [Home Owner Manual](Home-Owner-Manual)
 
