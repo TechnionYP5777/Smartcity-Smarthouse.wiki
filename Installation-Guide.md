@@ -50,4 +50,5 @@ If you are interested in learning how to create your own applications, read abou
 
 ## Download the API
 In order to experience the Smarthouse as a **3<sup>rd</sup> party developer** you can also download our API and develop your own application.
+
 To read about installing the API go to [here](Installing-the-API)
