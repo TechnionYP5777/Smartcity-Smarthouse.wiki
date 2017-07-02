@@ -5,21 +5,36 @@ Hello Smartcity member!
 This is your user manual. Here you will learn how to manage your new Smarthouse.
 
 ### Table of Contents
-- [**Installing the Smarthouse system**](#installation)
+- [**Installing the Smarthouse system**](#installing-the-smarthouse-system)
 - [**Installing 3<sup>rd</sup> party applications on the Smarthouse**](#installing-applications)
 - [**Connecting to sensors**](#connecting-sensors)
 - [**Widgets dashboard**](#widgets-dashboard)
 - [**House mapping**](#house-mapping)
-- [**User information management**](user-information-management)
+- [**User information management**](#user-information-management)
 - [**The notifications center**](#the-notifications-center)
 - [**Exception handling**](#exception-handling)
 ---
 ## Installing the Smarthouse system
 In order to install the Smarthouse system on your machine, just download [System-1.01-jar-with-dependencies.jar](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar), and run it with `java -jar System-1.01-jar-with-dependencies.jar`
 
-## House Mapping
-You can create a mapping of your home - create the rooms in your house and place the sensor in there respected room    
-![housemapping](https://user-images.githubusercontent.com/23057062/27766340-842ab20e-5ed5-11e7-9832-af8e5b595414.gif)
+## Installing 3<sup>rd</sup> party applications on the Smarthouse
+<img src="https://user-images.githubusercontent.com/15971916/27732757-8cb6a594-5d9b-11e7-9227-b1c3839eba7c.png" align="left">
+
+3<sup>rd</sup> party developers can create their own applications for our system. If you are a developer that wants to create his own applications for the system, go to [here](3rd-Party-Application-Developers-Manual).
+
+As an owner, you can install the 3<sup>rd</sup> party applications by dragging and dropping them into the house:
+
+![installapp](https://user-images.githubusercontent.com/15971916/27714327-da6563ba-5d38-11e7-86e8-f4c04d59b7b7.gif)
+<!--<img src="https://user-images.githubusercontent.com/15971916/27714327-da6563ba-5d38-11e7-86e8-f4c04d59b7b7.gif" width="50%" height="50%">-->
+
+## Connecting to sensors
+<img src="https://user-images.githubusercontent.com/15971916/27732623-cbfadbae-5d9a-11e7-9ad9-7ec78799cda2.png" align="left">
+
+**That is easy!**
+
+Turn on the device and wait for the following notification:
+
+![newsensor](https://user-images.githubusercontent.com/15971916/27713585-10e51556-5d35-11e7-841b-bac3846833cb.png)
 
 ## Widgets Dashboard
 <img src="https://user-images.githubusercontent.com/15971916/27762405-25de4f4a-5e7a-11e7-9448-2dd989a2f1aa.png" align="left">
@@ -32,30 +47,16 @@ You can add a widget simply by pressing on the "+" square from the grid. A pop-u
 
 ![dashboard](https://user-images.githubusercontent.com/15971916/27762456-371bfd7e-5e7b-11e7-9626-f5d780ceebbe.gif)
 
-## Connecting sensors
-<img src="https://user-images.githubusercontent.com/15971916/27732623-cbfadbae-5d9a-11e7-9ad9-7ec78799cda2.png" align="left">
-
-**That is easy!**
-
-Turn on the device and wait for the following notification:
-
-![newsensor](https://user-images.githubusercontent.com/15971916/27713585-10e51556-5d35-11e7-841b-bac3846833cb.png)
-
-## Installing applications
-<img src="https://user-images.githubusercontent.com/15971916/27732757-8cb6a594-5d9b-11e7-9227-b1c3839eba7c.png" align="left">
-
-**That is also easy!**
-
-Just drag and drop the application into the house:
-<br/><br/><br/><br/>
-![installapp](https://user-images.githubusercontent.com/15971916/27714327-da6563ba-5d38-11e7-86e8-f4c04d59b7b7.gif)
-<!--<img src="https://user-images.githubusercontent.com/15971916/27714327-da6563ba-5d38-11e7-86e8-f4c04d59b7b7.gif" width="50%" height="50%">-->
-
-## User Information Management
+## House Mapping
 <img src="https://user-images.githubusercontent.com/15971916/27772364-2bf56504-5f69-11e7-9742-bf16f1f906c4.png" align="left">
 
+You can create a mapping of your home.<br/>Create the rooms in your house and place the sensor in there respected room.
+
+![housemapping](https://user-images.githubusercontent.com/23057062/27766340-842ab20e-5ed5-11e7-9832-af8e5b595414.gif)
+
+## User Information Management
 You can add your user information and setup a contact list that can be notified if an emergency occurs.
-Read more about this [here](User-Information-Management).
+Read more about this [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/User-Information-Management).
 
 ## The Notifications Center
 System notifications will popup in the top-right corner of your screen:
