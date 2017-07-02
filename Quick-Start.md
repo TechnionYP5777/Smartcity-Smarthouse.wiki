@@ -1,7 +1,12 @@
-<img src="https://user-images.githubusercontent.com/15971916/27771334-75da9694-5f55-11e7-8bc6-5cdbf695ebdc.png" align="right">
+<!--<img src="https://user-images.githubusercontent.com/15971916/27771334-75da9694-5f55-11e7-8bc6-5cdbf695ebdc.png" align="right">-->
 
-Hello 
-sensors and house are separated...
+### Quick System Overview
+<img src="https://user-images.githubusercontent.com/15971916/27747769-5b187816-5dd5-11e7-951e-983dd8516799.png" align="right" width="150" height="150">
+
+<div align="justify">
+The <b>Smarthouse</b><sup>TM</sup> is an automatic home management system. It communicates between physical senors in the house to applications configuring and controlling those sensors, allowing the owner to increase the automation of his day-to-day life. <br/>
+In order to efficiently communicate the information between those components, We've implemented an <b>OS-like system</b> that runs a local sensors-server, contains an <a href="https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/The-Smathouse's-File-System">event driven file-system</a> and an access control mechanism.
+</div>
 
 ### Quick Demo Installation
 - Run the Smarthouse with example application
@@ -24,3 +29,13 @@ sensors and house are separated...
    Vitals-1.01-jar-with-dependencies.jar
    ```
    The zip contains runnable applications created by 3<sup>rd</sup> party developers. For the developer's convenience, they run in _developer mode_ They run in developer mode. To learn how to create your own applications, go to [here](TODO).
+
+### Quick Tour
+
+<p align="center">
+<!--<img src="https://user-images.githubusercontent.com/15971916/27762611-5390527c-5e7e-11e7-91e4-1a8c599949a7.png" align="center" width="400" height="200">-->
+<!--
+<img src="https://user-images.githubusercontent.com/15971916/27763154-cec39d0c-5e86-11e7-9b1f-1d2ac3af88c7.png" align="center" width="600" height="300">
+-->
+<img src="https://user-images.githubusercontent.com/15971916/27763220-08b84f84-5e88-11e7-92dc-026309d850c1.png" align="center" width="600" height="300">
+</p>
