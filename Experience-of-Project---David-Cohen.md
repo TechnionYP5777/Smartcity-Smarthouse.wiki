@@ -8,3 +8,13 @@ I will talk about each page:
 * I think that the 'Emergency Contacts' shouldn't be below your information, it can be side by side and then the form of adding contacts can look better #237
 * When I've tried to add a new emergency contacts without choosing emergency level and I've got null pointer exception, when it should say "please choose Emergency Level" #234
 * I've tried to add the same contact twice as emergency contact and its works, should it? #236
+* When I've change to different jar my information was gone(make kind of sense) nut there isn't an option of login so now I need to add details again #245
+
+### Sensors 
+* The sensor's name gets out of the room "box" #246
+* undefined room is always shown in house mapping #242
+* There was a bug in the first release where you couldn't add sensors #239
+
+### Dashboard
+* But I've found an error, after you choose Widget Type, but don't press on any of them but fill the other fields the app shows NullPointerException  #240 
+* If you don't "choose path" the app shows NullPointerException #240 
