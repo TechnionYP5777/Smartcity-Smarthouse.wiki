@@ -2,7 +2,7 @@
 ### Run the Smarthouse with example application
 Download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-ALL_APPS/ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar) and run it with `java -jar ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`.
 
-  2 applications should open: the [Smarthouse](System-Overview) and the [Sensor Simulator](Sensor-Simulator).
+2 applications should open: the [Smarthouse](System-Overview) and the [Sensor Simulator](Sensor-Simulator).
 
 ![full_sys](https://user-images.githubusercontent.com/15971916/27771599-854d8726-5f5a-11e7-85d3-273836a26aed.gif)
 
@@ -10,7 +10,7 @@ Download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://gi
 - [Install some applications on it](Home-Owner-Manual#installing-applications)
 - [Simulate your own sensors](TODO!!!!)
 ### Run example applications in developer mode
-  Download [Runnable.Apps.zip](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-SNAPSHOT/Runnable.Apps.zip):
+Download [Runnable.Apps.zip](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-SNAPSHOT/Runnable.Apps.zip):
 ```
 ACU-1.01-jar-with-dependencies.jar
 Calculator-1.01-jar-with-dependencies.jar
@@ -20,6 +20,7 @@ Vitals-1.01-jar-with-dependencies.jar
 ```
 The zip contains runnable applications created by 3<sup>rd</sup> party developers. For the developer's convenience, they run in _developer mode_ They run in developer mode. To learn how to create your own applications, go to [here](TODO).
 
-### Download the API and develop your own application as a 3<sup>rd</sup> party developer
-Read about installing the API [here](3rd-Party-Application-Developers-Manual#installing-the-api)
+### Download the API
+You can also download our API and develop your own application as a 3<sup>rd</sup> party developer.
+To read about installing the API go to [here](3rd-Party-Application-Developers-Manual#installing-the-api)
 
