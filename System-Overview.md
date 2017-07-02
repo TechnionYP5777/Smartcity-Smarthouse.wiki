@@ -6,7 +6,13 @@ In order to efficiently communicate the information between those components, We
 </div>
 
 ### Our Customers
-We aim our project 
+Our project is mainly aimed to 3<sup>rd</sup> party application developers. We have provided an API for developing applications that can run on the Smarthouse system.
+<br/>
+In order to be a developer, go to the [3rd Party Application Developers Manual](3rd-Party-Application-Developers-Manual).
+
+Although our system is mainly aimed to developers, it is also designed to work for Smarthouse owners.
+<br/>
+In order to be an informed Smarthouse owner, please read the [Smarthouse Owner Manual](Smarthouse-Owner-Manual)
 
 ### The System's Components
 - [**The System Core**](The-System-Core)
