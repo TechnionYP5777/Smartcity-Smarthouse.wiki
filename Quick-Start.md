@@ -2,7 +2,7 @@
 ### Run the Smarthouse with example application
 Download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-ALL_APPS/ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar) and run it with `java -jar ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`.
 
-2 applications should open: the [Smarthouse](System-Overview) and the [Sensor Simulator](Sensor-Simulator).
+2 applications should open: the [Smarthouse](System-Overview) and the [Sensors Simulator](Sensors-Simulator).
 
 ![full_sys](https://user-images.githubusercontent.com/15971916/27771599-854d8726-5f5a-11e7-85d3-273836a26aed.gif)
 
@@ -24,3 +24,5 @@ The zip contains runnable applications created by 3<sup>rd</sup> party developer
 You can also download our API and develop your own application as a 3<sup>rd</sup> party developer.
 To read about installing the API go to [here](3rd-Party-Application-Developers-Manual#installing-the-api)
 
+## Experiencing the Smarthouse as an owner
+Read our [Smarthouse Owner Manual](Smarthouse-Owner-Manual).
