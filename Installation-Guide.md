@@ -1,5 +1,11 @@
+
+- [Install the Smarthouse with pre-installed applications](#install-the-smarthouse-with-pre-installed-applications)
+- [Install a clean version of the Smarthouse](#install-a-clean-version-of-the-smarthouse)
+- [Download and run example applications in developer mode](#download-and-run-example-applications-in-developer-mode)
+- [Download the API](#download-the-api)
+
 ## Install the Smarthouse with pre-installed applications
-Download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-ALL_APPS/ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar) and run it with `java -jar ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`.
+In order to view a nice **demo** of the Smarthouse system, download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-ALL_APPS/ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar) and run it with `java -jar ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`.
 
 2 applications should open: the [Smarthouse system](System-Overview) (with some pre-installed demo applications) and the [Sensors Simulator](Sensors-Simulator) (with some pre-defined sensors).
 
@@ -8,7 +14,7 @@ Download [`ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar`](https://gi
 ## Install a clean version of the Smarthouse
 Originally the Smarthouse system comes without any pre-installed applications.
 
-In order to experience the Smarthouse as an owner, download the clean version from [`System-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar) and run it with `java -jar System-1.01-jar-with-dependencies.jar`.
+In order to experience the Smarthouse as a **Smarthouse-owner**, download the clean version from [`System-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/System-1.01-jar-with-dependencies.jar) and run it with `java -jar System-1.01-jar-with-dependencies.jar`.
 
 - Install some applications on the clean Smarthouse
 
@@ -28,6 +34,8 @@ In order to experience the Smarthouse as an owner, download the clean version fr
   Download it from [`SensorsSimulator-1.01-jar-with-dependencies.jar`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01/SensorsSimulator-1.01-jar-with-dependencies.jar) and run it with `java -jar SensorsSimulator-1.01-jar-with-dependencies.jar`.
   
 ## Download and run example applications in developer mode
+When a 3<sup>rd</sup> party developer creates an application, he can run it in **developer mode** for testing. Here you can see some examples of that.
+
 Download [`Runnable.Apps.zip`](https://github.com/TechnionYP5777/Smartcity-Smarthouse/releases/download/v1.01-SNAPSHOT/Runnable.Apps.zip) and unzip it:
 ```
 ACU-1.01-jar-with-dependencies.jar
@@ -36,10 +44,10 @@ Sos-1.01-jar-with-dependencies.jar
 Stove-1.01-jar-with-dependencies.jar
 Vitals-1.01-jar-with-dependencies.jar
 ```
-The zip contains runnable applications created by 3<sup>rd</sup> party developers. For the developer's convenience, they run in _**developer mode**_ They run in developer mode. 
+The zip contains runnable applications created by 3<sup>rd</sup> party developers.
 
-If you are interested in learning how to create your own applications, go to [here](3rd-Party-Application-Developers-Manual).
+If you are interested in learning how to create your own applications, read about it in the [3<sup>rd</sup> Party Application Developer Manual](3rd-Party-Application-Developers-Manual).
 
-### Download the API
-In order to experience the Smarthouse as a 3<sup>rd</sup> party developer you can also download our API and develop your own application.
+## Download the API
+In order to experience the Smarthouse as a **3<sup>rd</sup> party developer** you can also download our API and develop your own application.
 To read about installing the API go to [here](Installing-the-API)
