@@ -40,8 +40,7 @@ Read here to learn how to expand different parts of the system, and which new fe
 Read here to learn how to install and use the application API, and how to create a simulation to allow you to test your application without psychical sensors.
 
 - [**3<sup>rd</sup> Party Sensor Developers Manual**](3rd-Party-Sensor-Developers-Manual)<br/>
-  **Designing a real sensor that will interact with a smarthouse? read here about the minimal requirements.**
-<br/>
+  **Designing a real sensor that will interact with a smarthouse? read here about the minimal requirements.**<br/>
 Read here to learn on the manner of communication expected between a sensor and the system, and the protocol of messages defined between the sides.
 
 ### Continuous Development
