@@ -4,6 +4,20 @@ Hello programmer, welcome to our family!
 
 Here we will go over some guidelines to help you start working with the Smarthouse system's source code.
 
+#### Table of Content
+- [Joining the Project](#joining-the-project)
+- [Starting the System](#starting-the-system)
+- [Persistence Storage](#persistence-storage)
+- [Widgets](#widgets)
+- [User / Developer Mode](#user---developer-mode)
+  * [User mode](#user-mode)
+  * [Developer mode](#developer-mode)
+- [Coding Conventions](#coding-conventions)
+- [Logger](#logger)
+- [future development directions](#future-development-directions)
+
+---
+
 ### Joining the Project
 First, you should [clone](https://github.com/TechnionYP5777/Smartcity-Smarthouse.git) the project.
 Then, import it to your <abbr title="Integrated development environment">IDE</abbr> with [<abbr title="Apache Maven is a software project management and comprehension tool">Maven</abbr>](https://maven.apache.org/). 
