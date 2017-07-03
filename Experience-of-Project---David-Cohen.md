@@ -9,11 +9,20 @@ I will talk about each page:
 * When I've tried to add a new emergency contacts without choosing emergency level and I've got null pointer exception, when it should say "please choose Emergency Level" #234
 * I've tried to add the same contact twice as emergency contact and its works, should it? #236
 * When I've change to different jar my information was gone(make kind of sense) nut there isn't an option of login so now I need to add details again #245
+* It seems that there isn't checking for the user details in the: id and phone fields
+phone should start with 05 and be 10 digits length, and id should be 9 digits #252
+* Outmatching error for details, after I've installed the new release and tried to check the bug from issue #252 it seems that the error doesn't match the problem. #254
+* Also there isn't support in phone length and 05 #254
+* Also in ID there needs to be another message then "empty or only digits" #254
 
 ### Sensors 
 * The sensor's name gets out of the room "box" #246
 * undefined room is always shown in house mapping #242
 * There was a bug in the first release where you couldn't add sensors #239
+* There is a typo, its written UNDIFINED instead of Undefined #242
+* When I've tried to add a room with the same name it automatically added the room as the same as first including the sensors #256, also a discussion #255.
+* Sensor page don't support many rooms, its look like that you can see only 8 rooms on the screen, and now I can't add anymore rooms, this page should support scroll view #257
+ 
 
 ### Dashboard
 * But I've found an error, after you choose Widget Type, but don't press on any of them but fill the other fields the app shows NullPointerException  #240 
