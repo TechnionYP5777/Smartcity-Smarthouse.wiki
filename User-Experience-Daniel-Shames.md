@@ -39,3 +39,21 @@ Then I went to the sensors tab, added few rooms but the sensors were empty and I
 
 [![p7.jpg](https://s16.postimg.org/xefild9c5/image.jpg)](https://postimg.org/image/3mig66mip/)
 
+Started our second day, there are many changes in wiki and the installation instructions. Reading them..
+
+I download the jar: ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar
+and opened it:
+
+[![p8.jpg](https://s9.postimg.org/6432kafzz/image.jpg)](https://postimg.org/image/vzmt3hhtn/)
+
+My details from yesterday were gone so I created a new user and added a contact user:
+
+[![p9.jpg](https://s10.postimg.org/l7ta1g74p/image.jpg)](https://postimg.org/image/4k1ryycd1/)
+
+Now I went to the Sensors tab. I added rooms and put some random sensor in each room:
+
+[![p10.jpg](https://s15.postimg.org/oxxik2h3f/p10.jpg)](https://postimg.org/image/4dsoll1c7/)
+
+Now I'm try to guess how am I going to stimulate an event..
+
+
