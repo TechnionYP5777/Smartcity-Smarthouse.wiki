@@ -35,7 +35,13 @@ You can extend our widgets collection by following the steps below -
 Look into package `system.dashboard`, `system.dashboard.widget` for specific examples.
 
 ### User / Developer Mode
-The house can run in 2 modes: _User_ and _Developer_
+The house can run in 2 modes: _User_ and _Developer_. You can chose the mode with the `system_presenter.SystemPresenterFactory`, or allow a mode_selection_popup to appear:
+
+#### User mode
+![user_mode](https://user-images.githubusercontent.com/15971916/27774724-01bf4412-5fa0-11e7-980d-fcc4e4305fdc.gif)
+
+#### Developer mode
+![dev_mode](https://user-images.githubusercontent.com/15971916/27774727-11e5e9c2-5fa0-11e7-9b43-7e3f294f3c98.gif)
 
 ### Coding Conventions
 Read our coding conventions in the following sections:
@@ -43,6 +49,8 @@ Read our coding conventions in the following sections:
 - [Testing Conventions](Testing-Conventions)
 
 ### Logger
+When running the system, a new `Logs` folder will be created with log files created during the run-time.
+
 ### future development directions
 - features extending the existing system
      - adding widgets
