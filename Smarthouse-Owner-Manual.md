@@ -4,7 +4,7 @@ Hello Smartcity member!
 <br/>
 This is your user manual. Here you will learn how to manage your new Smarthouse.
 
-### Table of Contents
+#### Table of Contents
 - [Installing the Smarthouse system](#installing-the-smarthouse-system)
 - [Installing 3<sup>rd</sup> party applications on the Smarthouse](#installing-3-sup-rd--sup--party-applications-on-the-smarthouse)
 - [Connecting to sensors](#connecting-to-sensors)
