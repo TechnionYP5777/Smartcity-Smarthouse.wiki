@@ -23,12 +23,8 @@ You can extend our widgets collection by following the steps below -
 2. Extend `enum WidgetType` and add the new widget type.
 
 Look into package `system.dashboard`, `system.dashboard.widget` for specific examples
-### Notifications
-TODO: ron 
-how to show new notifications
-### Failure Detector
-setting up the failure detector
 ### User / Developer Mode
+
 ### Coding Conventions
 Read our coding conventions in the following sections:
 - [Coding Standard](Coding-Standard)
