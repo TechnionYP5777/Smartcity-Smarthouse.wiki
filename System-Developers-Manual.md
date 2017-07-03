@@ -19,7 +19,7 @@ public static void main(final String[] args) {
     final SystemPresenter p = new SystemPresenterFactory()
                         .setUseCloudServer(false) // false for now, because there is only one instance of the cloud server
                         .enableLocalDatabase(true).build();
-    }
+}
 ```
 
 ### Persistence Storage
