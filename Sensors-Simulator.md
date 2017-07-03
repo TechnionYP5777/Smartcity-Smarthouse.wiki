@@ -1,5 +1,3 @@
-**Page under construction**
-
 ## Configuring a Simulator
 The `SensorsSimulator` is an object managing all the simulated sensors you've created. 
 - use `addSensor` method to add a senor to the simulator.
@@ -39,3 +37,12 @@ Ranges are defined according to the class the path was registered to:
 ##### setMessageSupplier
 the supplier receives a supplier method that generates a map of legal values each times it is called. This gives the developer a full freedom in message generation. e.g. - a vitals simulated sensor could generate legal heart beat pattern.
 ## Launching App in Developer Mode with a Simulator
+Use the following main: 
+```java
+public static void main(String[] args) throws Exception {
+    launch(simulator, shouldOpenGui);
+}
+```
+**Rememeber to set `shouldOpenGui` value** to `true` if you would like to load the simulator GUI as well, and `false` otherwise.
+
+The GUI can help you with testing and debugging, since it includes consoles showing messages sent from the simulated sensors, and messages received from sensors (separately). For extensive GUI description look [here](Sensors-Simulator-GUI)
