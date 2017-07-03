@@ -18,3 +18,7 @@ I will talk about each page:
 ### Dashboard
 * But I've found an error, after you choose Widget Type, but don't press on any of them but fill the other fields the app shows NullPointerException  #240 
 * If you don't "choose path" the app shows NullPointerException #240 
+
+
+
+![i will finish what you started - imgur](https://media.giphy.com/media/mR3dXKpI6P8CA/giphy.gif)
