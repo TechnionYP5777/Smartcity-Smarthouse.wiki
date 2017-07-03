@@ -4,6 +4,19 @@ Welcome application developer!
 <br/>
 This page contains a guide to writing a Smarthouse application.
 
+#### Table of Contents
+- [The Developer API](#the-developer-api)
+  * [Installing the API](#installing-the-api)
+- [Using the API](#using-the-api)
+  * [Inheriting from `class SmarthouseApplication`](#inheriting-from--class-smarthouseapplication-)
+  * [Communicating with Services](#communicating-with-services)
+  * [Designing the GUI with `class AppBuilder`](#designing-the-gui-with--class-appbuilder-)
+  * [Testing your application](#testing-your-application)
+    + [The Sensors Simulator](#the-sensors-simulator)
+- [Deploying Your Application](#deploying-your-application)
+
+---
+
 ## The Developer API
 The API allows you to:
 - Easily create GUI for the application, that can be loaded directly into the house
