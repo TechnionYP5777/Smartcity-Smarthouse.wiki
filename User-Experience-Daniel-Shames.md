@@ -56,4 +56,9 @@ Now I went to the Sensors tab. I added rooms and put some random sensor in each 
 
 Now I'm try to guess how am I going to stimulate an event..
 
+Trying to send iSoS message to maybe make an event:
+
+[![p11.jpg](https://s11.postimg.org/oif2r90eb/p11.jpg)](https://postimg.org/image/ng4w8phkv/)
+
+I sent the the message and nothing happened, I expected some kind of a notification..
 
