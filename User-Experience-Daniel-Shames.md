@@ -39,7 +39,7 @@ Then I went to the sensors tab, added few rooms but the sensors were empty and I
 
 [![p7.jpg](https://s16.postimg.org/xefild9c5/image.jpg)](https://postimg.org/image/3mig66mip/)
 
-Started our second day, there are many changes in wiki and the installation instructions. Reading them..
+**Started our second day**, there are many changes in wiki and the installation instructions. Reading them..
 
 I download the jar: ApplicationsIncludedHouse-1.01-jar-with-dependencies.jar
 and opened it:
