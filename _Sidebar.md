@@ -20,11 +20,11 @@
 
 **Development Manuals**
 
-- [System Developers Manual](System-Developers-Manual)
-
 - [3<sup>rd</sup> Party Application Developers Manual](3rd-Party-Application-Developers-Manual)
 
 - [3<sup>rd</sup> Party Sensor Developers Manual](3rd-Party-Sensor-Developers-Manual)
+
+- [System Developers Manual](System-Developers-Manual)
 
 **Continuous Development**
 
