@@ -1,6 +1,14 @@
 **Page under construction**
 
 ## Configuring a Simulator
+The `SensorsSimulator` is an object managing all the simulated sensors you've created. 
+- use `addSensor` method to add a senor to the simulator.
+- use `addSentMsgLogger` and `addInstructionReceivedLogger` to set uniform loggers to all simulated 
+sensors
+- use `setGeneralStreamingInteval` to set a uniform streaming rate for all sensors
+- use `startSendingMsgsInAllSensors` to initiate sending messages on all sensors
+- use `stopSendingMsgsInAllSensors` to terminate the current streaming of messages on all sensors
+
 ### Creating a sensor
 Sensors cannot be created directly, but through the `class SensorBuilder` which allows setting all required properties: id, mac, alias, information paths, instruction paths, message. All the properties can be set through the builder's setter methods.
 
@@ -29,5 +37,5 @@ Ranges are defined according to the class the path was registered to:
 - `Boolean.class` - list of legal values, contains in the following list: `Arrays.asList(true,false)`
 - `String.class` - list of legal values  
 ##### setMessageSupplier
-the supplier receives a supplier method that generates a map of legal values each times it is called. This gives the developer a full freedom in message generation. e.g. - a vitals simulated sensor could generate legal heart beat pattern
+the supplier receives a supplier method that generates a map of legal values each times it is called. This gives the developer a full freedom in message generation. e.g. - a vitals simulated sensor could generate legal heart beat pattern.
 ## Launching App in Developer Mode with a Simulator
