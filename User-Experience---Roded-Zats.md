@@ -17,3 +17,5 @@
 3. Added new rooms.
 4. Added new sensors, got exception when trying to edit the fields of a sensor
 ![Imgur](http://i.imgur.com/XX8JMVV.png)
+5. Tried to add a new widget but got weird error telling my to choose widget type even though I chose a type
+![Imgur](http://i.imgur.com/eHMBvHp.png)
