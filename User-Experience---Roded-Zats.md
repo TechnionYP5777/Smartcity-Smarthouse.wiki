@@ -1,3 +1,4 @@
+# Day 1
 1. I downloaded the jar as described in the user manual and ran it.
 ![Imgur](http://i.imgur.com/M2Paafb.png)
 2. Home page was opened and I clicked on the User Information tab and filled my details. Also added emergency contact.
@@ -9,3 +10,6 @@
 4. Opened Dashboard and tried to add new widget but got null pointer exception. I saw that other testers opened relevant issues about this bug so I read the answers from the team.
 ![Imgur](http://i.imgur.com/be7xcfY.png)
 ![Imgur](http://i.imgur.com/PA7fEHW.png)
+
+# Day 2
+1. It appears that there are many changes in the wiki so I started the whole process all over again and downloaded the new Jar the team released now.
