@@ -19,3 +19,6 @@
 ![Imgur](http://i.imgur.com/XX8JMVV.png)
 5. Tried to add a new widget but got weird error telling my to choose widget type even though I chose a type
 ![Imgur](http://i.imgur.com/eHMBvHp.png)
+6. There is no limit on the names in the add widget windows, perhaps it's better to limit the length.
+
+For conclusion, really liked this project and the team was responsive to issues.
