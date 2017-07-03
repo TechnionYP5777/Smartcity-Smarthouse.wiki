@@ -38,16 +38,19 @@ For example:
 ```
 ## Given API methods
 ### launch
-In order to test your application, we have provided you with a simple way to run the Smarthouse in developer mode.
+The launch method loads the system in developer mode, and can possibly load a given simulator and communicate with its simulated sensors. This method is intended mainly to help you do live tests.
 
-Using the `launch` function, you can start the Smarthouse system and the Sensor's Simulator simultaneously. Just make sure your `main` function looks like this:
+The launch parameters determine if a simulator will be run, and if that simulator will present it's GUI.
+- If you want to run a simulator, call `launch(simulator, i_want_gui)` (`i_want_gui` is a flag determining if to present a GUI or not).
+- If you're not interested in running a simulator, call `launch(null,false)`
+
+Example main:
 ```java
 public static void main(String[] args) throws Exception {
     launch(simulator, true);
 }
 ```
-
-To learn more about how to use the `launch` function to test your application, go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/3rd-Party-Application-Developers-Manual#testing-your-application).
+To learn more about how to use to test your application, go to [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/3rd-Party-Application-Developers-Manual#testing-your-application).
 
 ### getAppBuilder
 With this object you can design the application's GUI.
