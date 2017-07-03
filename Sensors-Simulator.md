@@ -1,3 +1,13 @@
+#### Table of Content
+- [Configuring a Simulator](#configuring-a-simulator)
+  * [Creating a sensor](#creating-a-sensor)
+  * [Defining messages](#defining-messages)
+      - [addStreamingRange](#addstreamingrange)
+      - [setMessageSupplier](#setmessagesupplier)
+- [Launching App in Developer Mode with a Simulator](#launching-app-in-developer-mode-with-a-simulator)
+
+---
+
 ## Configuring a Simulator
 The `SensorsSimulator` is an object managing all the simulated sensors you've created. 
 - use `addSensor` method to add a senor to the simulator.
