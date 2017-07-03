@@ -35,6 +35,7 @@ You can extend our widgets collection by following the steps below -
 Look into package `system.dashboard`, `system.dashboard.widget` for specific examples.
 
 ### User / Developer Mode
+The house can run in 2 modes: _User_ and _Developer_
 
 ### Coding Conventions
 Read our coding conventions in the following sections:
