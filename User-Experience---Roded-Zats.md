@@ -13,3 +13,7 @@
 
 # Day 2
 1. It appears that there are many changes in the wiki so I started the whole process all over again and downloaded the new Jar the team released now.
+2. Registered and added emergency contacts. However got a non informative error when I entered a not long enough ID (ID should contain only digits - even though it contains only digits). I saw that another testers opened issue about this and I read the team's response.
+3. Added new rooms.
+4. Added new sensors, got exception when trying to edit the fields of a sensor
+![Imgur](http://i.imgur.com/XX8JMVV.png)
