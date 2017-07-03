@@ -45,4 +45,4 @@ public static void main(String[] args) throws Exception {
 ```
 **Rememeber to set `shouldOpenGui` value** to `true` if you would like to load the simulator GUI as well, and `false` otherwise.
 
-The GUI can help you with testing and debugging, since it includes consoles showing messages sent from the simulated sensors, and messages received from sensors (separately). For extensive GUI description look [here](Sensors-Simulator-GUI)
+The GUI can help you with testing and debugging, since it includes consoles showing messages sent from the simulated sensors, and messages received from sensors (separately). For extensive GUI description look [here](Sensors-Simulator-GUI).
