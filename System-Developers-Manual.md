@@ -11,7 +11,17 @@ Then, import it to your <abbr title="Integrated development environment">IDE</ab
 That is it! now you can start coding.
 
 ### Starting the System
-### Important Modules and Packages
+The system's main class is `system_presenter.SystemPresenter`. A factory for this class is provided: `system_presenter.SystemPresenterFactory`. With the factory you can start the system with different configurations.
+
+For now, the main function that creates the system can be found in the `smarthouse.Entry` class:
+```java
+public static void main(final String[] args) {
+    final SystemPresenter p = new SystemPresenterFactory()
+                        .setUseCloudServer(false) // false for now, because there is only one instance of the cloud server
+                        .enableLocalDatabase(true).build();
+    }
+```
+
 ### Persistence Storage
 Read more about the persistence storage on the local machine and on the cloud [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Persistence-Storage:-Locally-and-on-the-Cloud).
 
@@ -22,7 +32,8 @@ You can extend our widgets collection by following the steps below -
      - `update(final Double value, final String key)` and/or `update(final Object value, final String key)`
 2. Extend `enum WidgetType` and add the new widget type.
 
-Look into package `system.dashboard`, `system.dashboard.widget` for specific examples
+Look into package `system.dashboard`, `system.dashboard.widget` for specific examples.
+
 ### User / Developer Mode
 
 ### Coding Conventions
