@@ -27,10 +27,6 @@ Below is a short summery of our wiki categories, in an easily navigable structur
 ### Development Manuals
 **Joining the team? Learn everything you need here.**
 
-- [**System Developers Manual**](System-Developers-Manual)<br/>
-  **Care to expend on our operating system? read here to see where you should start**<br/>
-Read here to learn how to expand different parts of the system, and which new features you can implement in order to extend the functionality of the Smarthouse.
-
 - [**3<sup>rd</sup> Party Application Developers Manual**](3rd-Party-Application-Developers-Manual)<br/>
   **Developing an application for the Smarthouse? read here for the do's and don'ts.**<br/>
 Read here to learn how to install and use the application API, and how to create a simulation to allow you to test your application without psychical sensors.
@@ -38,6 +34,10 @@ Read here to learn how to install and use the application API, and how to create
 - [**3<sup>rd</sup> Party Sensor Developers Manual**](3rd-Party-Sensor-Developers-Manual)<br/>
   **Designing a real sensor that will interact with a smarthouse? read here about the minimal requirements.**<br/>
 Read here to learn on the manner of communication expected between a sensor and the system, and the protocol of messages defined between the sides.
+
+- [**System Developers Manual**](System-Developers-Manual)<br/>
+  **Care to expend on our operating system? read here to see where you should start**<br/>
+Read here to learn how to expand different parts of the system, and which new features you can implement in order to extend the functionality of the Smarthouse.
 
 ### Overview
 - [**System Overview**](system-overview)<br/>
