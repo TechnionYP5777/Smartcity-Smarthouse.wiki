@@ -15,8 +15,14 @@ That is it! now you can start coding.
 ### Persistence Storage
 Read more about the persistence storage on the local machine and on the cloud [here](https://github.com/TechnionYP5777/Smartcity-Smarthouse/wiki/Persistence-Storage:-Locally-and-on-the-Cloud).
 
-### Widgets (how to create new tiles)
-TODO: elia
+### Widgets 
+You can extend our widgets collection by following the steps below - 
+1. Implement a class that `extends BasicWidget`, override methods:
+     - `getTitle()`
+     - `update(final Double value, final String key)` and/or `update(final Object value, final String key)`
+2. Extend `enum WidgetType` and add the new widget type.
+
+Look into package `system.dashboard`, `system.dashboard.widget` for specific examples
 ### Notifications
 TODO: ron 
 how to show new notifications
@@ -29,5 +35,14 @@ Read our coding conventions in the following sections:
 - [Testing Conventions](Testing-Conventions)
 
 ### Logger
-### future dev options?
-ELIA userinfoservice, extend on widgets, add services, extend the app api  also, go wild: sensors catalog, app store etc. Improve realtime performance (possible way: change underling gui library from javafx to something else (excuse: expected to run alone on pc)
+### future development directions
+- features extending the existing system
+     - adding widgets
+     - adding services
+     - extend the `AppBuilder`: add regions or more intricate mechanizems 
+- features going in new directions
+     - migrating from javafx to different GUI library
+     - optimize real-time preformance
+     - develop an app store
+     - develop a sensors catalog
+     - develop a mobile application to communicate with the house
